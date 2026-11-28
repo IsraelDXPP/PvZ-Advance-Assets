@@ -54,6 +54,12 @@ Botones de Xbox en los textos
 [OPT_ADVANCETX_XBOX_GLYPHS_INFO]
 Muestra los botones del control (A, B, X, Y...) en los textos aunque no haya un mando conectado.
 
+[OPT_ADVANCETX_ONLINE_LABEL]
+Versus y Cooperativo en línea
+
+[OPT_ADVANCETX_ONLINE_INFO]
+Versus y Cooperativo abren una sala para jugar por red: uno es anfitrión y el otro escribe su dirección. Los dos necesitan las mismas opciones y plantas. El ratón y el toque funcionan durante la partida.
+
 [OPT_LAWN_GAMEPAD_MODE_LABEL]
 Modo gamepad
 
@@ -318,7 +324,7 @@ Activa este pak de texturas. Se aplica al reiniciar el juego.
 No hay paks todavía
 
 [DLG_NO_PAKS_INFO]
-Copia archivos .zip o .pak a la carpeta paks del juego (en Android, usa Importar pak en AdvanceTX Options).
+Copia archivos .zip o .pak, o carpetas con archivos sueltos, a la carpeta paks del juego (en Android, usa Importar pak en AdvanceTX Options).
 
 [DLG_KEYS_TITLE]
 Teclas 2 jugadores
@@ -923,3 +929,201 @@ Colocar formación
 
 [MOD_ITEM123_LABEL]
 # Puedes colocar formaciones con el juego en pausa
+
+[OPT_ADVANCETX_HOUSE_TINT_LABEL]
+Tinte azul de la casa (Xbox 360)
+
+[OPT_ADVANCETX_HOUSE_TINT_INFO]
+La casa del menú principal se ve azul translúcida como en la Xbox 360. Desactívalo para ver la casa con sus colores normales. Se aplica al abrir el menú principal.
+
+[ONLINE_LOBBY_TITLE]
+Sala en línea
+
+[ONLINE_ROOM_OF]
+Sala de
+
+[ONLINE_SEARCHING]
+Buscando salas
+
+[ONLINE_DURATION]
+Duración
+
+[ONLINE_ADDRESS]
+Dirección
+
+[ONLINE_CONNECTING_TO]
+Conectando con
+
+[ONLINE_REPLAY_SPEED]
+Velocidad
+
+[ONLINE_MODE_VS]
+Versus
+
+[ONLINE_MODE_COOP]
+Cooperativo
+
+[ONLINE_ERR_NO_NETWORK]
+La red no está disponible.
+
+[ONLINE_ERR_CREATE_CONNECTION]
+No se pudo crear la conexión.
+
+[ONLINE_ERR_PORT_IN_USE]
+El puerto ya está en uso.
+
+[ONLINE_ERR_TYPE_ADDRESS]
+Escribe primero la dirección del anfitrión.
+
+[ONLINE_ERR_ADDRESS_NOT_FOUND]
+No se encontró esa dirección.
+
+[ONLINE_ERR_CONNECT_HOST]
+No se pudo conectar con el anfitrión.
+
+[ONLINE_REPLAY_READ_FAIL]
+No se pudo leer la repetición.
+
+[ONLINE_REPLAY_OTHER_PLANTS]
+Esta repetición usa otras plantas desbloqueadas que las de tu perfil.
+
+[ONLINE_REPLAY_OTHER_OPTIONS]
+Las opciones de juego no son las de la repetición (recolección automática, niveles de PC, tienda...).
+
+[ONLINE_PEER_OTHER_VERSION]
+El otro jugador usa otra versión del modo en línea.
+
+[ONLINE_PEER_OTHER_OPTIONS]
+Las opciones de juego no coinciden (recolección automática, niveles de PC, tienda, cañón de maíz, inclinación).
+
+[ONLINE_PEER_OTHER_PLANTS]
+Los dos perfiles no tienen las mismas plantas desbloqueadas.
+
+[ONLINE_PEER_LEFT]
+El otro jugador se fue.
+
+[ONLINE_STATUS_FOUND]
+Jugador encontrado, comprobando versiones...
+
+[ONLINE_STATUS_CONNECTED]
+Conectado, comprobando versiones...
+
+[ONLINE_ERR_HOST_NO_REPLY]
+El anfitrión no respondió.
+
+[ONLINE_PEER_DESYNC]
+El juego del otro jugador se desincronizó.
+
+[ONLINE_PEER_LEFT_MATCH]
+El otro jugador salió de la partida.
+
+[ONLINE_CONNECTION_LOST]
+Se perdió la conexión con el otro jugador.
+
+[ONLINE_BOTH_DESYNC]
+Los dos juegos se desincronizaron, así que se detuvo la partida.
+
+[ONLINE_PICK_ROOM]
+Elige primero una sala de la lista.
+
+[ONLINE_PICK_REPLAY]
+Elige primero una repetición de la lista.
+
+[ONLINE_YOU_LEFT]
+Abandonaste la partida.
+
+[ONLINE_DEFAULT_NAME]
+Jugador
+
+[ONLINE_HOST_CHOOSING]
+El anfitrión está eligiendo el modo de batalla...
+
+[ONLINE_WAITING_REMATCH]
+Esperando a que el otro jugador acepte otra partida...
+
+[ONLINE_REMATCH_REQUEST]
+El otro jugador quiere jugar otra partida
+
+[ONLINE_REPLAY_TITLE]
+Repetición
+
+[ONLINE_REPLAY_NO_CONTROLS]
+Los controles de esta partida no se pueden usar
+
+[ONLINE_REPLAY_LEAVE]
+Salir de la repetición
+
+[ONLINE_WAITING_INPUT]
+Esperando al otro jugador...
+
+[ONLINE_CONNECTION_MODE]
+Modo de conexión
+
+[ONLINE_ROOMS_TITLE]
+Salas disponibles
+
+[ONLINE_LAN]
+Red local (LAN)
+
+[ONLINE_OFFICIAL_1]
+Servidor oficial 1 (próximamente)
+
+[ONLINE_OFFICIAL_2]
+Servidor oficial 2 (próximamente)
+
+[ONLINE_NO_ROOMS]
+No hay salas disponibles
+
+[ONLINE_CREATE_ROOM]
+Crear sala
+
+[ONLINE_JOIN_ROOM]
+Unirse a sala
+
+[ONLINE_HOST_ADDRESS]
+Dirección del anfitrión
+
+[ONLINE_CUSTOM_SERVER]
+Conectar a servidor propio
+
+[ONLINE_CONNECT]
+Conectar
+
+[ONLINE_MANAGE_REPLAYS]
+Gestionar repeticiones
+
+[ONLINE_PLAY_OFFLINE]
+Jugar sin conexión
+
+[ONLINE_BACK]
+Atrás
+
+[ONLINE_NO_REPLAYS]
+No hay repeticiones guardadas
+
+[ONLINE_PLAY_REPLAY]
+Reproducir
+
+[ONLINE_DELETE]
+Borrar
+
+[ONLINE_WAITING_PLAYER]
+Esperando al otro jugador
+
+[ONLINE_ROOM_VISIBLE]
+Tu sala aparece en la lista de los demás jugadores de tu red
+
+[ONLINE_INTERNET_HINT]
+Por internet: una VPN, o abre el puerto en tu router
+
+[ONLINE_STARTING]
+Iniciando la partida...
+
+[ONLINE_WAITING_HOST_START]
+Esperando a que el anfitrión inicie...
+
+[ONLINE_CANCEL]
+Cancelar
+
+[ONLINE_REPLAYS_TITLE]
+Repeticiones
