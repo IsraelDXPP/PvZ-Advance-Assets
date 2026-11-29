@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    AdvanceTX modders' switch board.
+
+    Optional. Copy this file to one of these two places and edit it; the game reads it at start-up:
+
+      - properties/AdvanceTX.xml, inside the game's assets folder (next to AdvanceTXStrings.txt). This is the copy a
+        pack ships with the game: on desktop it is <game>/assets/files/properties/AdvanceTX.xml, on Android the
+        installed asset folder (files/lawn-assets/properties/AdvanceTX.xml).
+      - AdvanceTX.xml, in the game's writable folder (the one that holds "paks" and "userdata"). This copy wins over
+        the assets copy for the entries it names, so a player can turn a setting back on without touching the pack.
+
+    A setting listed with enabled="0" is not offered by any screen (AdvanceTX Options, the Android app, the pad menus)
+    and behaves as off; a number setting falls back to its default. A setting left out of the file, or listed with
+    enabled="1", stays exactly as it is. A missing file means every setting is offered, which is what a normal install
+    has. Unknown names are ignored.
+
+    A setting listed with value="..." is baked in: the game uses that value from the first frame, whatever the player
+    saved before, the screen stops offering it, and saving it is refused. This is the one to use for what a modified
+    build must have on without the player turning it on, for example the custom music:
+
+        <Option name="LAWN_MUSIC2" value="1"/>
+
+    Numbers take their number as the value (value="1280"), and the value also wins over a leftover line of the
+    player's .env file.
+
+    The names are the runtime options of the game (the NAME in one "NAME=0|1" line of setup.env / .env), not the
+    labels. The full list is in Lawn/include/game/AdvanceTXOptions.h and in the tables at the top of
+    Lawn/src/game/AdvanceTXOptions.cpp.
+
+    Examples:
+-->
+<AdvanceTX>
+    <!-- <Option name="ADVANCETX_ONLINE" enabled="0"/>   Online Versus and Co-op: hide it in a build that cannot host. -->
+    <!-- <Option name="ADVANCETX_PC_LEVELS" enabled="1"/>  Offered, with the default this file does not change.       -->
+    <!-- <Option name="ADVANCETX_HEAVY_TILT" enabled="0"/>  Hide a setting the pack's device cannot use.            -->
+    <!-- <Option name="ADVANCETX_VIEW_WIDTH" enabled="0"/>  Hide a number setting; it uses its default (1280).        -->
+    <!-- <Option name="LAWN_MUSIC2" value="1"/>           On from the first start; the player cannot turn it off.   -->
+</AdvanceTX>
