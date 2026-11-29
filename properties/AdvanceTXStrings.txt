@@ -318,13 +318,13 @@ Paks de texturas >
 Activa paquetes de texturas de la carpeta paks.
 
 [DLG_PAK_INFO]
-Activa este pak de texturas. Se aplica al reiniciar el juego.
+Activa este pak de texturas. Lo que el juego cargue a partir de ahora lo usa al momento, sin salir de la app; lo que ya está cargado cambia al volver a entrar en esa pantalla o al reiniciar.
 
 [DLG_NO_PAKS_LABEL]
 No hay paks todavía
 
 [DLG_NO_PAKS_INFO]
-Copia archivos .zip o .pak, o carpetas con archivos sueltos, a la carpeta paks del juego (en Android, usa Importar pak en AdvanceTX Options).
+Copia archivos .zip o .pak, o carpetas con archivos sueltos (también un .zip con la carpeta del pack dentro), a la carpeta paks del juego (en Android, usa Importar pak en AdvanceTX Options).
 
 [DLG_KEYS_TITLE]
 Teclas 2 jugadores
@@ -1127,3 +1127,27 @@ Cancelar
 
 [ONLINE_REPLAYS_TITLE]
 Repeticiones
+
+[OPT_ADVANCETX_AUTO_ADAPT_LABEL]
+Adaptación automática
+
+[OPT_ADVANCETX_AUTO_ADAPT_INFO]
+Adapta la imagen a la resolución del teléfono: en una pantalla alargada se ve más del juego a los lados, como al estirar la ventana en el PC. Respeta la muesca y las esquinas redondeadas. Con ella activada, el ancho manual de la vista no se usa.
+
+[INT_ADVANCETX_VIEW_WIDTH_LABEL]
+Ancho de la vista
+
+[INT_ADVANCETX_VIEW_WIDTH_INFO]
+Ancho manual de la imagen del juego. 1280 es la proporción 16:9; un valor mayor muestra más del juego a los lados y deja franjas negras arriba y abajo si no cabe. No se usa con la adaptación automática.
+
+[OPT_ADVANCETX_REMEMBER_SEEDS_LABEL]
+Recordar plantas elegidas
+
+[OPT_ADVANCETX_REMEMBER_SEEDS_INFO]
+En Supervivencia, al terminar una bandera, el selector recuerda las plantas que llevabas y las deja ya en el banco para que solo cambies las que quieras. Desactívalo para elegirlas todas otra vez, como en el juego original.
+
+[DLG_SCREEN_RESET_LABEL]
+Restablecer pantalla
+
+[DLG_SCREEN_RESET_INFO]
+Devuelve la adaptación automática, la pantalla completa, la proporción, la escala y el ancho de vista a su valor original.
