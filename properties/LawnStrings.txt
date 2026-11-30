@@ -3807,6 +3807,9 @@ Aprende más sobre tus defensores y atacantes.
 [CROW_SELECTION_19]
 Recibe correo y demás de tus zombis conocidos.
 
+[CROW_SELECTION_22]
+Crea tu propio zombi exclusivo.
+
 [CROW_SELECTION_DLC]
 Elige o crea un perfil de jugador.
 
@@ -4744,6 +4747,81 @@ Récords locales
 ¡Nada que ver aquí!
 Vuelve más tarde
 
+[ACHIEVEMENT_HOME_SECURITY]
+Seguridad del jardín
+
+[ACHIEVEMENT_HOME_SECURITY_TEXT]
+Completa el modo aventura.
+
+[ACHIEVEMENT_MORTICULTURALIST]
+Maestro morticultor
+
+[ACHIEVEMENT_MORTICULTURALIST_TEXT]
+Recolecta 49 plantas en el juego.
+
+[ACHIEVEMENT_IMMORTAL]
+Vivito y conreando
+
+[ACHIEVEMENT_IMMORTAL_TEXT]
+Sobrevive a 40 oleadas de pura ferocidad zombi.
+
+[ACHIEVEMENT_SOILPLANTS]
+Plantaplantas
+
+[ACHIEVEMENT_SOILPLANTS_TEXT]
+Planta tus 10 primeros Lanzaguisantes.
+
+[ACHIEVEMENT_CLOSESHAVE]
+Corte apurado
+
+[ACHIEVEMENT_CLOSESHAVE_TEXT]
+Supera un nivel tras usar las 5 cortadoras de césped.
+
+[ACHIEVEMENT_CHOMP]
+Ñam ñam ñam
+
+[ACHIEVEMENT_CHOMP_TEXT]
+Hazte un nivel con Girasoles, Nueces y Carroñívoras.
+
+[ACHIEVEMENT_VERSUS]
+Duelo contra Duelo
+
+[ACHIEVEMENT_VERSUS_TEXT]
+Consigue una racha de 5 victorias en el modo Duelo.
+
+[ACHIEVEMENT_GARG]
+"Crash of the Titan"
+
+[ACHIEVEMENT_GARG_TEXT]
+Vence a tu primer Zombistein.
+
+[ACHIEVEMENT_COOP]
+Zombistas para siempre
+
+[ACHIEVEMENT_COOP_TEXT]
+Consigue una victoria a los bolos en el Reto Coop: Bolos.
+
+[ACHIEVEMENT_SHOP]
+Comprador compulsivo
+
+[ACHIEVEMENT_SHOP_TEXT]
+Gástate 25.000 euros o más en la tienda de Crazy Dave.
+
+[ACHIEVEMENT_EXPLODONATOR]
+Explonador
+
+[ACHIEVEMENT_EXPLODONATOR_TEXT]
+¡Lanza por los aires a 10 zombis de un solo Petacerezazo!
+
+[ACHIEVEMENT_TREE]
+Ramitas listillas
+
+[ACHIEVEMENT_TREE_TEXT]
+Haz que el Árbol de la sabiduría crezca 100 metros o más.
+
+[ACHIEVEMENT_GRANTED]
+¡Logro {achievement} desbloqueado!
+
 [ZOMBATAR_DELETE_HEADER]
 ¿Borrar este Zombatar?
 
@@ -4754,39 +4832,38 @@ Vuelve más tarde
 BORRAR
 
 [ZOMBATAR_DELETE_BUTTON2]
-¿BORRAR?
+¿Borrar?
 
 [ZOMBATAR_SAVE_BODY]
-¡Tu Zombatar se ha guardado en tu escritorio como un archivo de imagen jpg!
+¡Tu Zombatar se ha guardado en tu escritorio en formato .jpg!
 
 [ZOMBATAR_SAVE_BUTTON]
-Aceptar
+ACEPTAR
 
 [ZOMBATAR_COLOR_NOT_APPLICABLE]
-No se puede aplicar color a este objeto.
+No se puede aplicar color a este ítem.
 
 [ZOMBATAR_COLOR_ITEM_NOT_CHOSEN]
-Selecciona un accesorio de Zombatar arriba.
+Selecciona un objeto Zombatar de arriba.
 
 [ZOMBATAR_FINISHED_WARNING_HEADER]
-¡ADVERTENCIA!
+¡ATENCIÓN!
 
 [ZOMBATAR_FINISHED_WARNING_TEXT]
-¿Seguro que has terminado de crear tu Zombatar?
-Si deseas hacer algún cambio tras pulsar "Terminado"
-abajo, tendrás que empezar de nuevo.
+¿Estás seguro de haber terminado de crear tu Zombatar?
+Si deseas hacer algún cambio tras pulsar sobre "TERMINADO", tendrás que empezar de nuevo.
 
 [ZOMBATAR_FINISHED_BUTTON_TEXT]
-¡Todo listo! ¡Dámelo!
+¡Sí! Todito finiquitao.
 
 [ZOMBATAR_BACK_BUTTON_TEXT]
-¡Espera! ¡No he terminado!
+Pues ahora que lo dices...
 
 [ZOMBATAR_START_TEXT]
-Para empezar, elige abajo el color de piel
-de tu zombi.
+Para empezar, selecciona un color 
+de piel para tu zombi.
 
-Cuando estés listo para cambiar otras partes,
+Cuando quieras modificar otras partes,
 selecciona las categorías de la izquierda.
 
 [ZOMBATAR_FEATURE_DESCRIPTION]
@@ -4802,7 +4879,7 @@ Página %d / %d
 Mover
 
 [ZOMBATAR_LIMIT_BODY]
-¡Has alcanzado el límite máximo de Zombatars guardados! Elimina uno existente antes de crear otro nuevo.
+¡Has alcanzado el límite máximo de Zombatars guardados! Elimina uno existente antes de crear uno nuevo.
 
 [ZOMBATAR_TOS_HEADER]
 Acuerdo de Licencia de Zombatar
@@ -4811,16 +4888,16 @@ Acuerdo de Licencia de Zombatar
 Piel
 
 [ZOMBATAR_PAGE_HAIR]
-Pelo
+Pelambrera
 
 [ZOMBATAR_PAGE_FACIAL_HAIR]
-Vello facial
+Pelo facial
 
 [ZOMBATAR_PAGE_TIDBITS]
 Detalles
 
 [ZOMBATAR_PAGE_EYEWEAR]
-Gafas
+Lentes
 
 [ZOMBATAR_PAGE_CLOTHES]
 Ropa

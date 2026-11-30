@@ -10,19 +10,19 @@
 Recolección automática
 
 [OPT_LAWN_AUTO_COLLECT_INFO]
-Recoge solo el sol y las monedas, sin tener que tocarlos.
+Recoge automáticamente el sol y las monedas, sin tener que tocarlos.
 
 [OPT_LAWN_HIDE_COVER_LAYER_LABEL]
-Ocultar pasto y poste
+Ocultar arbustos y poste
 
 [OPT_LAWN_HIDE_COVER_LAYER_INFO]
-Oculta los arbustos del frente y el poste del techo. No cambia el juego.
+Oculta los arbustos del frente y el poste del tejado. No cambia el juego.
 
 [OPT_LAWN_LOW_VIEW_LABEL]
 Cámara baja (estilo PC)
 
 [OPT_LAWN_LOW_VIEW_INFO]
-Usa la cámara del juego de PC. Se aplica al empezar el siguiente nivel.
+Usa la cámara de la versión de PC. Se aplica al empezar el siguiente nivel.
 
 [OPT_ADVANCETX_SHOW_COOLDOWN_LABEL]
 Recarga de semillas
@@ -34,7 +34,7 @@ Muestra los segundos que faltan para recargar cada paquete de semillas.
 Saltar video inicial
 
 [OPT_LAWN_NO_INTRO_VIDEO_INFO]
-No reproduce el video al abrir el juego. Se aplica al reiniciar.
+No reproduce el video intro al abrir el juego. Se aplica al reiniciar.
 
 [OPT_LAWN_MUSIC2_LABEL]
 Música ogg por pistas
@@ -46,7 +46,7 @@ Usa la música en ogg en lugar de la de XM. Se aplica al reiniciar.
 Música "secreta" del menú principal
 
 [OPT_LAWN_TITLE_FOG_MASK_INFO]
-Toca la música del menú principal con la mezcla de canales del nivel de niebla, como en Xbox 360. Se aplica al reiniciar.
+La música del menú principal se reproduce con la mezcla de canales del nivel de niebla, como en Xbox 360. Se aplica al reiniciar.
 
 [OPT_ADVANCETX_XBOX_GLYPHS_LABEL]
 Botones de Xbox en los textos
@@ -58,7 +58,7 @@ Muestra los botones del control (A, B, X, Y...) en los textos aunque no haya un 
 Versus y Cooperativo en línea
 
 [OPT_ADVANCETX_ONLINE_INFO]
-Versus y Cooperativo abren una sala para jugar por red: uno es anfitrión y el otro escribe su dirección. Los dos necesitan las mismas opciones y plantas. El ratón y el toque funcionan durante la partida.
+Versus y Cooperativo abren una sala para jugar por red: uno es anfitrión y el otro escribe su dirección. Los dos necesitan las mismas opciones y plantas. El ratón y el táctil funcionan durante la partida.
 
 [OPT_LAWN_GAMEPAD_MODE_LABEL]
 Modo gamepad
@@ -67,10 +67,10 @@ Modo gamepad
 Muestra los botones del control en los menús. Se aplica al reiniciar.
 
 [OPT_ADVANCETX_NO_TRASHCAN_LABEL]
-Sin zombi de bote
+Sin Zombi basurero 
 
 [OPT_ADVANCETX_NO_TRASHCAN_INFO]
-Quita al zombi de bote de basura de los niveles de supervivencia.
+Quita al Zombi basurero de los niveles de supervivencia.
 
 [OPT_ADVANCETX_PLANT_PREVIEW_LABEL]
 Vista previa al plantar
@@ -82,10 +82,10 @@ Muestra la planta transparente en la casilla donde la vas a plantar.
 Saltar logo de PopCap
 
 [OPT_ADVANCETX_SKIP_LOGO_INFO]
-No muestra la animación del logo al abrir el juego. Se aplica al reiniciar.
+No muestra la animación del logo de PopCap al abrir el juego. Se aplica al reiniciar.
 
 [OPT_ADVANCETX_CLASSIC_PAUSE_LABEL]
-Pausa clásica
+Pausa simple
 
 [OPT_ADVANCETX_CLASSIC_PAUSE_INFO]
 Usa el menú de pausa sencillo en lugar del menú de pausa de Xbox.
@@ -103,22 +103,22 @@ Semillas al frente
 Dibuja la barra de semillas por encima de plantas y zombis.
 
 [OPT_ADVANCETX_GRAY_IMITATER_LABEL]
-Imitater en gris
+Imitadora en gris
 
 [OPT_ADVANCETX_GRAY_IMITATER_INFO]
-Pinta de gris las semillas del Imitater. Apagado, se ven a color.
+Pinta de gris las semillas de la Imitadora. Si está apagado, se ven a color.
 
 [OPT_ADVANCETX_NO_SHOP_LABEL]
 Sin barra de objetos
 
 [OPT_ADVANCETX_NO_SHOP_INFO]
-Quita la barra de objetos especiales (regadera, abono...) de los niveles.
+Quita la barra de objetos especiales (bomba de cereza, sol 500...) de los niveles.
 
 [OPT_ADVANCETX_MOBILE_COB_TARGET_LABEL]
-Mira de cañón móvil
+Mira del Mazorcañón de móvil
 
 [OPT_ADVANCETX_MOBILE_COB_TARGET_INFO]
-Usa la mira del cañón de Plants vs. Zombies móvil.
+Usa la mira del Mazorcañón de Plants vs. Zombies móvil.
 
 [OPT_ADVANCETX_AUTO_CENTER_LABEL]
 Autocentrar cursor
@@ -127,10 +127,10 @@ Autocentrar cursor
 Sin tocar la pantalla, el cursor vuelve al centro de la casilla.
 
 [OPT_ADVANCETX_HEAVY_TILT_LABEL]
-Heavy Weapon: sensor
+Sensor en Arma Pesada
 
 [OPT_ADVANCETX_HEAVY_TILT_INFO]
-En Heavy Weapon, la torreta apunta inclinando el dispositivo.
+En Arma Pesada, la torreta apunta inclinando el dispositivo.
 
 [OPT_ADVANCETX_AUTO_BACKUP_LABEL]
 Copia de partidas
@@ -291,7 +291,7 @@ Página %d de %d
 Menú de trucos
 
 [DLG_CHEAT_MENU_INFO]
-Muestra el menú flotante del mod: arrastra el icono, tócalo y abre sus secciones.
+Muestra el menú de trucos flotante: arrastra el icono, tócalo y abre sus secciones.
 
 [DLG_TWO_PLAYER_LABEL]
 Modo 2 jugadores
@@ -306,7 +306,7 @@ Teclas de 2 jugadores >
 Elige las teclas del jugador 1 y del jugador 2.
 
 [DLG_OVERLAY_DOOR_LABEL]
-Overlay táctil >
+Control virtual táctil >
 
 [DLG_OVERLAY_DOOR_INFO]
 Botones en pantalla: posición, tamaño y opacidad.
@@ -333,13 +333,13 @@ Teclas 2 jugadores
 Return para cambiar la tecla; Supr al elegirla la restablece.
 
 [DLG_OVERLAY_TITLE]
-Overlay táctil
+Control virtual táctil
 
 [DLG_PAKS_TITLE]
 Paks de texturas
 
 [DLG_OVERLAY_ENABLE_LABEL]
-Overlay táctil
+Control virtual táctil
 
 [DLG_OVERLAY_ENABLE_INFO]
 Activa los botones en pantalla (ojo, cruceta, A, B, X, Y y pausa).
@@ -387,7 +387,7 @@ fijo
 Sigue visible aunque ocultes el resto con el ojo.
 
 [DLG_OV_RESET_LABEL]
-Restablecer overlay
+Restablecer control virtual
 
 [DLG_OV_RESET_INFO]
 Devuelve todos los botones a su lugar, tamaño y opacidad.
@@ -547,13 +547,13 @@ Completar nivel
 Depuración
 
 [MOD_ITEM10_LABEL]
-Mostrar vida de plantas:
+Mostrar vida de plantas: 
 
 [MOD_21_LABEL]
 Todas las plantas
 
 [MOD_22_LABEL]
-Cañón de maíz y plantas resistentes
+Mazorcañón y plantas resistentes
 
 [MOD_ITEM13_LABEL]
 Mostrar vida de zombis:
@@ -565,7 +565,7 @@ Vida del cuerpo
 Vida de casco y escudo
 
 [MOD_25_LABEL]
-Gargantuar
+Zombistein
 
 [MOD_ITEM17_LABEL]
 Mostrar información del juego:
@@ -589,10 +589,10 @@ Jarrones transparentes
 Los zombis no entran a la casa
 
 [MOD_44_LABEL]
-La nuez siempre hincha al zombi
+Zombi común alérgico a la nuez
 
 [MOD_7_LABEL]
-No sueltan sol ni monedas
+No soltar sol ni monedas
 
 [MOD_48_LABEL]
 Controlar zombis bailarines
@@ -616,7 +616,7 @@ Apagado,0.2x,0.4x,0.6x,0.8x,1x,1.2x,1.4x,1.6x,1.8x,2x
 # ¡La vida es proporcional al cuadrado del tamaño!
 
 [MOD_41_LABEL]
-Cuadro de códigos
+Códigos secretos
 
 [MOD_ITEM31_LABEL]
 Ajustes del nivel
@@ -631,7 +631,7 @@ Sin cortacéspedes
 Sin semillas obligatorias de Dave
 
 [MOD_84_LABEL]
-Último bastión infinito
+Último batallón infinito
 
 [MOD_89_LABEL]
 No permitir borrar partidas
@@ -640,7 +640,7 @@ No permitir borrar partidas
 No guardar la partida
 
 [MOD_81_LABEL]
-Cuadro de trucos
+Selección de nivel
 
 [MOD_102_LABEL]
 Cambiar el escenario
@@ -658,7 +658,7 @@ Número de rondas
 Saltar a esa ronda
 
 [MOD_ITEM43_LABEL]
-# ¡Salta de ronda solo después de elegir semillas!
+# ¡Solo se puede saltar de ronda después de elegir semillas!
 
 [MOD_ITEM44_LABEL]
 Ajustes de ranuras de semillas
@@ -679,7 +679,7 @@ Ranura de destino
 Tipo de semilla
 
 [MOD_143_LIST]
-Ninguno,Lanzaguisantes,Girasol,Petacereza,Nuez,Papa mina,Guisante de hielo,Planta carnívora,Repetidora,Seta puff,Seta solar,Seta fumigadora,Destructora de lápidas,Seta hipnótica,Seta miedosa,Seta de hielo,Seta fatal,Nenúfar,Calabaza aplastante,Triple lanzaguisantes,Alga enredadera,Jalapeño,Pinchos,Tronco antorcha,Nuez alta,Seta marina,Planterna,Cactus,Trébol,Guisante doble,Carambola,Calabaza,Seta imán,Col catapulta,Maceta,Maíz catapulta,Grano de café,Ajo,Hoja paraguas,Caléndula,Melón catapulta,Guisante ametralladora,Girasol doble,Seta sombría,Espadaña,Melón helado,Imán de oro,Roca de pinchos,Cañón de maíz,Nuez explosiva,Nuez gigante,Brote,Repetidora izquierda,Lápida,Zombi,Zombi bote de basura,Zombi cono,Zombi pértiga,Zombi cubo,Zombi bandera,Zombi periódico,Zombi puerta,Zombi fútbol,Zombi bailarín,Zomboni,Zombi caja sorpresa,Zombi minero,Zombi pogo,Zombi bungee,Zombi escalera,Zombi catapulta,Gargantuar,Yeti zombi,Equipo zombi de trineo,Zombi buceador,Zombi delfín,Diablillo,Zombi globo
+Ninguno,Lanzaguisantes,Girasol,Petacereza,Nuez,Patatapum,Hielaguisantes,Planta carroñívora,Repetidora,Seta desesporada,Seta solar,Humoseta,Comepiedras,Hipnoseta,Seta miedica,Seta congelada,Petaseta,Nenúfar,Apisonaflor,Tripitidora,Zampalga,Jalapeño,Pinchohierba,Plantorcha,Nuez cáscara-rabias,Marseta,Planterna,Cactus,Trebolador,Bipetidora,Frustrella,Calabaza,Magnetoseta,Coltapulta,Maceta,Lanzamaíz,Grano de café,Ajo,Paraplanta,Margarita,Melonpulta,Guisantralladora,Birasol,Gasoseta,Rabo de gato,Melonpulta congelada,Magnetoseta dorada,Pinchorroca,Mazorcañón,Cascanueces,Nuez gigante,Brote,Repetidora invertida,Lápida,Zombi,Zombi basurero,Zombi caracono,Saltador de pértiga,Zombi caracubo,Zombi abanderado,Zombi lector,Zombi portero,Zombi deportista,Zombi bailón,Zombictor,Zombi con cajita,Zombi picado,Zombi saltarín,Zombi colgao,Zombi escalador,Zombipulta,Zombistein,Zombi Yeti,Zombi de Bobsleigh,Zombi buzo,Zombi con delfín,Zombidito,Zombi con globo
 
 [MOD_144_LABEL]
 Semilla de planta imitada
@@ -694,28 +694,28 @@ Ajustes de proyectiles
 Daño en cada fotograma
 
 [MOD_61_LABEL]
-El hielo ignora el tronco
+El guisante congelado ignora la Plantorcha 
 
 [MOD_63_LABEL]
 Cambiar tipo de proyectil
 
 [MOD_63_LIST]
-Apagado,Guisante,Guisante de hielo,Col,Melón,Seta puff,Melón helado,Bola de fuego,Estrella,Pincho,Balón,Maíz,Cañón gigante,Mantequilla,Guisante zombi
+Apagado,Guisante,Guisante congelado,Col,Melón,Espora de Seta,Melón congelado,Guisante de fuego,Estrella,Pincho,Balón,Maíz,Mazorca,Mantequilla,proyectil autolesivo
 
 [MOD_64_LABEL]
 Proyectil aleatorio
 
 [MOD_65_LABEL]
-Solo cambiar guisantes
+Solo efectivo para Lanzaguisantes
 
 [MOD_66_LABEL]
-Cambiar solo tras el tronco
+Cambiar guisante tras la Plantorcha 
 
 [MOD_67_LABEL]
-Aleatorio sin cañón gigante
+Prohibir mazorca
 
 [MOD_68_LABEL]
-Aleatorio sin estrellas
+Prohibir proyectil estrella
 
 [MOD_ITEM59_LABEL]
 Ajustes de aparición
@@ -727,91 +727,91 @@ Marca los tipos de zombi:
 Zombi (siempre aparece en modo natural)
 
 [MOD_202_LABEL]
-Zombi cono
+Zombi caracono 
 
 [MOD_203_LABEL]
-Zombi pértiga
+Saltador de pértiga
 
 [MOD_204_LABEL]
-Zombi cubo
+Zombi caracubo
 
 [MOD_205_LABEL]
-Zombi periódico
+Zombi lector
 
 [MOD_206_LABEL]
-Zombi puerta
+Zombi portero
 
 [MOD_207_LABEL]
-Zombi fútbol
+Zombi deportista
 
 [MOD_208_LABEL]
-Zombi bailarín
+Zombi bailón
 
 [MOD_211_LABEL]
-Zombi buceador
+Zombi buzo
 
 [MOD_212_LABEL]
-Zomboni
+Zombictor
 
 [MOD_214_LABEL]
-Zombi delfín
+Zombi con delfín
 
 [MOD_215_LABEL]
-Zombi caja sorpresa
+Zombi con cajita
 
 [MOD_216_LABEL]
-Zombi globo
+Zombi con globo
 
 [MOD_217_LABEL]
-Zombi minero
+Zombi picado
 
 [MOD_218_LABEL]
-Zombi pogo
+Zombi saltarín
 
 [MOD_219_LABEL]
-Yeti zombi
+Zombi Yeti
 
 [MOD_220_LABEL]
-Zombi bungee
+Zombi colgao
 
 [MOD_221_LABEL]
-Zombi escalera
+Zombi escalador
 
 [MOD_222_LABEL]
-Zombi catapulta
+Zombipulta
 
 [MOD_223_LABEL]
-Gargantuar
+Zombistein
 
 [MOD_233_LABEL]
-Gargantuar ojos rojos
+Megazombistein
 
 [MOD_226_LABEL]
-Zombi bote de basura
+Zombi basurero
 
 [MOD_227_LABEL]
-Zombi lanzaguisantes
+Zombi Lanzaguisantes
 
 [MOD_228_LABEL]
-Zombi nuez
+Zombi Nuez
 
 [MOD_229_LABEL]
-Zombi jalapeño
+Zombi Jalapeño
 
 [MOD_230_LABEL]
-Zombi ametralladora
+Zombi Guisantralladora
 
 [MOD_231_LABEL]
-Zombi calabaza
+Zombi Apisonaflor
 
 [MOD_232_LABEL]
-Zombi nuez alta
+Zombi Nuez cáscara-rabias
 
 [MOD_234_LABEL]
 Zombi estrella
 
 [MOD_235_LABEL]
-Diablillo fan
+Zombidito fan
 
 [MOD_241_LABEL]
 Modo de aparición
@@ -823,7 +823,7 @@ Apagado,Natural (el juego elige los zombis de cada oleada),Extremo (reparte los 
 Aplicar aparición
 
 [MOD_ITEM93_LABEL]
-Disposición del campo
+Disposición del campo 
 
 [MOD_101_LABEL]
 Escalera al plantar calabaza
@@ -844,7 +844,7 @@ Fila 1,Fila 2,Fila 3,Fila 4,Fila 5,Fila 6,Todas las filas
 Tipo de planta
 
 [MOD_103_LIST]
-Ninguno,Lanzaguisantes,Girasol,Petacereza,Nuez,Papa mina,Guisante de hielo,Planta carnívora,Repetidora,Seta puff,Seta solar,Seta fumigadora,Destructora de lápidas,Seta hipnótica,Seta miedosa,Seta de hielo,Seta fatal,Nenúfar,Calabaza aplastante,Triple lanzaguisantes,Alga enredadera,Jalapeño,Pinchos,Tronco antorcha,Nuez alta,Seta marina,Planterna,Cactus,Trébol,Guisante doble,Carambola,Calabaza,Seta imán,Col catapulta,Maceta,Maíz catapulta,Grano de café,Ajo,Hoja paraguas,Caléndula,Melón catapulta,Guisante ametralladora,Girasol doble,Seta sombría,Espadaña,Melón helado,Imán de oro,Roca de pinchos,Cañón de maíz,Nuez explosiva,Nuez gigante,Brote,Repetidora izquierda
+Ninguno,Lanzaguisantes,Girasol,Petacereza,Nuez,Patatapum,Hielaguisantes,Planta carroñívora,Repetidora,Seta desesporada,Seta solar,Humoseta,Comepiedras,Hipnoseta,Seta miedica,Seta congelada,Petaseta,Nenúfar,Apisonaflor,Tripitidora,Zampalga,Jalapeño,Pinchohierba,Plantorcha,Nuez cáscara-rabias,Marseta,Planterna,Cactus,Trebolador,Bipetidora,Frustrella,Calabaza,Magnetoseta,Coltapulta,Maceta,Lanzamaíz,Grano de café,Ajo,Paraplanta,Margarita,Melonpulta,Guisantralladora,Birasol,Gasoseta,Rabo de gato,Melonpulta congelada,Magnetoseta dorada,Pinchorroca,Mazorcañón,Cascanueces,Nuez gigante,Brote,Repetidora invertida
 
 [MOD_107_LABEL]
 Planta imitada
@@ -856,7 +856,7 @@ Plantar
 Tipo de zombi
 
 [MOD_104_LIST]
-Ninguno,Zombi,Zombi bandera,Zombi cono,Zombi pértiga,Zombi cubo,Zombi periódico,Zombi puerta,Zombi fútbol,Zombi bailarín,Bailarín de respaldo,Zombi flotador,Zombi buceador,Zomboni,Equipo zombi de trineo,Zombi delfín,Zombi caja sorpresa,Zombi globo,Zombi minero,Zombi pogo,Yeti zombi,Zombi bungee,Zombi escalera,Zombi catapulta,Gargantuar,Diablillo,Dr. Zombi,Zombi bote de basura,Zombi lanzaguisantes,Zombi nuez,Zombi jalapeño,Zombi ametralladora,Zombi calabaza,Zombi nuez alta,Gargantuar ojos rojos,Zombi estrella,Diablillo fan
+Ninguno,Zombi,Zombi abanderado,Zombi caracono,Saltador de pértiga,Zombi caracubo,Zombi lector,Zombi portero,Zombi deportista,Zombi bailón,Zombi extra,Zombi playero,Zombi buzo,Zombictor,Zombi de Bobsleigh,Zombi con delfín,Zombi con cajita,Zombi con globo,Zombi picado,Zombi saltarín,Zombi Yeti,Zombi colgao,Zombi escalador,Zombipulta,Zombistein,Zombidito,Dr. Zombi,Zombi basurero,Zombi Lanzaguisantes,Zombi Nuez,Zombi Jalapeño,Zombi Guisantralladora,Zombi Apisonaflor,Zombi Nuez cáscara-rabias,Megazombistein,Zombi estrella,Zombidito fan
 
 [MOD_109_LABEL]
 Añadir zombi
@@ -874,25 +874,25 @@ Añadir escalera
 Restaurar cortacéspedes
 
 [MOD_ITEM106_LABEL]
-Quitar:
+Remover:
 
 [MOD_112_LABEL]
-Quitar todas las plantas
+Remover todas las plantas
 
 [MOD_115_LABEL]
-Quitar todos los zombis
+Remover todos los zombis
 
 [MOD_116_LABEL]
-Quitar todas las lápidas
+Remover todas las lápidas
 
 [MOD_117_LABEL]
-Quitar todas las escaleras
+Remover todas las escaleras
 
 [MOD_113_LABEL]
-Quitar todos los cortacéspedes
+Remover todos los cortacéspedes
 
 [MOD_ITEM112_LABEL]
-Cambiar estado:
+Misceláneo:
 
 [MOD_9_LABEL]
 Hipnotizar a todos los zombis
@@ -910,7 +910,7 @@ Formaciones rápidas
 Formación para piscina
 
 [MOD_121_LIST]
-Ninguna,[0]Radio Clock Cobless,[1]Minimalist Cobless,[2]Pseudo-Unharmed Cobless,[3]Automatically Subdue Jack-in-the-box Cobless,[4]Fiery Cobless,[5]Split Fiery Cobless,[6]Rear Cobless,[7]Super Forward Cobless,[8]Prince Cobless,[9]Mechanical Clock Cobless,[10]Sideless Cobless,[11]Quartz Clock Cobless,[12]Sunflowerless Cobless,[13]Square Gloomless Cobless,[14]56 Row Accelerated Gloomless Cobless,[15]1 Cob Suppression,[16]Little ② Cob,[17]Fiery 2 Cob,[18]Nuclear 2 Cob,[19]Split 2 Cob,[20]Square 2 Cob,[21]Classic 2 Cob,[22]Speedrun 3 Cob,[23]Tai Chi 4 Cob,[24]Metallic 4 Cob,[25]Square 4 Cob,[26]Verdant 4 Cob,[27]Waterless 4 Cob,[28]Diamond 4 Cob,[29]Sideless 4 Cob,[30]Nuclear Back 4 Cob,[31]Classic 4 Cob,[32]Fiery 4 Cob,[33]Back 4 Cob,[34]Traditional 4 Cob,[35]Half 5 Cob,[36]Scattershot 5 Cob,[37]Heart 5 Cob,[38]Landless 6 Cob,[39]Waterless 6 Cob,[40]Verdant 6 Cob,[41]Zen Room Deep in Flowers and Plants,[42]Sideless 6 Cob,[43]Kernel 6 Cob,[44]Air Bomb 6 Cob,[45]Super Rear 6 Cob,[46]Square 6 Cob,[47]Butterfly Rhyme,[48]A Spoonful of Sweet Soup Balls,[49]Separated 7 Cob,[50]Jade Rabbit,[51]Pumpkinless 8 Cob,[52]Christmas Tree 8 Cob,[53]Centered Christmas Tree 8 Cob,[54]Rectangular 8 Cob,[55]Sideless 8 Cob,[56]Yin and Yang 8 Cob,[57]Duckweed 8 Cob,[58]Rear 8 Cob,[59]To Feed a Dolphin,[60]Kernel 8 Cob,[61]Classic 8 Cob,[62]Sea of Flowers 8 Cob,[63]C2 8 Cob,[64]Separation 8 Cob,[65]Full-Symmetrical 8 Cob,[66]3C 8 Cob,[67]Lampstand 8 Cob,[68]⑨ Cob,[69]Square 9 Cob,[70]C6i 9 Cob,[71]Heart 9 Cob,[72]Alternate 9 Cob,[73]② Cob,[74]Hexagram 10 Cob,[75]Hexagon 10 Cob,[76]Square 10 Cob,[77]Diamond 10 Cob,[78]Simplified 10 Cob,[79]Rear 10 Cob,[80]Classic 10 Cob,[81]To Imprison 6 Zombies,[82]Diagonal 10 Cob,[83]Rubik's Cube 10 Cob,[84]Dave's Hamburger,[85]Cocktail,[86]A Spoonful of Sweet Soup Balls 12 Cob,[87]Porcelain Vase 12 Cob,[88]Half 12 Cob,[89]Simplified 12 Cob,[90]Classic 12 Cob,[91]Fiery 12 Cob,[92]Ice Rain 12 Cob (remodelled),[93]Ice Rain 12 Cob (remodelled x2),[94]Single Purple Card 12 Cob,[95]Sideless Column 12 Cob,[96]Sideless 12 Cob,[97]Waterless 12 Cob,[98]Pure White Card Impending 12 Cob,[99]Backyard 12 Cob,[100]Kernel 8 Cob,[101]Two Row Accelerated 12 Cob,[102]Front 12 Cob,[103]Ladder & Gloom-shroom 12 Cob,[104]Jun Hai 12 Cob,[105]A Poem for The Harp,[106]Plum Blossom 13 Cob,[107]Last Order,[108]Ice Lantern 14 Cob,[109]Tai Chi 14 Cob,[110]Real ④ Cob,[111]God Stick 14 Cob,[112]Sideless 14 Cob,[113]Timeslip 14 Cob,[114]Diamond 15 Cob,[115]Sideless 15 Cob,[116]Real ② Cob,[117]Icebox 16 Cob,[118]Cob Ring 12 Sunflower,[119]Single Ice 16 Cob,[120]Symmetrical 16 Cob,[121]Sideless 16 Cob,[122]Streaking 16 Cob,[123]Double Ice 16 Cob,[124]Super Forward 16 Cob,[125]Fiery 16 Cob,[126]Classic 16 Cob,[127]Zigzag Line 16 Cob,[128]Lung 18 Cob (extreme),[129]Pure 18 Cob,[130]Real 18 Cob,[131]Ice Soul 18 Cob,[132]Tail Bomb 18 Cob,[133]Classic 18 Cob,[134]Pure 20 Cob,[135]Air Bomb 20 Cob,[136]Rake 20 Cob,[137]New 20 Cob,[138]Winter-melonless 20 Cob,[139]The Road of Despair,[140]21 Cob,[141]New 22 Cob,[142]22 Cob,[143]Winter-melonless 22 Cob,[144]Front 22 Cob,[145]24 Cob,[146]Cannon Fodder 24 Cob,[147]Scaredy-shroom Protecter (extreme)
+Ninguna,[0]Reloj radio sin mazorcas,[1]Minimalista sin mazorcas,[2]Pseudo-Intacto sin mazorcas,[3]Someter automáticamente a Zombis con cajita sin mazorcas,[4]Valiente sin mazorcas,[5]Valiente dividido sin mazorcas,[6]Atrás sin mazorcas,[7]Súper adelante sin mazorcas,[8]Príncipe sin mazorcas,[9]Reloj mecánico sin mazorcas,[10]Sin laterales ni mazorcas,[11]Reloj de cuarzo sin mazorcas,[12]Sin girasoles ni mazorcas,[13]Cuadrado sin gasosetas ni mazorcas,[14]56 filas aceleradas sin gasosetas ni mazorcas,[15]1 Mazorcañón con supresión,[16]Pequeño 2 mazorcas,[17]Valiente 2 mazorcas,[18]2 mazorcas nuclear,[19]Media 2 mazorcas,[20]Cuadrado 2 mazorcas,[21]2 mazorcas clásico,[22]Speedrun 3 mazorcas,[23]Tai Chi 4 mazorcas,[24]4 mazorcas metálico,[25]Cuadrado 4 mazorcas,[26]4 mazorcas verde,[27]4 mazorcas sin agua,[28]Diamante 4 mazorcas,[29]4 mazorcas sin laterales,[30]Retorno nuclear 4 mazorcas,[31]4 mazorcas clásico,[32]Valiente 4 mazorcas,[33]4 mazorcas atrás,[34]4 mazorcas tradicional,[35]Media 5 mazorcas,[36]Dispersión 5 mazorcas,[37]Corazón 5 mazorcas,[38]6 mazorcas sin tierra,[39]6 mazorcas sin agua,[40]6 mazorcas verde,[41]Habitación Zen repleta de flores y plantas,[42]6 mazorcas sin laterales,[43]Lanzamaíz 6 mazorcas,[44]Bomba aérea 6 mazorcas,[45]Súper atrás 6 mazorcas,[46]Cuadrado 6 mazorcas,[47]Rima de la mariposa,[48]Una cucharada de bolitas de sopa dulce,[49]7 mazorcas separado,[50]Conejo de jade,[51]8 mazorcas sin calabazas,[52]Árbol de navidad 8 mazorcas,[53]Árbol de navidad centrado 8 mazorcas,[54]Rectangular 8 mazorcas,[55]8 mazorcas sin laterales,[56]Yin y Yang 8 mazorcas,[57]Lenteja de agua 8 mazorcas,[58]8 mazorcas atrás,[59]Para alimentar a un delfín,[60]Lanzamaíz 8 mazorcas,[61]8 mazorcas clásico,[62]Mar de flores 8 mazorcas,[63]C2 8 mazorcas,[64]Separación 8 mazorcas[65]Full-simetrico 8 mazorcas,[66]3C 8 mazorcas,[67]Lámpara de pie 8 mazorcas,[68]9 mazorcas,[69]Cuadrado 9 mazorcas,[70]C6i 9 mazorcas,[71]Corazón nueve mazorcas,[72]9 mazorcas alternativos,[73]2 mazorcas,[74]Hexagrama 10 mazorcas,[75]Hexágono 10 mazorcas,[76]Cuadrado 10 mazorcas,[77]Diamante 10 mazorcas,[78]10 mazorcas simplificado,[79]10 mazorcas atrás,[80]10 mazorcas clásico,[81]Para encarcelar a 6 zombis,[82]Diagonal 10 mazorcas,[83]Cubo de Rubik 10 mazorcas,[84]Hamburguesa de Dave,[85]Cóctel,[86]Una cucharada de bolitas de sopa dulce 12 mazorcas,[87]Jarrón de porcelana 12 mazorcas,[88]Media 12 mazorcas,[89]Simplificado 12 mazorcas,[90]12 mazorcas clásico,[91]12 mazorcas valiente,[92]Lluvia de hielo 12 mazorcas (remodelado),[93]Lluvia de hielo 12 mazorcas (remodelado x2),[94]Tarjeta morada individual 12 mazorcas,[95]Columna sin laterales 12 mazorcas,[96]12 mazorcas sin laterales,[97]12 mazorcas sin agua,[98]Tarjeta blanca pura inminente 12 mazorcas,[99]Patio trasero 12 mazorcas,[100]Lanzamaíz 8 mazorcas,[101]Dos hileras aceleradas 12 mazorcas,[102]12 mazorcas frente,[103]Escaleras y Gasosetas 12 mazorcas,[104]Jun Hai 12 mazorcas,[105]Un poema para el arpa,[106]Flor de ciruelo 13 mazorcas,[107]Última orden,[108]Linterna de hielo 14 mazorcas,[109]Tai Chi 14 mazorcas,[110]4 mazorcas real,[111]Palo de Dios 14 mazorcas,[112]14 mazorcas sin laterales,[113]Deslizamiento de tiempo 14 mazorcas,[114]Diamante 15 mazorcas,[115]15 mazorcas sin laterales,[116]2 mazorcas real,[117]Caja de hielo 16 mazorcas,[118]Anillo de mazorcas 12 girasoles,[119]Hielo individual 16 mazorcas,[120]16 mazorcas simétrico,[121]16 mazorcas sin laterales,[122]Deslizamiento 16 mazorcas,[123]Doble hielo 16 mazorcas,[124]Súper adelante 16 mazorcas,[125]16 mazorcas valiente,[126]16 mazorcas clásico,[127]Línea en zigzag 16 mazorcas,[128]Pulmón 18 mazorcas (extremo),[129]18 mazorcas puro,[130]18 mazorcas real,[131]Alma de hielo 18 mazorcas,[132]Bomba de cola 18 mazorcas,[133]18 mazorcas clásico,[134]20 mazorcas puro,[135]Bomba aérea 20 mazorcas,[136]Rastrillo 20 mazorcas,[137]20 mazorcas nuevo,[138]20 mazorcas sin melonpultas congeladas,[139]El camino de la desesperación,[140]21 mazorcas,[141]22 mazorcas nuevo,[142]22 mazorcas,[143]22 mazorcas sin melonpultas congeladas,[144]22 mazorcas frente,[145]24 mazorcas,[146]Carne de cañón 24 mazorcas,[147]Protector de setas miedicas (extremo)
 
 [MOD_122_LABEL]
 Colocar formación
@@ -994,7 +994,7 @@ Las opciones de juego no son las de la repetición (recolección automática, ni
 El otro jugador usa otra versión del modo en línea.
 
 [ONLINE_PEER_OTHER_OPTIONS]
-Las opciones de juego no coinciden (recolección automática, niveles de PC, tienda, cañón de maíz, inclinación).
+Las opciones de juego no coinciden (recolección automática, niveles de PC, tienda, Mazorcañón, inclinación).
 
 [ONLINE_PEER_OTHER_PLANTS]
 Los dos perfiles no tienen las mismas plantas desbloqueadas.
@@ -1132,7 +1132,7 @@ Repeticiones
 Adaptación automática
 
 [OPT_ADVANCETX_AUTO_ADAPT_INFO]
-Adapta la imagen a la resolución del teléfono: en una pantalla alargada se ve más del juego a los lados, como al estirar la ventana en el PC. Respeta la muesca y las esquinas redondeadas. Con ella activada, el ancho manual de la vista no se usa.
+Adapta la imagen a la resolución del teléfono: en una pantalla alargada se ve más del juego a los lados, como al estirar la ventana en el PC. Respeta la muesca y las esquinas redondeadas. Con la opción activada, el ancho manual de la vista no se usa.
 
 [INT_ADVANCETX_VIEW_WIDTH_LABEL]
 Ancho de la vista
