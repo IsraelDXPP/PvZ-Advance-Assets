@@ -1151,3 +1151,9 @@ Restablecer pantalla
 
 [DLG_SCREEN_RESET_INFO]
 Devuelve la adaptación automática, la pantalla completa, la proporción, la escala y el ancho de vista a su valor original.
+
+[VS_ADDON_BALANCE]
+Ajuste de balance
+
+[VS_ADDON_EXTRA_SLOTS]
+Slots extra
