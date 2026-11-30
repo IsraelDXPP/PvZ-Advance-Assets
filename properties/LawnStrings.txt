@@ -4444,9 +4444,6 @@ Seleccionar
 [BACK]
 Atrás
 
-[USE_DPAD]
-Seleccionar
-
 [CHANGE_PAGES]
 Cambiar páginas
 
@@ -4547,9 +4544,6 @@ Controles
 
 [HELP_TEXT_2_BUMPERS]
 <L><R> Elegir sobre de semillas
-
-[HELP_TEXT_2_START]
-<S> Iniciar juego
 
 [HELP_TEXT_2_B]
 <B> Cavar
