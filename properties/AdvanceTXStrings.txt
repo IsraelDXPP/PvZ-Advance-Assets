@@ -138,6 +138,30 @@ Copia de partidas
 [OPT_ADVANCETX_AUTO_BACKUP_INFO]
 Guarda las últimas 20 copias de tus partidas al abrir el juego. Se aplica al reiniciar.
 
+[OPT_ADVANCETX_WINDOW_FULLSCREEN_LABEL]
+Modo pantalla completa
+
+[OPT_ADVANCETX_WINDOW_FULLSCREEN_INFO]
+La ventana ocupa todo el monitor, sin bordes. También se cambia con F11 o Alt+Enter.
+
+[OPT_ADVANCETX_SPEED_BUTTONS_LABEL]
+Botones de velocidad
+
+[OPT_ADVANCETX_SPEED_BUTTONS_INFO]
+Botones para ralentizar, pausar y acelerar sobre la barra de progreso del nivel, como en PvZ Advance (de 0.25x a 3x). No salen en partidas en línea ni en Versus.
+
+[OPT_LAWN_NATIVE_RESOLUTION_LABEL]
+Imagen nítida
+
+[OPT_LAWN_NATIVE_RESOLUTION_INFO]
+Dibuja el juego a la resolución de tu pantalla en vez de a 720 y luego estirarlo. Apágala si el juego va lento en tu equipo.
+
+[OPT_ADVANCETX_X360_COLOR_LABEL]
+Color de Xbox 360
+
+[OPT_ADVANCETX_X360_COLOR_INFO]
+Aplica a toda la imagen la curva de gamma con la que la Xbox 360 manda el juego a la tele: los tonos medios quedan más oscuros y los colores más intensos, como se ve en la consola.
+
 [OPT_ADVANCETX_FULLSCREEN_LABEL]
 Pantalla completa
 
@@ -284,8 +308,26 @@ J2 derecha
 [DLG_BACK]
 Volver
 
+[DLG_VERSION]
+Versión: compilación %d, %s
+
+[DLG_VERSION_NO_NUMBER]
+Versión: %s
+
 [DLG_PAGE]
 Página %d de %d
+
+[DLG_SECTIONS_CLOSE]
+Cerrar lista
+
+[DLG_SECTION_ENTRY]
+Página %d
+
+[DLG_SECTION_INFO]
+En esta sección: %s.
+
+[DLG_NUMBER_EDIT_INFO]
+Escribe el número y pulsa Intro para guardarlo (de %d a %d). Escape lo deja como estaba.
 
 [DLG_CHEAT_MENU_LABEL]
 Menú de trucos
@@ -456,7 +498,7 @@ Devuelve el tamaño, la opacidad y la posición (se mueve arrastrando) a su valo
 Pantalla >
 
 [DLG_SCREEN_DOOR_INFO]
-Proporción de la imagen, ampliación y llenar toda la pantalla.
+Pantalla completa, imagen nítida y la forma de la imagen.
 
 [DLG_SCREEN_TITLE]
 Pantalla
@@ -516,6 +558,78 @@ PvZ
 [MOD_ITEM0_LABEL]
 Común
 
+[MOD_ITEM11_LABEL]
+# Desbloquear todo no toca tu partida: al apagarlo todo vuelve como estaba
+
+[MOD_ITEM14_LABEL]
+Depuración
+
+[MOD_ITEM15_LABEL]
+Mostrar vida de plantas: 
+
+[MOD_ITEM18_LABEL]
+Mostrar vida de zombis:
+
+[MOD_ITEM22_LABEL]
+Mostrar información del juego:
+
+[MOD_ITEM25_LABEL]
+Diversión
+
+[MOD_ITEM38_LABEL]
+# ¡La vida es proporcional al cuadrado del tamaño!
+
+[MOD_ITEM39_LABEL]
+Lluvias:
+
+[MOD_ITEM44_LABEL]
+Efectos visuales:
+
+[MOD_ITEM50_LABEL]
+Ajustes del nivel
+
+[MOD_ITEM59_LABEL]
+Rondas de supervivencia infinita:
+
+[MOD_ITEM62_LABEL]
+# ¡Solo se puede saltar de ronda después de elegir semillas!
+
+[MOD_ITEM63_LABEL]
+Ajustes de ranuras de semillas
+
+[MOD_ITEM69_LABEL]
+Ajustes de proyectiles
+
+[MOD_ITEM80_LABEL]
+Lluvia de proyectiles:
+
+[MOD_ITEM83_LABEL]
+Ajustes de aparición
+
+[MOD_ITEM84_LABEL]
+Marca los tipos de zombi:
+
+[MOD_ITEM117_LABEL]
+Disposición del campo 
+
+[MOD_ITEM127_LABEL]
+Otros objetos:
+
+[MOD_ITEM131_LABEL]
+Remover:
+
+[MOD_ITEM137_LABEL]
+Misceláneo:
+
+[MOD_ITEM141_LABEL]
+Formaciones rápidas
+
+[MOD_ITEM144_LABEL]
+Exportar / importar formación:
+
+[MOD_ITEM148_LABEL]
+# Puedes colocar formaciones con el juego en pausa
+
 [MOD_1_LABEL]
 Sol ilimitado
 
@@ -543,20 +657,11 @@ Apagado,1.2x,1.5x,2x,2.5x,3x,5x,10x
 [MOD_82_LABEL]
 Completar nivel
 
-[MOD_ITEM9_LABEL]
-Depuración
-
-[MOD_ITEM10_LABEL]
-Mostrar vida de plantas: 
-
 [MOD_21_LABEL]
 Todas las plantas
 
 [MOD_22_LABEL]
 Mazorcañón y plantas resistentes
-
-[MOD_ITEM13_LABEL]
-Mostrar vida de zombis:
 
 [MOD_23_LABEL]
 Vida del cuerpo
@@ -567,17 +672,11 @@ Vida de casco y escudo
 [MOD_25_LABEL]
 Zombistein
 
-[MOD_ITEM17_LABEL]
-Mostrar información del juego:
-
 [MOD_26_LABEL]
 Aparición de zombis
 
 [MOD_27_LABEL]
 Cajas de colisión
-
-[MOD_ITEM20_LABEL]
-Diversión
 
 [MOD_6_LABEL]
 Quitar la niebla
@@ -612,14 +711,8 @@ Tamaño de zombis
 [MOD_47_LIST]
 Apagado,0.2x,0.4x,0.6x,0.8x,1x,1.2x,1.4x,1.6x,1.8x,2x
 
-[MOD_ITEM29_LABEL]
-# ¡La vida es proporcional al cuadrado del tamaño!
-
 [MOD_41_LABEL]
 Códigos secretos
-
-[MOD_ITEM31_LABEL]
-Ajustes del nivel
 
 [MOD_87_LABEL]
 Pausar la aparición de zombis
@@ -648,20 +741,11 @@ Cambiar el escenario
 [MOD_102_LIST]
 Apagado,Día,Noche,Piscina,Niebla,Tejado,Tejado nocturno,Jardín zen,Jardín de setas,Acuario
 
-[MOD_ITEM40_LABEL]
-Rondas de supervivencia infinita:
-
 [MOD_85_LABEL]
 Número de rondas
 
 [MOD_86_LABEL]
 Saltar a esa ronda
-
-[MOD_ITEM43_LABEL]
-# ¡Solo se puede saltar de ronda después de elegir semillas!
-
-[MOD_ITEM44_LABEL]
-Ajustes de ranuras de semillas
 
 [MOD_141_LABEL]
 Lado de las ranuras
@@ -686,9 +770,6 @@ Semilla de planta imitada
 
 [MOD_145_LABEL]
 Reemplazar semilla
-
-[MOD_ITEM50_LABEL]
-Ajustes de proyectiles
 
 [MOD_62_LABEL]
 Daño en cada fotograma
@@ -716,12 +797,6 @@ Prohibir mazorca
 
 [MOD_68_LABEL]
 Prohibir proyectil estrella
-
-[MOD_ITEM59_LABEL]
-Ajustes de aparición
-
-[MOD_ITEM60_LABEL]
-Marca los tipos de zombi:
 
 [MOD_200_LABEL]
 Zombi (siempre aparece en modo natural)
@@ -822,9 +897,6 @@ Apagado,Natural (el juego elige los zombis de cada oleada),Extremo (reparte los 
 [MOD_242_LABEL]
 Aplicar aparición
 
-[MOD_ITEM93_LABEL]
-Disposición del campo 
-
 [MOD_101_LABEL]
 Escalera al plantar calabaza
 
@@ -861,9 +933,6 @@ Ninguno,Zombi,Zombi abanderado,Zombi caracono,Saltador de pértiga,Zombi caracub
 [MOD_109_LABEL]
 Añadir zombi
 
-[MOD_ITEM102_LABEL]
-Otros objetos:
-
 [MOD_114_LABEL]
 Añadir lápida
 
@@ -872,9 +941,6 @@ Añadir escalera
 
 [MOD_111_LABEL]
 Restaurar cortacéspedes
-
-[MOD_ITEM106_LABEL]
-Remover:
 
 [MOD_112_LABEL]
 Remover todas las plantas
@@ -891,9 +957,6 @@ Remover todas las escaleras
 [MOD_113_LABEL]
 Remover todos los cortacéspedes
 
-[MOD_ITEM112_LABEL]
-Misceláneo:
-
 [MOD_9_LABEL]
 Hipnotizar a todos los zombis
 
@@ -902,9 +965,6 @@ Congelar a todos los zombis
 
 [MOD_11_LABEL]
 Activar todos los cortacéspedes
-
-[MOD_ITEM116_LABEL]
-Formaciones rápidas
 
 [MOD_121_LABEL]
 Formación para piscina
@@ -915,9 +975,6 @@ Ninguna,[0]Reloj radio sin mazorcas,[1]Minimalista sin mazorcas,[2]Pseudo-Intact
 [MOD_122_LABEL]
 Colocar formación
 
-[MOD_ITEM119_LABEL]
-Exportar / importar formación:
-
 [MOD_123_LABEL]
 Copiar código de formación
 
@@ -927,14 +984,17 @@ Pegar código de formación
 [MOD_125_LABEL]
 Colocar formación
 
-[MOD_ITEM123_LABEL]
-# Puedes colocar formaciones con el juego en pausa
-
 [OPT_ADVANCETX_HOUSE_TINT_LABEL]
 Tinte azul de la casa (Xbox 360)
 
 [OPT_ADVANCETX_HOUSE_TINT_INFO]
 La casa del menú principal se ve azul translúcida como en la Xbox 360. Desactívalo para ver la casa con sus colores normales. Se aplica al abrir el menú principal.
+
+[OPT_ADVANCETX_SHOW_FPS_LABEL]
+Contador de FPS
+
+[OPT_ADVANCETX_SHOW_FPS_INFO]
+Muestra los fotogramas por segundo en la esquina inferior derecha, como el contador de depuración de la Xbox 360.
 
 [ONLINE_LOBBY_TITLE]
 Sala en línea
@@ -1132,7 +1192,7 @@ Repeticiones
 Adaptación automática
 
 [OPT_ADVANCETX_AUTO_ADAPT_INFO]
-Adapta la imagen a la resolución del teléfono: en una pantalla alargada se ve más del juego a los lados, como al estirar la ventana en el PC. Respeta la muesca y las esquinas redondeadas. Con la opción activada, el ancho manual de la vista no se usa.
+Adapta la imagen a la resolución del teléfono: en una pantalla alargada se ve más del juego a los lados, como al estirar la ventana en el PC. Ocupa toda la pantalla, también la zona de la muesca. Con la opción activada, el ancho manual de la vista no se usa.
 
 [INT_ADVANCETX_VIEW_WIDTH_LABEL]
 Ancho de la vista
@@ -1155,5 +1215,100 @@ Devuelve la adaptación automática, la pantalla completa, la proporción, la es
 [VS_ADDON_BALANCE]
 Ajuste de balance
 
+[VS_ADDON_BALANCE]
+Ajuste de balance
+
 [VS_ADDON_EXTRA_SLOTS]
 Slots extra
+
+[UPDATE_TITLE]
+¡Hay una versión nueva!
+
+[UPDATE_BODY]
+Tu copia de PvZ AdvanceTX es más antigua que la última versión publicada. Únete al servidor de Discord para descargar la actualización y enterarte de las novedades.
+
+[UPDATE_VERSIONS]
+Tu versión: %s  -  Última: %s
+
+[UPDATE_JOIN]
+Unirse al servidor
+
+[UPDATE_CLOSE]
+Cerrar
+
+// AdvanceTX's own cheats, at the end of the menu.
+
+[MOD_129_LABEL]
+Lluvia de soles
+
+[MOD_150_LABEL]
+Tipo de sol de la lluvia
+
+[MOD_150_LIST]
+Sol normal,Sol pequeño,Sol grande,Variado
+
+[MOD_136_LABEL]
+Lluvia de monedas
+
+[MOD_137_LABEL]
+Tipo de moneda de la lluvia
+
+[MOD_137_LIST]
+Plata,Oro,Diamante,Variado
+
+[MOD_138_LABEL]
+Dinero infinito
+
+[MOD_126_LABEL]
+Pala de oro (devuelve el sol de la planta)
+
+[MOD_139_LABEL]
+Desbloquear todo
+
+[MOD_12_LABEL]
+Plantar en toda la columna
+
+[MOD_128_LABEL]
+Plantas aleatorias
+
+[MOD_166_LABEL]
+Guante de mantequilla
+
+[MOD_127_LABEL]
+Los zombis se atacan entre sí
+
+[MOD_164_LABEL]
+Zombis mártires (explotan al morir)
+
+[MOD_119_LABEL]
+Hipnotizar los zombis que añades
+
+[MOD_165_LABEL]
+Proyectiles buscadores
+
+[MOD_163_LABEL]
+Mantequilla al impactar
+
+[MOD_163_LIST]
+Apagado,10%,25%,50%,75%,100%
+
+[MOD_160_LABEL]
+Lluvia de proyectiles
+
+[MOD_161_LABEL]
+Tipo de proyectil de la lluvia
+
+[MOD_161_LIST]
+Guisante,Guisante de hielo,Bola de fuego,Col,Melón,Maíz,Mantequilla,Variado
+
+[MOD_132_LABEL]
+Contorno de plantas
+
+[MOD_133_LABEL]
+Contorno de zombis
+
+[MOD_134_LABEL]
+Soles neón
+
+[MOD_135_LABEL]
+Proyectiles neón
