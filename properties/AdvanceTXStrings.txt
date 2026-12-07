@@ -156,6 +156,12 @@ Imagen nítida
 [OPT_LAWN_NATIVE_RESOLUTION_INFO]
 Dibuja el juego a la resolución de tu pantalla en vez de a 720 y luego estirarlo. Apágala si el juego va lento en tu equipo.
 
+[OPT_ADVANCETX_VSYNC_LABEL]
+Sincronización vertical (VSync)
+
+[OPT_ADVANCETX_VSYNC_INFO]
+Muestra cada imagen al ritmo de tu pantalla, sin cortes. Si la apagas, los FPS no tienen límite.
+
 [OPT_ADVANCETX_X360_COLOR_LABEL]
 Color de Xbox 360
 
@@ -1312,3 +1318,445 @@ Soles neón
 
 [MOD_135_LABEL]
 Proyectiles neón
+
+// ===== Strings of the free build (Spanish), used when properties/LawnStrings.txt has no such key =====
+
+[ACHIEVEMENT_HOME_SECURITY]
+Seguridad del jardín
+
+[ACHIEVEMENT_HOME_SECURITY_TEXT]
+¡Conquistaste tu primera aventura como una cortadora de césped en el brunch! ¡Wabby Wabbo!
+
+[ACHIEVEMENT_MORTICULTURALIST]
+Morticultor
+
+[ACHIEVEMENT_MORTICULTURALIST_TEXT]
+Hazte con las 49 plantas (incluyendo las de la tienda de Crazy Dave).
+
+[ACHIEVEMENT_IMMORTAL]
+Vivo y plantando
+
+[ACHIEVEMENT_IMMORTAL_TEXT]
+Consigue 40 banderas en Supervivencia Infinito.
+
+[ACHIEVEMENT_SOILPLANTS]
+Ensucia tus plantas
+
+[ACHIEVEMENT_SOILPLANTS_TEXT]
+Planta 10 Lanzaguisantes en un nivel normal.
+
+[ACHIEVEMENT_CLOSESHAVE]
+A toda costa
+
+[ACHIEVEMENT_CLOSESHAVE_TEXT]
+Supera cualquier nivel tras haber usado todas las cortadoras de césped.
+
+[ACHIEVEMENT_CHOMP]
+Ñam ñam ñam
+
+[ACHIEVEMENT_CHOMP_TEXT]
+Detén la horda usando solo el Girasol, la Nuez y la Planta carroñívora en cualquier nivel.
+
+[ACHIEVEMENT_VERSUS]
+Versus
+
+[ACHIEVEMENT_VERSUS_TEXT]
+Gana 5 partidas seguidas en el modo Versus.
+
+[ACHIEVEMENT_GARG]
+Choque de titanes
+
+[ACHIEVEMENT_GARG_TEXT]
+Derrota a un Gargantuar.
+
+[ACHIEVEMENT_COOP]
+ZFF's 4 Evr
+
+[ACHIEVEMENT_COOP_TEXT]
+Completa Bolos de nueces cooperativo.
+
+[ACHIEVEMENT_SHOP]
+Tienda
+
+[ACHIEVEMENT_SHOP_TEXT]
+Gasta al menos 25.000 monedas en la tienda de Crazy Dave. Gastado: {coin}
+
+[ACHIEVEMENT_EXPLODONATOR]
+Explonador
+
+[ACHIEVEMENT_EXPLODONATOR_TEXT]
+Elimina a 10 zombis de tamaño completo con una sola Petacereza.
+
+[ACHIEVEMENT_TREE]
+Ramas sabias
+
+[ACHIEVEMENT_TREE_TEXT]
+Haz crecer el Árbol de la Sabiduría hasta 100 pies.
+
+[ACHIEVEMENT_SPUDOW]
+¡¡PLACA!!
+
+[ACHIEVEMENT_SPUDOW_TEXT]
+Haz saltar por los aires a un zombi con una Patatapum.
+
+[ACHIEVEMENT_DONT_PEA_IN_POOL]
+Piscina sin guisantes
+
+[ACHIEVEMENT_DONT_PEA_IN_POOL_TEXT]
+Completa un nivel con piscina de día sin usar Lanzaguisantes de ningún tipo.
+
+[ACHIEVEMENT_ROLL_SOME_HEADS]
+Rodarán cabezas
+
+[ACHIEVEMENT_ROLL_SOME_HEADS_TEXT]
+Derriba a 5 zombis con una sola Nuez.
+
+[ACHIEVEMENT_GROUNDED]
+En sus puestos
+
+[ACHIEVEMENT_GROUNDED_TEXT]
+Completa un nivel de tejado normal sin usar ninguna planta catapulta.
+
+[ACHIEVEMENT_ZOMBOLOGIST]
+Zombiólogo
+
+[ACHIEVEMENT_ZOMBOLOGIST_TEXT]
+Descubre al Zombi Yeti.
+
+[ACHIEVEMENT_PENNY_PINCHER]
+La pela es la pela
+
+[ACHIEVEMENT_PENNY_PINCHER_TEXT]
+Recoge 30 monedas seguidas en un nivel sin que desaparezca ninguna.
+
+[ACHIEVEMENT_SUNNY_DAYS]
+Días de sol
+
+[ACHIEVEMENT_SUNNY_DAYS_TEXT]
+Acumula 8.000 soles en un solo nivel.
+
+[ACHIEVEMENT_GOOD_MORNING]
+Amargo despertar
+
+[ACHIEVEMENT_GOOD_MORNING_TEXT]
+Completa un nivel de día plantando solo Setas y Granos de café.
+
+[ACHIEVEMENT_NO_FUNGUS_AMONG_US]
+Yo no tengo hongos
+
+[ACHIEVEMENT_NO_FUNGUS_AMONG_US_TEXT]
+Completa un nivel de noche sin plantar ninguna Seta.
+
+[ACHIEVEMENT_BORN_SURVIVOR]
+Por los pelos
+
+[ACHIEVEMENT_BORN_SURVIVOR_TEXT]
+Elimina al último zombi de un nivel con la cortadora de césped.
+
+[ACHIEVEMENT_ICE_AGE]
+20 bajo cero
+
+[ACHIEVEMENT_ICE_AGE_TEXT]
+Paraliza a 20 zombis de tamaño completo con una sola Seta congelada.
+
+[ACHIEVEMENT_INDUSTRIOUS]
+Poder floral
+
+[ACHIEVEMENT_INDUSTRIOUS_TEXT]
+Llega a tener 10 Birasoles vivos en un solo nivel.
+
+[ACHIEVEMENT_JUDGEMENT_NIGHT]
+Pirómano
+
+[ACHIEVEMENT_JUDGEMENT_NIGHT_TEXT]
+Supera un nivel usando solo plantas explosivas para matar zombis.
+
+[ACHIEVEMENT_LAWN_MOWER_MAN]
+El cortador de césped
+
+[ACHIEVEMENT_LAWN_MOWER_MAN_TEXT]
+Elimina a 10 zombis con una sola cortadora de césped.
+
+[ACHIEVEMENT_MEX_WINTER_SPORTS]
+Enchilada
+
+[ACHIEVEMENT_MEX_WINTER_SPORTS_TEXT]
+3 bobsleighs y Jalapeños. Mezclar bien durante un nivel.
+
+[ACHIEVEMENT_DEFCORN_5]
+Mazo Mazorcañones
+
+[ACHIEVEMENT_DEFCORN_5_TEXT]
+Planta 5 Mazorcañones en un solo nivel.
+
+[ACHIEVEMENT_SQUASHED]
+Pisando fuerte
+
+[ACHIEVEMENT_SQUASHED_TEXT]
+Aplasta a 5 zombis con una sola Apisonaflor.
+
+[ACHIEVEMENT_SURVIVE_IN_DARK]
+Fe ciega
+
+[ACHIEVEMENT_SURVIVE_IN_DARK_TEXT]
+Completa un nivel con mucha niebla sin usar Planternas ni Treboladores.
+
+[ACHIEVEMENT_POOLS_CLOSED]
+La piscina está cerrada
+
+[ACHIEVEMENT_POOLS_CLOSED_TEXT]
+Supera un nivel de piscina sin usar plantas acuáticas.
+
+[ACHIEVEMENT_WINTER_COMES]
+Al fresco melón
+
+[ACHIEVEMENT_WINTER_COMES_TEXT]
+Planta una Melonpulta congelada en cada línea.
+
+[ACHIEVEMENT_SECOND_OPINION]
+¡Por el amor de dos!
+
+[ACHIEVEMENT_SECOND_OPINION_TEXT]
+Modo Aventura completado
+
+[ACHIEVEMENT_LUCKY_SPIN]
+Ronda afortunada
+
+[ACHIEVEMENT_LUCKY_SPIN_TEXT]
+Obtén 3 diamantes en la Tragaperras.
+
+[ACHIEVEMENT_CHILLI_FREE]
+Sin picante
+
+[ACHIEVEMENT_CHILLI_FREE_TEXT]
+Completa ¡Formen! ¡Arr! sin usar jalapeños.
+
+[ACHIEVEMENT_ENLIGHTENED]
+Iluminado
+
+[ACHIEVEMENT_ENLIGHTENED_TEXT]
+Consigue todas las plantas del Jardín Zen, del Acuario Zen y del Jardín de Setas.
+
+[ACHIEVEMENT_SULTAN]
+Joyero Macabro
+
+[ACHIEVEMENT_SULTAN_TEXT]
+Mejora todas tus plantas en Bezombied.
+
+[ACHIEVEMENT_GREENFINGERS]
+Jardinero
+
+[ACHIEVEMENT_GREENFINGERS_TEXT]
+Haz crecer 10 plantas del Jardín Zen hasta su tamaño completo.
+
+[ACHIEVEMENT_WALL_NUT_ATTACK]
+Ataque No-Ez
+
+[ACHIEVEMENT_WALL_NUT_ATTACK_TEXT]
+Termina Vegezombis sin usar Nueces, Nueces Cáscara-rabias o Calabazas
+
+[ACHIEVEMENT_BEYOND_GRAVE]
+Ultratumba
+
+[ACHIEVEMENT_BEYOND_GRAVE_TEXT]
+Supera todos los minijuegos.
+
+[ACHIEVEMENT_PEKING]
+Pekín exprés
+
+[ACHIEVEMENT_PEKING_TEXT]
+¿Cuánto tardarás en cavar hasta China?
+
+[ACHIEVEMENT_SHOOTING_STAR]
+Estrella fugaz
+
+[ACHIEVEMENT_SHOOTING_STAR_TEXT]
+Completa Viendo las estrellas antes de que aparezca el primer Zombi abanderado.
+
+[ACHIEVEMENT_SOL]
+Sol Invictus
+
+[ACHIEVEMENT_SOL_TEXT]
+Completa El último batallón con 2.000 de sol restante.
+
+[ACHIEVEMENT_SPROING]
+¡Doing! ¡Doing!
+
+[ACHIEVEMENT_SPROING_TEXT]
+Completa Saltimbanquis sin usar Nueces cáscara-rabias o Magnetosetas.
+
+[ACHIEVEMENT_BETTER_OFF_DEAD]
+Mejor muerto
+
+[ACHIEVEMENT_BETTER_OFF_DEAD_TEXT]
+Consigue una racha de 10 en Yo, Zombi Infinito.
+
+[ACHIEVEMENT_I_WIN]
+Yo, gano
+
+[ACHIEVEMENT_I_WIN_TEXT]
+Consigue los 9 trofeos de Yo, Zombi.
+
+[ACHIEVEMENT_SUN_DONT_SHINE]
+Donde no brilla el sol
+
+[ACHIEVEMENT_SUN_DONT_SHINE_TEXT]
+Completa el primer nivel de Yo, Zombi con 1.000 de sol restante.
+
+[ACHIEVEMENT_UNDEAD_SPACE]
+Undead Space
+
+[ACHIEVEMENT_UNDEAD_SPACE_TEXT]
+Aumenta tu montón de zombis en el espacio exterior.
+
+[ACHIEVEMENT_DISCO]
+La disco nunca morirá
+
+[ACHIEVEMENT_DISCO_TEXT]
+Hipnotiza al Zombi bailón.
+
+[ACHIEVEMENT_CHINA_SHOP]
+¡Estás que lo rompes!
+
+[ACHIEVEMENT_CHINA_SHOP_TEXT]
+Consigue una racha de 15 en Rompejarrones infinito.
+
+[ACHIEVEMENT_I_VASEBREAKER]
+¡Aplasta y destruye!
+
+[ACHIEVEMENT_I_VASEBREAKER_TEXT]
+Consigue los 9 trofeos de Rompejarrones.
+
+[ACHIEVEMENT_GOTCHA]
+¡Te pillé!
+
+[ACHIEVEMENT_GOTCHA_TEXT]
+Encuentra un Zombistein dentro de un jarrón usando una Planterna en Rompejarrones.
+
+[ACHIEVEMENT_LASTSTAND_ALL_LEVELS]
+De pie y esperándote
+
+[ACHIEVEMENT_LASTSTAND_ALL_LEVELS_TEXT]
+Completa los 5 niveles del Último Batallón
+
+[ACHIEVEMENT_LASTSTAND_ENDLESS_FLAGS]
+Héroe de Leyenda
+
+[ACHIEVEMENT_LASTSTAND_ENDLESS_FLAGS_TEXT]
+Completa 15 banderas en el Último Batallón infinito
+
+[ACHIEVEMENT_MALLET]
+¡Es Hora de Apalizar!
+
+[ACHIEVEMENT_MALLET_TEXT]
+Mata con mazos a 10 Zombisteins en el Último Batallón infinito.
+
+[ACHIEVEMENT_PEKING_AWARD_TEXT]
+¡Bien! Has llegado a China en {TIME_LEFT_DECIMAL},{TIME_RIGHT_DECIMAL} segundos. ¿Puedes ir más rápido?
+
+[BUTTERED_POPCORN]
+Palomitas de mantequilla
+
+[LASTSTAND_1]
+El Último Batallón - Día
+
+[LASTSTAND_2]
+El Último Batallón - Noche
+
+[LASTSTAND_3]
+El Último Batallón - Piscina
+
+[LASTSTAND_4]
+El Último Batallón - Niebla
+
+[LASTSTAND_5]
+El Último Batallón - Tejado
+
+[LASTSTAND_ENDLESS]
+El Último Batallón infinito
+
+[LASTSTAND_PACK]
+Paquete "Último Batallón"
+
+[LASTSTAND_PACK_DESC]
+{NORMAL}A esto hemos llegado. ¡Solo un selecto grupo de plantas se interpone entre los zombis y tus sesos! El sol es limitado, así que tendrás que diseñar estrategias que puedan hacer frente a 4 excepcionales niveles de hordas zombis. Y para el que esté hambriento de épica, que pruebe el Último Batallón infinito. ¿Podrás ofrecer una resistencia tan heróica que la historia se haga eco?
+
+[LAST_STAND_DESC]
+{NORMAL}¡Se acabó el buen tiempo! Intenta crear una defensa sólida con una cantidad limitada de sol y reza para que resista el ataque.
+
+[LASTSTAND_SELL_PLANTS_TITLE]
+¡PLANTA DAÑADA!
+
+[LASTSTAND_SELL_PLANTS_MSG]
+No puedes vender esta planta porque está dañada. ¿La quieres quitar de todos modos?
+
+[MALLET_IN_GAME_PURCHASE_TITLE]
+NO HAY MAZOS
+
+[MALLET_IN_GAME_PURCHASE_DESCRIPTION]
+¡No tienes mazos! ¿Quieres usar uno ahora por 1.000 monedas?
+
+[TUTORIAL_MALLET_START]
+¡Los zombis no pueden contra los mazos! Toca el mazo para usarlo ahora.
+
+[TUTORIAL_MALLET_MIDDLE]
+¡Ahora APALIZA TANTOS ZOMBIS COMO PUEDAS!
+
+[TUTORIAL_MALLET_ZERO_MALLETS_1]
+Use coins to purchase mallets!
+
+[TUTORIAL_MALLET_ZERO_MALLETS_2]
+You can also purchase mallets in Crazy Dave's Shop.
+
+[TUTORIAL_LASTSTAND_SHOVEL]
+Mientras que no haya zombis, podrás vender las plantas por su valor total de sol. ¡Las plantas dañadas no pueden venderse!
+
+[CRAZY_DAVE_2065]
+¡Los mazos sirven para apalizar zombis cuando juegues al Último Batallón!
+
+[CRAZY_DAVE_2041]
+{SHAKE}Mmmmmmm... ¡Riquísimo! {MOUTH_BIG_SMILE} {SCREAM}
+
+[CRAZY_DAVE_3010]
+¡Palomitas de mantequilla!{SCREAM}
+
+[CRAZY_DAVE_3011]
+¡Ve tocando a los zombis con tu dedo de mantequilla para amontonarlos junto a la piscina!
+
+[CRAZY_DAVE_3012]
+¡Y luego deja que prueben tus mazorcañones!{MOUTH_BIG_SMILE}
+
+[UNLOCK_MINI_GAME_PACK_WITH_PRICE]
+¿Desbloquear 8 minijuegos por {COINS} monedas?
+
+[UNLOCK_MINI_GAME_WITH_PRICE]
+¿Desbloquear este minijuego por {COINS} monedas?
+
+[REMAINING_BALANCE]
+Monedas: {COINS}
+
+[MODE_LEADERBOARD_LASTSTAND]
+Último batallón banderas infinitas
+
+[MODE_LEADERBOARD_ZOMBIESKILLED]
+Zombis destruidos
+
+[PRESENT]
+Más modos de juego
+
+[PRESENT_DESCRIPTION]
+Puedes ver más modos de juego en el menú principal.
+
+[FOUND_PRESENT]
+¡Más modos de juego desbloqueados!
+
+[ACHIEVEMENT_GRANTED]
+¡Logro desbloqueado: {achievement}!
+
+// What the crow says on the main menu about the signs this edition adds (by widget id).
+
+[CROW_SELECTION_22]
+Haz un zombi a tu gusto.
+
+[CROW_SELECTION_23]
+Juega cualquier nivel de la aventura, el que más te apetezca.

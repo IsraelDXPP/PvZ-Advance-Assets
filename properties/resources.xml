@@ -235,6 +235,7 @@
   
 <Image id="BUTTER_ICON" path="butter_icon" />
 <Image id="HAMMER_ICON" path="hammer_icon"/>
+<Image id="SELECTORSCREEN_QUICKPLAY_FRAME" path="selectorscreen_quickplay_frame"/>
 
 <Image id="VS_STONE_DIRT" path="VS Stone dirt" />
 
