@@ -173,6 +173,12 @@ Cartas de semillas HD
 [OPT_ADVANCETX_HD_SEED_CARDS_INFO]
 Usa las cartas de la versión de iPad. Si la apagas, se ven las originales.
 
+[OPT_ADVANCETX_GREEN_IMITATER_CARDS_LABEL]
+Cartas imitadas verdes
+
+[OPT_ADVANCETX_GREEN_IMITATER_CARDS_INFO]
+Las cartas de la Imitadora se ven a color con un velo verde, como en iPad. Apagada, en gris como en consola.
+
 [OPT_ADVANCETX_EXTRA_CONTENT_LABEL]
 Contenido no oficial
 
