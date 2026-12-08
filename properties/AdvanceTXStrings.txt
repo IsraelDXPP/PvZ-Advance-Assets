@@ -6,6 +6,11 @@
 
 // Switches of the AdvanceTX Options screen: label and one-line explanation.
 
+// The main menu's Quick Play sign while the adventure is not finished.
+
+[QUICKPLAY_LOCKED_MESSAGE]
+¡Termina el modo Aventura para desbloquear el Juego rápido!
+
 [OPT_LAWN_AUTO_COLLECT_LABEL]
 Recolección automática
 
@@ -162,6 +167,18 @@ Sincronización vertical (VSync)
 [OPT_ADVANCETX_VSYNC_INFO]
 Muestra cada imagen al ritmo de tu pantalla, sin cortes. Si la apagas, los FPS no tienen límite.
 
+[OPT_ADVANCETX_HD_SEED_CARDS_LABEL]
+Cartas de semillas HD
+
+[OPT_ADVANCETX_HD_SEED_CARDS_INFO]
+Usa las cartas de la versión de iPad. Si la apagas, se ven las originales.
+
+[OPT_ADVANCETX_EXTRA_CONTENT_LABEL]
+Contenido no oficial
+
+[OPT_ADVANCETX_EXTRA_CONTENT_INFO]
+Partida rápida, Explotonuez, Último Batallón con su página de la tienda y Palomitas con mantequilla.
+
 [OPT_ADVANCETX_X360_COLOR_LABEL]
 Color de Xbox 360
 
@@ -216,6 +233,30 @@ Botón Y (martillo)
 
 [OVERLAY_PAUSE]
 Pausa
+
+[OVERLAY_L]
+Botón L
+
+[OVERLAY_R]
+Botón R
+
+[OVERLAY_LT]
+Gatillo LT
+
+[OVERLAY_RT]
+Gatillo RT
+
+[DLG_OV_SHORT_L]
+L
+
+[DLG_OV_SHORT_R]
+R
+
+[DLG_OV_SHORT_LT]
+LT
+
+[DLG_OV_SHORT_RT]
+RT
 
 // Two-player keyboard: the actions that can be rebound.
 
@@ -564,76 +605,76 @@ PvZ
 [MOD_ITEM0_LABEL]
 Común
 
-[MOD_ITEM11_LABEL]
+[MOD_ITEM13_LABEL]
 # Desbloquear todo no toca tu partida: al apagarlo todo vuelve como estaba
 
-[MOD_ITEM14_LABEL]
+[MOD_ITEM16_LABEL]
 Depuración
 
-[MOD_ITEM15_LABEL]
+[MOD_ITEM17_LABEL]
 Mostrar vida de plantas: 
 
-[MOD_ITEM18_LABEL]
+[MOD_ITEM20_LABEL]
 Mostrar vida de zombis:
 
-[MOD_ITEM22_LABEL]
+[MOD_ITEM24_LABEL]
 Mostrar información del juego:
 
-[MOD_ITEM25_LABEL]
+[MOD_ITEM27_LABEL]
 Diversión
 
-[MOD_ITEM38_LABEL]
+[MOD_ITEM40_LABEL]
 # ¡La vida es proporcional al cuadrado del tamaño!
 
-[MOD_ITEM39_LABEL]
+[MOD_ITEM41_LABEL]
 Lluvias:
 
-[MOD_ITEM44_LABEL]
+[MOD_ITEM46_LABEL]
 Efectos visuales:
 
-[MOD_ITEM50_LABEL]
+[MOD_ITEM52_LABEL]
 Ajustes del nivel
 
-[MOD_ITEM59_LABEL]
+[MOD_ITEM61_LABEL]
 Rondas de supervivencia infinita:
 
-[MOD_ITEM62_LABEL]
+[MOD_ITEM64_LABEL]
 # ¡Solo se puede saltar de ronda después de elegir semillas!
 
-[MOD_ITEM63_LABEL]
+[MOD_ITEM65_LABEL]
 Ajustes de ranuras de semillas
 
-[MOD_ITEM69_LABEL]
+[MOD_ITEM71_LABEL]
 Ajustes de proyectiles
 
-[MOD_ITEM80_LABEL]
+[MOD_ITEM82_LABEL]
 Lluvia de proyectiles:
 
-[MOD_ITEM83_LABEL]
+[MOD_ITEM85_LABEL]
 Ajustes de aparición
 
-[MOD_ITEM84_LABEL]
+[MOD_ITEM86_LABEL]
 Marca los tipos de zombi:
 
-[MOD_ITEM117_LABEL]
+[MOD_ITEM119_LABEL]
 Disposición del campo 
 
-[MOD_ITEM127_LABEL]
+[MOD_ITEM129_LABEL]
 Otros objetos:
 
-[MOD_ITEM131_LABEL]
+[MOD_ITEM133_LABEL]
 Remover:
 
-[MOD_ITEM137_LABEL]
+[MOD_ITEM139_LABEL]
 Misceláneo:
 
-[MOD_ITEM141_LABEL]
+[MOD_ITEM143_LABEL]
 Formaciones rápidas
 
-[MOD_ITEM144_LABEL]
+[MOD_ITEM146_LABEL]
 Exportar / importar formación:
 
-[MOD_ITEM148_LABEL]
+[MOD_ITEM150_LABEL]
 # Puedes colocar formaciones con el juego en pausa
 
 [MOD_1_LABEL]
@@ -1265,6 +1306,12 @@ Plata,Oro,Diamante,Variado
 [MOD_138_LABEL]
 Dinero infinito
 
+[MOD_167_LABEL]
+Mazo sin recarga
+
+[MOD_168_LABEL]
+Mazos infinitos
+
 [MOD_126_LABEL]
 Pala de oro (devuelve el sol de la planta)
 
@@ -1710,6 +1757,15 @@ You can also purchase mallets in Crazy Dave's Shop.
 
 [TUTORIAL_LASTSTAND_SHOVEL]
 Mientras que no haya zombis, podrás vender las plantas por su valor total de sol. ¡Las plantas dañadas no pueden venderse!
+
+[SHOP_7_TITLE]
+Explotonuez
+
+[SHOP_7_LABEL]
+Rueda por la línea y explota.
+
+[CRAZY_DAVE_2066]
+¡Explotonueces! Lánzalas por el césped y... {SCREAM}¡BUM!
 
 [CRAZY_DAVE_2065]
 ¡Los mazos sirven para apalizar zombis cuando juegues al Último Batallón!
