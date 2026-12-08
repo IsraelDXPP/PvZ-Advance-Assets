@@ -177,7 +177,7 @@ Usa las cartas de la versión de iPad. Si la apagas, se ven las originales.
 Contenido no oficial
 
 [OPT_ADVANCETX_EXTRA_CONTENT_INFO]
-Partida rápida, Explotonuez, Último Batallón con su página de la tienda y Palomitas con mantequilla.
+Partida rápida, Explotonuez, Último Batallón con su página de la tienda, Palomitas con mantequilla y los logros extra.
 
 [OPT_ADVANCETX_X360_COLOR_LABEL]
 Color de Xbox 360
@@ -1766,6 +1766,18 @@ Rueda por la línea y explota.
 
 [CRAZY_DAVE_2066]
 ¡Explotonueces! Lánzalas por el césped y... {SCREAM}¡BUM!
+
+[CRAZY_DAVE_2067]
+{NO_SOUND}{NO_CLICK}¡Este Brote misterioso irá a tu Jardín Zen!
+
+[CRAZY_DAVE_2068]
+{NO_SOUND}{NO_CLICK}¡Este brote misterioso de bronce irá a tu Jardín Zen! ¡Tiene una probabilidad del 25% de convertirse en alguna de las plantas que aún no tienes!
+
+[CRAZY_DAVE_2069]
+{NO_SOUND}{NO_CLICK}¡Este brote misterioso de plata irá a tu Jardín Zen! ¡Tiene una probabilidad del 50% de convertirse en alguna de las plantas que aún no tienes!
+
+[CRAZY_DAVE_2070]
+{NO_SOUND}{NO_CLICK}¡Este brote misterioso de oro irá a tu Jardín Zen! ¡Tiene una probabilidad del 100% de convertirse en alguna de las plantas que aún no tienes!
 
 [CRAZY_DAVE_2065]
 ¡Los mazos sirven para apalizar zombis cuando juegues al Último Batallón!
