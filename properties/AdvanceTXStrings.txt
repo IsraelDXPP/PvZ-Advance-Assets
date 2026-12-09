@@ -6,6 +6,11 @@
 
 // Switches of the AdvanceTX Options screen: label and one-line explanation.
 
+// The shop's button of the mobile and iPad interfaces while the shop is open.
+
+[SHOP_PLANTS_BUTTON]
+Plantas
+
 // The main menu's Quick Play sign while the adventure is not finished.
 
 [QUICKPLAY_LOCKED_MESSAGE]
@@ -39,19 +44,19 @@ Muestra los segundos que faltan para recargar cada paquete de semillas.
 Saltar video inicial
 
 [OPT_LAWN_NO_INTRO_VIDEO_INFO]
-No reproduce el video intro al abrir el juego. Se aplica al reiniciar.
+No reproduce el video intro al abrir el juego. Se nota la próxima vez que lo abras.
 
 [OPT_LAWN_MUSIC2_LABEL]
 Música ogg por pistas
 
 [OPT_LAWN_MUSIC2_INFO]
-Usa la música en ogg en lugar de la de XM. Se aplica al reiniciar.
+Usa la música en ogg en lugar de la de XM.
 
 [OPT_LAWN_TITLE_FOG_MASK_LABEL]
 Música "secreta" del menú principal
 
 [OPT_LAWN_TITLE_FOG_MASK_INFO]
-La música del menú principal se reproduce con la mezcla de canales del nivel de niebla, como en Xbox 360. Se aplica al reiniciar.
+La música del menú principal se reproduce con la mezcla de canales del nivel de niebla, como en Xbox 360.
 
 [OPT_ADVANCETX_XBOX_GLYPHS_LABEL]
 Botones de Xbox en los textos
@@ -69,7 +74,7 @@ Versus y Cooperativo abren una sala para jugar por red: uno es anfitrión y el o
 Modo gamepad
 
 [OPT_LAWN_GAMEPAD_MODE_INFO]
-Muestra los botones del control en los menús. Se aplica al reiniciar.
+Muestra los botones del control en los menús.
 
 [OPT_ADVANCETX_NO_TRASHCAN_LABEL]
 Sin Zombi basurero 
@@ -87,7 +92,7 @@ Muestra la planta transparente en la casilla donde la vas a plantar.
 Saltar logo de PopCap
 
 [OPT_ADVANCETX_SKIP_LOGO_INFO]
-No muestra la animación del logo de PopCap al abrir el juego. Se aplica al reiniciar.
+No muestra la animación del logo de PopCap al abrir el juego. Se nota la próxima vez que lo abras.
 
 [OPT_ADVANCETX_CLASSIC_PAUSE_LABEL]
 Pausa simple
@@ -141,7 +146,7 @@ En Arma Pesada, la torreta apunta inclinando el dispositivo.
 Copia de partidas
 
 [OPT_ADVANCETX_AUTO_BACKUP_INFO]
-Guarda las últimas 20 copias de tus partidas al abrir el juego. Se aplica al reiniciar.
+Guarda las últimas 20 copias de tus partidas al abrir el juego, y una al activarlo.
 
 [OPT_ADVANCETX_WINDOW_FULLSCREEN_LABEL]
 Modo pantalla completa
@@ -172,6 +177,21 @@ Cartas de semillas HD
 
 [OPT_ADVANCETX_HD_SEED_CARDS_INFO]
 Usa las cartas de la versión de iPad. Si la apagas, se ven las originales.
+
+[OPT_ADVANCETX_MOBILE_SEEDBANK_LABEL]
+Barra de semillas
+
+[OPT_ADVANCETX_MOBILE_SEEDBANK_INFO]
+La de PC y consola, la de móvil (columna a la izquierda) o la de iPad, cada una con su selector de plantas. Cooperativo, Versus y la tragaperras usan siempre la de consola.
+
+[DLG_SEEDBANK_PC]
+PC/Consola
+
+[DLG_SEEDBANK_MOBILE]
+Móvil
+
+[DLG_SEEDBANK_IPAD]
+iPad
 
 [OPT_ADVANCETX_GREEN_IMITATER_CARDS_LABEL]
 Cartas imitadas verdes
@@ -558,6 +578,9 @@ Pantalla
 
 // Cheat menu: interface text.
 
+[MODUI_TITLE]
+PvZ AdvanceTX
+
 [MODUI_SETTINGS]
 Ajustes del menú
 
@@ -591,14 +614,8 @@ Mantén pulsado CERRAR para quitar el menú
 [MODUI_CLOSED]
 Menú cerrado hasta reiniciar el juego
 
-[MODUI_NUMBER_TITLE]
-Introduce un número
-
 [MODUI_OK]
 ACEPTAR
-
-[MODUI_CANCEL]
-CANCELAR
 
 [MODUI_SUBTITLE_A]
 PvZ
@@ -1834,3 +1851,50 @@ Haz un zombi a tu gusto.
 
 [CROW_SELECTION_23]
 Juega cualquier nivel de la aventura, el que más te apetezca.
+
+// The Cloudy Day minigame: level names and the two weather warnings, as Replanted's Spanish has them.
+
+[CLOUDY_DAY_1]
+Día nublado: nivel 1
+
+[CLOUDY_DAY_2]
+Día nublado: nivel 2
+
+[CLOUDY_DAY_3]
+Día nublado: nivel 3
+
+[CLOUDY_DAY_4]
+Día nublado: nivel 4
+
+[CLOUDY_DAY_5]
+Día nublado: nivel 5
+
+[CLOUDY_DAY_6]
+Día nublado: nivel 6
+
+[CLOUDY_DAY_7]
+Día nublado: nivel 7
+
+[CLOUDY_DAY_8]
+Día nublado: nivel 8
+
+[CLOUDY_DAY_9]
+Día nublado: nivel 9
+
+[CLOUDY_DAY_10]
+Día nublado: nivel 10
+
+[CLOUDY_DAY_11]
+Día nublado: nivel 11
+
+[CLOUDY_DAY_12]
+Día nublado: nivel 12
+
+[CLOUDY_DAY_ENDLESS]
+Día nublado: Infinito
+
+[CLOUDS_ARE_ROLLING_IN]
+¡Se están formando nubarrones!
+
+[CLOUDS_ARE_ROLLING_OUT]
+¡Los nubarrones se están disipando!
