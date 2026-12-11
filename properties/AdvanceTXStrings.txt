@@ -2116,19 +2116,28 @@ Headcrab
 El zombi del cono, con bata y un headcrab.
 
 [DLG_PAUSE_ON_START_LABEL]
-Pausa al entrar
+Listos al continuar
 
 [DLG_PAUSE_ON_START_INFO]
-Cada nivel empieza detenido y espera a que pulses para jugar. Desactivado por defecto.
+Al continuar un nivel empezado, salen «Preparados, listos, ¡a plantar!» antes de seguir. Desactivado por defecto.
 
-[DLG_READY_HEADER]
-Listos para plantar
+[DLG_DYNAMIC_SKY_LABEL]
+Nubes dinámicas
 
-[DLG_READY_LINES]
-Pulsa cuando quieras empezar.
+[DLG_DYNAMIC_SKY_INFO]
+El cielo de Replanted se mueve detrás del fondo. Desactivado, se ve el cielo pintado de siempre. Desactivado por defecto.
 
-[DLG_READY_BUTTON]
-A plantar
+[DLG_SCREEN_SHAKE_LABEL]
+Sacudida de pantalla
+
+[DLG_SCREEN_SHAKE_INFO]
+La pantalla tiembla con las explosiones y los golpes, como en Replanted.
+
+[DLG_VIBRATION_LABEL]
+Vibración
+
+[DLG_VIBRATION_INFO]
+Vibran el mando o el teléfono con las explosiones y los ataques del Dr. Zomboss.
 
 [DLG_HEAD_PHYSICS_LABEL]
 Caída de cabeza

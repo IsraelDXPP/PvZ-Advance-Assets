@@ -148,6 +148,7 @@
   <Image id="IMAGE_SKY_NIGHTTIME_CLOUDS_4" path="images/replanted/sky/Nighttime_Clouds_4" />
   <Image id="IMAGE_SKY_NIGHTTIME_CLOUDS_5" path="images/replanted/sky/Nighttime_Clouds_5" />
   <Image id="IMAGE_SKY_SKY_CUT1" path="images/replanted/sky/sky_cut1" />
+  <Image id="IMAGE_SKY_SKY_CUT1UNSODDED" path="images/replanted/sky/sky_cut1unsodded" />
   <Image id="IMAGE_SKY_SKY_CUT2" path="images/replanted/sky/sky_cut2" />
   <Image id="IMAGE_SKY_SKY_CUT3" path="images/replanted/sky/sky_cut3" />
   <Image id="IMAGE_SKY_SKY_CUT4" path="images/replanted/sky/sky_cut4" />
