@@ -628,76 +628,76 @@ PvZ
 [MOD_ITEM0_LABEL]
 Común
 
-[MOD_ITEM13_LABEL]
+[MOD_ITEM14_LABEL]
 # Desbloquear todo no toca tu partida: al apagarlo todo vuelve como estaba
 
-[MOD_ITEM16_LABEL]
+[MOD_ITEM17_LABEL]
 Depuración
 
-[MOD_ITEM17_LABEL]
+[MOD_ITEM18_LABEL]
 Mostrar vida de plantas: 
 
-[MOD_ITEM20_LABEL]
+[MOD_ITEM21_LABEL]
 Mostrar vida de zombis:
 
-[MOD_ITEM24_LABEL]
+[MOD_ITEM25_LABEL]
 Mostrar información del juego:
 
-[MOD_ITEM27_LABEL]
+[MOD_ITEM28_LABEL]
 Diversión
 
-[MOD_ITEM40_LABEL]
+[MOD_ITEM41_LABEL]
 # ¡La vida es proporcional al cuadrado del tamaño!
 
-[MOD_ITEM41_LABEL]
+[MOD_ITEM42_LABEL]
 Lluvias:
 
-[MOD_ITEM46_LABEL]
+[MOD_ITEM47_LABEL]
 Efectos visuales:
 
-[MOD_ITEM52_LABEL]
+[MOD_ITEM53_LABEL]
 Ajustes del nivel
 
-[MOD_ITEM61_LABEL]
+[MOD_ITEM62_LABEL]
 Rondas de supervivencia infinita:
 
-[MOD_ITEM64_LABEL]
+[MOD_ITEM65_LABEL]
 # ¡Solo se puede saltar de ronda después de elegir semillas!
 
-[MOD_ITEM65_LABEL]
+[MOD_ITEM66_LABEL]
 Ajustes de ranuras de semillas
 
-[MOD_ITEM71_LABEL]
+[MOD_ITEM72_LABEL]
 Ajustes de proyectiles
 
-[MOD_ITEM82_LABEL]
+[MOD_ITEM83_LABEL]
 Lluvia de proyectiles:
 
-[MOD_ITEM85_LABEL]
+[MOD_ITEM86_LABEL]
 Ajustes de aparición
 
-[MOD_ITEM86_LABEL]
+[MOD_ITEM87_LABEL]
 Marca los tipos de zombi:
 
-[MOD_ITEM119_LABEL]
+[MOD_ITEM120_LABEL]
 Disposición del campo 
 
-[MOD_ITEM129_LABEL]
+[MOD_ITEM130_LABEL]
 Otros objetos:
 
-[MOD_ITEM133_LABEL]
+[MOD_ITEM134_LABEL]
 Remover:
 
-[MOD_ITEM139_LABEL]
+[MOD_ITEM140_LABEL]
 Misceláneo:
 
-[MOD_ITEM143_LABEL]
+[MOD_ITEM144_LABEL]
 Formaciones rápidas
 
-[MOD_ITEM146_LABEL]
+[MOD_ITEM147_LABEL]
 Exportar / importar formación:
 
-[MOD_ITEM150_LABEL]
+[MOD_ITEM151_LABEL]
 # Puedes colocar formaciones con el juego en pausa
 
 [MOD_1_LABEL]
@@ -1341,6 +1341,9 @@ Pala de oro (devuelve el sol de la planta)
 [MOD_139_LABEL]
 Desbloquear todo
 
+[MOD_169_LABEL]
+D.E.P.: elegir cualquier nivel
+
 [MOD_12_LABEL]
 Plantar en toda la columna
 
@@ -1721,6 +1724,42 @@ Completa 15 banderas en el Último Batallón infinito
 [ACHIEVEMENT_MALLET_TEXT]
 Mata con mazos a 10 Zombisteins en el Último Batallón infinito.
 
+[ACHIEVEMENT_RIP_FINAL_REST]
+Descanso final
+
+[ACHIEVEMENT_RIP_FINAL_REST_TEXT]
+Completa todos los niveles de Descanse en paz en un intento.
+
+[ACHIEVEMENT_RIP_LIFE_WELL_LIVED]
+Vida bien vivida
+
+[ACHIEVEMENT_RIP_LIFE_WELL_LIVED_TEXT]
+Completa todos los niveles de Descanse en paz sin perder ni una cortadora de césped.
+
+[ACHIEVEMENT_CLOUD_COVER]
+Cobertura de nubes
+
+[ACHIEVEMENT_CLOUD_COVER_TEXT]
+Completa todos los niveles de Día nublado.
+
+[ACHIEVEMENT_RIP_FINAL_REST]
+Descanso final
+
+[ACHIEVEMENT_RIP_FINAL_REST_TEXT]
+Completa todos los niveles de Descanse en paz en un intento.
+
+[ACHIEVEMENT_RIP_LIFE_WELL_LIVED]
+Vida bien vivida
+
+[ACHIEVEMENT_RIP_LIFE_WELL_LIVED_TEXT]
+Completa todos los niveles de Descanse en paz sin perder ni una cortadora de césped.
+
+[ACHIEVEMENT_CLOUD_COVER]
+Cobertura de nubes
+
+[ACHIEVEMENT_CLOUD_COVER_TEXT]
+Completa todos los niveles de Día nublado.
+
 [ACHIEVEMENT_PEKING_AWARD_TEXT]
 ¡Bien! Has llegado a China en {TIME_LEFT_DECIMAL},{TIME_RIGHT_DECIMAL} segundos. ¿Puedes ir más rápido?
 
@@ -1898,3 +1937,201 @@ Día nublado: Infinito
 
 [CLOUDS_ARE_ROLLING_OUT]
 ¡Los nubarrones se están disipando!
+
+// The Quick Play screen as Plants vs. Zombies: Replanted has it: the headers of its worlds and the R.I.P. mode
+// ("Descanse en paz"): one run through the fifty adventure levels, with a single life.
+
+[QP_HEADER_ADVENTURE]
+Aventura
+
+[QP_HEADER_ADVENTURE_PLUS]
+Aventura+
+
+[QP_HEADER_ADVENTURE_RIP]
+Aventura D. E. P.
+
+[QP_HEADER_CLOUDY_DAY]
+Día nublado
+
+[RIP_LEVER_MODE]
+Modo
+
+[RIP_LEVER_NAME]
+D.E.P.
+
+[RIP_UNLOCK_MESSAGE]
+Juega más en modo Aventura para desbloquear el modo Descanse en paz.
+
+[RIP_DESCRIPTION]
+En el modo Descanse en paz, solo tendrás un intento para completar todos los niveles de Aventura.
+
+[RIP_HELP_LOSE]
+Si pierdes cualquier nivel, se acabó. Punto y final.
+
+[RIP_HELP_MOWER]
+... y solo tendrás una cortadora de césped al azar.
+
+[RIP_RUN_ENDED]
+Tu intento de Descanse en paz ha acabado en {LEVEL}.
+
+[RIP_ABANDON_CONFIRM]
+¿Seguro que quieres abandonar tu intento de Descanse en paz?
+
+[CRAZY_DAVE_3510]
+Pero no saben con quién se la juegan. ¡Estamos DE LA OLLA!
+
+[CRAZY_DAVE_3511]
+¡Da comienzo a la acción y lánzate a intentarlo! ¡Quien gane lo conquistará todo!
+
+[CRAZY_DAVE_3500]
+Ya está todo en juego. Todo el percal desplegado.
+
+[CRAZY_DAVE_3501]
+Si un zombi consigue pasar, se acabó. Empezamos de cero.
+
+[CRAZY_DAVE_3502]
+Y no hay cosa que más coraje me dé que perder posiciones.
+
+[RIP_RUN_HISTORY]
+Historial
+
+[RIP_DATE_STARTED]
+Fecha de inicio
+
+[RIP_PROFILE_NAME]
+Nombre de perfil
+
+[RIP_HIGHEST_LEVEL]
+Nivel más alto
+
+[RIP_STATUS]
+Estado
+
+[RIP_COMPLETED]
+Completado
+
+[RIP_LOST]
+Derrota
+
+[RIP_IN_PROGRESS]
+En progreso
+
+[RIP_RESET]
+Restablecer
+
+[RIP_RUN_ABANDON]
+Abandonar
+
+[RIP_HELP]
+Ayuda
+
+[RIP_RUN_COMPLETE_TITLE]
+¡Intento de D.E.P. completado!
+
+[RIP_RUN_COMPLETE_DESCRIPTION]
+50 niveles completados sin un solo cerebro devorado. Todo un logro (o dos si no pierdes ninguna cortadora de césped).
+
+[RIP_CLOSE]
+Cerrar
+
+[DLG_EFFECTS_TITLE]
+Efectos
+
+[DLG_EFFECT_FUTURE_LABEL]
+Zombis del futuro
+
+[DLG_EFFECT_FUTURE_INFO]
+Los zombis llevan gafas del futuro.
+
+[DLG_EFFECT_MUSTACHE_LABEL]
+Bigotes
+
+[DLG_EFFECT_MUSTACHE_INFO]
+Los zombis llevan bigote.
+
+[DLG_EFFECT_TRICKEDOUT_LABEL]
+Cortacéspedes tuneados
+
+[DLG_EFFECT_TRICKEDOUT_INFO]
+Los cortacéspedes salen tuneados.
+
+[DLG_EFFECT_DAISIES_LABEL]
+Margaritas
+
+[DLG_EFFECT_DAISIES_INFO]
+Los zombis dejan margaritas al morir. Árbol de la sabiduría: 100.
+
+[DLG_EFFECT_PINATA_LABEL]
+Piñata
+
+[DLG_EFFECT_PINATA_INFO]
+Los zombis sueltan caramelos al morir. Árbol de la sabiduría: 1000.
+
+[DLG_EFFECT_DANCE_LABEL]
+Baile
+
+[DLG_EFFECT_DANCE_INFO]
+Los zombis bailan. Árbol de la sabiduría: 500.
+
+[DLG_EFFECT_SUKHBIR_LABEL]
+Sukhbir
+
+[DLG_EFFECT_SUKHBIR_INFO]
+Otras voces para los zombis.
+
+[DLG_EFFECT_RETRO_PEA_LABEL]
+Lanzaguisantes retro
+
+[DLG_EFFECT_RETRO_PEA_INFO]
+El lanzaguisantes y sus guisantes en pixel art.
+
+[DLG_EFFECT_RETRO_ZOMBIE_LABEL]
+Zombi retro
+
+[DLG_EFFECT_RETRO_ZOMBIE_INFO]
+El zombi normal y el del flotador en pixel art.
+
+[DLG_EFFECT_DECEMBER_LABEL]
+Navidad siempre
+
+[DLG_EFFECT_DECEMBER_INFO]
+Todos los zombis y plantas que pueden llevar accesorios navideños los llevan, sin esperar a diciembre ni a la suerte.
+
+[DLG_EFFECT_CABBAGE_LABEL]
+Col catapulta oculta
+
+[DLG_EFFECT_CABBAGE_INFO]
+La col catapulta con su apariencia secreta de Replanted.
+
+[DLG_EFFECT_HD_LABEL]
+Zombis y plantas HD
+
+[DLG_EFFECT_HD_INFO]
+Plantas y zombis con los dibujos de Replanted, mucho mas nitidos. Aviso: usa mucha memoria y puede bajar los FPS o alargar las cargas, sobre todo en moviles y equipos modestos. Desactivado por defecto.
+
+[DLG_EFFECT_HEADCRAB_LABEL]
+Headcrab
+
+[DLG_EFFECT_HEADCRAB_INFO]
+El zombi del cono, con bata y un headcrab.
+
+[DLG_PAUSE_ON_START_LABEL]
+Pausa al entrar
+
+[DLG_PAUSE_ON_START_INFO]
+Cada nivel empieza detenido y espera a que pulses para jugar. Desactivado por defecto.
+
+[DLG_READY_HEADER]
+Listos para plantar
+
+[DLG_READY_LINES]
+Pulsa cuando quieras empezar.
+
+[DLG_READY_BUTTON]
+A plantar
+
+[DLG_HEAD_PHYSICS_LABEL]
+Caída de cabeza
+
+[DLG_HEAD_PHYSICS_INFO]
+Las cabezas de los zombis caen, giran y ruedan como en Replanted, según el terreno. Desactivado por defecto.
