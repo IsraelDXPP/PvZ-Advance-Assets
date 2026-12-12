@@ -2144,3 +2144,16 @@ Caída de cabeza
 
 [DLG_HEAD_PHYSICS_INFO]
 Las cabezas de los zombis caen, giran y ruedan como en Replanted, según el terreno. Desactivado por defecto.
+
+[DLG_EFFECT_PARTY_LABEL]
+Modo fiesta
+
+[DLG_EFFECT_PARTY_INFO]
+La fiesta de Replanted: zombis, girasol, petacereza y podadoras de fiesta, con confeti.
+
+[DLG_EFFECT_MOWERFX_LABEL]
+Partículas en la podadora
+
+[DLG_EFFECT_MOWERFX_INFO]
+La tierra y el humo de Replanted cuando la podadora atropella un zombi.
+

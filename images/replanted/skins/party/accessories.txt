@@ -1,0 +1,1 @@
+a|sunflower_sunglasses|anim_idle|1|-0.589 5.361 0.99185 0.00000 0.00000 1.00755
