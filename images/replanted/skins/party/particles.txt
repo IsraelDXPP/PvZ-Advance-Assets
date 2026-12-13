@@ -107,7 +107,7 @@ ps PowiePartyMode/BigClouds 0 0
  render 0 2 0 0 0
 end
 fx MowerPuff 110
-ps MowerPuff/Smoke_Left 0 -3
+ps MowerPuff/Smoke_Left 0 -303
  len 0.45 loop 0 delay c 0.2 world 0
  life r 0.6 0.8
  speed c 0
@@ -128,7 +128,7 @@ ps MowerPuff/Smoke_Left 0 -3
  sprites 64 start r 0 0.9999 puff0_0 puff0_1 puff0_2 puff0_3 puff0_4 puff0_5 puff0_6 puff0_7 puff0_8 puff0_9 puff0_10 puff0_11 puff0_12 puff0_13 puff0_14 puff0_15 puff1_0 puff1_1 puff1_2 puff1_3 puff1_4 puff1_5 puff1_6 puff1_7 puff1_8 puff1_9 puff1_10 puff1_11 puff1_12 puff1_13 puff1_14 puff1_15 puff2_0 puff2_1 puff2_2 puff2_3 puff2_4 puff2_5 puff2_6 puff2_7 puff2_8 puff2_9 puff2_10 puff2_11 puff2_12 puff2_13 puff2_14 puff2_15 puff3_0 puff3_1 puff3_2 puff3_3 puff3_4 puff3_5 puff3_6 puff3_7 puff3_8 puff3_9 puff3_10 puff3_11 puff3_12 puff3_13 puff3_14 puff3_15
  erosion 16 k 17 0 0.074013 0.15187 0.23317 0.31752 0.40453 0.49378 0.58489 0.67746 0.77109 0.86538 0.95994 1.0544 1.1483 1.2412 1.3329 1.4228
  render 0 1 0.31 -0.3 0.3
-ps MowerPuff 0 0
+ps MowerPuff 0 -300
  len 0.45 loop 0 delay c 0.2 world 0
  life r 0.8 1
  speed c 0
@@ -171,7 +171,7 @@ ps SquashConfettiPartyMode/Confetti 0 0
  render 1 1 0.02 0 0
 end
 fx MowerPuffPartyMode 119
-ps MowerPuffPartyMode/Confetti 0 0
+ps MowerPuffPartyMode/Confetti 0 -300
  len 0.45 loop 0 delay c 0.2 world 1
  life r 0.6 1.5
  speed c 0

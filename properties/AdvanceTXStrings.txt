@@ -29,10 +29,16 @@ Ocultar arbustos y poste
 Oculta los arbustos del frente y el poste del tejado. No cambia el juego.
 
 [OPT_LAWN_LOW_VIEW_LABEL]
-Cámara baja (estilo PC)
+Cámara
 
 [OPT_LAWN_LOW_VIEW_INFO]
-Usa la cámara de la versión de PC. Se aplica al empezar el siguiente nivel.
+TV, la baja de la versión de PC o la de Replanted (ve más jardín, con sus fondos y nubes). Se aplica al empezar el siguiente nivel.
+
+[DLG_CAMERA_TV]
+TV
+
+[DLG_CAMERA_REPLANTED]
+Replanted
 
 [OPT_ADVANCETX_SHOW_COOLDOWN_LABEL]
 Recarga de semillas
@@ -173,16 +179,16 @@ Sincronización vertical (VSync)
 Muestra cada imagen al ritmo de tu pantalla, sin cortes. Si la apagas, los FPS no tienen límite.
 
 [OPT_ADVANCETX_HD_SEED_CARDS_LABEL]
-Cartas de semillas HD
+Sobres de iPad (PC y iPad)
 
 [OPT_ADVANCETX_HD_SEED_CARDS_INFO]
-Usa las cartas de la versión de iPad. Si la apagas, se ven las originales.
+Con la interfaz de PC o la de iPad. Apagado, se usan los sobres normales (los de Replanted con Juego en HD).
 
 [OPT_ADVANCETX_MOBILE_SEEDBANK_LABEL]
 Barra de semillas
 
 [OPT_ADVANCETX_MOBILE_SEEDBANK_INFO]
-La de PC y consola, la de móvil (columna a la izquierda) o la de iPad, cada una con su selector de plantas. Cooperativo, Versus y la tragaperras usan siempre la de consola.
+La de PC y consola, la de móvil (columna a la izquierda), la de iPad o la de Replanted (sus sobres, barra y botones, con o sin Juego en HD). Cooperativo, Versus y la tragaperras usan siempre la de consola.
 
 [DLG_SEEDBANK_PC]
 PC/Consola
@@ -1941,6 +1947,31 @@ Día nublado: Infinito
 // The Quick Play screen as Plants vs. Zombies: Replanted has it: the headers of its worlds and the R.I.P. mode
 // ("Descanse en paz"): one run through the fifty adventure levels, with a single life.
 
+[QP_WORLD_DAY]
+Día
+
+[QP_WORLD_NIGHT]
+Noche
+
+[QP_WORLD_POOL]
+Piscina
+
+[QP_WORLD_FOG]
+Niebla
+
+[QP_WORLD_ROOF]
+Tejado
+
+[QP_WORLD_CLOUDY]
+Día
+nublado
+
+[QP_TOMB_TOP]
+Modo
+
+[QP_TOMB_BOTTOM]
+D.E.P.
+
 [QP_HEADER_ADVENTURE]
 Aventura
 
@@ -1952,6 +1983,11 @@ Aventura D. E. P.
 
 [QP_HEADER_CLOUDY_DAY]
 Día nublado
+
+// The play button of the level card that is picked, as Replanted has it.
+
+[QP_PLAY]
+Jugar
 
 [RIP_LEVER_MODE]
 Modo
@@ -2095,7 +2131,19 @@ El zombi normal y el del flotador en pixel art.
 Navidad siempre
 
 [DLG_EFFECT_DECEMBER_INFO]
-Todos los zombis y plantas que pueden llevar accesorios navideños los llevan, sin esperar a diciembre ni a la suerte.
+Como si fuera diciembre: algunos zombis y plantas nuevos salen con accesorios navideños, como en Replanted.
+
+[DLG_EFFECT_PARTY_LABEL]
+Modo fiesta
+
+[DLG_EFFECT_PARTY_INFO]
+La fiesta de Replanted: zombi normal, girasol, petacereza y podadoras de fiesta, con confeti.
+
+[DLG_EFFECT_MOWERFX_LABEL]
+Partículas en la podadora
+
+[DLG_EFFECT_MOWERFX_INFO]
+La tierra y el humo de Replanted cuando la podadora atropella un zombi.
 
 [DLG_EFFECT_CABBAGE_LABEL]
 Col catapulta oculta
@@ -2104,10 +2152,10 @@ Col catapulta oculta
 La col catapulta con su apariencia secreta de Replanted.
 
 [DLG_EFFECT_HD_LABEL]
-Zombis y plantas HD
+Juego en HD
 
 [DLG_EFFECT_HD_INFO]
-Plantas y zombis con los dibujos de Replanted, mucho mas nitidos. Aviso: usa mucha memoria y puede bajar los FPS o alargar las cargas, sobre todo en moviles y equipos modestos. Desactivado por defecto.
+Plantas, zombis, podadoras, objetos e interfaz (sobres, medidor, bancos y botones) con los dibujos de Replanted. La interfaz de móvil conserva sus sobres. Aviso: usa mucha memoria y puede bajar los FPS o alargar las cargas, sobre todo en moviles y equipos modestos. Desactivado por defecto.
 
 [DLG_EFFECT_HEADCRAB_LABEL]
 Headcrab
@@ -2144,16 +2192,3 @@ Caída de cabeza
 
 [DLG_HEAD_PHYSICS_INFO]
 Las cabezas de los zombis caen, giran y ruedan como en Replanted, según el terreno. Desactivado por defecto.
-
-[DLG_EFFECT_PARTY_LABEL]
-Modo fiesta
-
-[DLG_EFFECT_PARTY_INFO]
-La fiesta de Replanted: zombis, girasol, petacereza y podadoras de fiesta, con confeti.
-
-[DLG_EFFECT_MOWERFX_LABEL]
-Partículas en la podadora
-
-[DLG_EFFECT_MOWERFX_INFO]
-La tierra y el humo de Replanted cuando la podadora atropella un zombi.
-

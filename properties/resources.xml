@@ -120,40 +120,82 @@
   <Image id="IMAGE_CLOUDY_THUMB_ROOF" path="images/replanted/scenery/cloudy/thumb_roof" />
   <Image id="IMAGE_SKY_AREA1_SKY_GRADIENT" path="images/replanted/scenery/sky/Area1_Sky_Gradient" />
   <Image id="IMAGE_SKY_AREA1_SKY_GRADIENT_RIP" path="images/replanted/scenery/sky/Area1_Sky_Gradient_RIP" />
+  <Image id="IMAGE_SKY_AREA1_SKY_GRADIENT_RIP_HD" path="images/replanted/scenery/sky/Area1_Sky_Gradient_RIP_hd" />
+  <Image id="IMAGE_SKY_AREA1_SKY_GRADIENT_HD" path="images/replanted/scenery/sky/Area1_Sky_Gradient_hd" />
   <Image id="IMAGE_SKY_AREA2_SKY" path="images/replanted/scenery/sky/Area2_Sky" />
   <Image id="IMAGE_SKY_AREA2_SKY_RIP" path="images/replanted/scenery/sky/Area2_Sky_RIP" />
+  <Image id="IMAGE_SKY_AREA2_SKY_RIP_HD" path="images/replanted/scenery/sky/Area2_Sky_RIP_hd" />
+  <Image id="IMAGE_SKY_AREA2_SKY_HD" path="images/replanted/scenery/sky/Area2_Sky_hd" />
   <Image id="IMAGE_SKY_AREA3_SKY_GRADIENT" path="images/replanted/scenery/sky/Area3_Sky_Gradient" />
+  <Image id="IMAGE_SKY_AREA3_SKY_GRADIENT_HD" path="images/replanted/scenery/sky/Area3_Sky_Gradient_hd" />
   <Image id="IMAGE_SKY_AREA4_SKY" path="images/replanted/scenery/sky/Area4_Sky" />
   <Image id="IMAGE_SKY_AREA4_SKY_RIP" path="images/replanted/scenery/sky/Area4_Sky_RIP" />
+  <Image id="IMAGE_SKY_AREA4_SKY_RIP_HD" path="images/replanted/scenery/sky/Area4_Sky_RIP_hd" />
+  <Image id="IMAGE_SKY_AREA4_SKY_HD" path="images/replanted/scenery/sky/Area4_Sky_hd" />
   <Image id="IMAGE_SKY_AREA5_CLOUDS" path="images/replanted/scenery/sky/Area5_Clouds" />
+  <Image id="IMAGE_SKY_AREA5_CLOUDS_HD" path="images/replanted/scenery/sky/Area5_Clouds_hd" />
   <Image id="IMAGE_SKY_AREA5_SKY_GRADIENT" path="images/replanted/scenery/sky/Area5_Sky_Gradient" />
   <Image id="IMAGE_SKY_AREA5_SKY_GRADIENT_RIP" path="images/replanted/scenery/sky/Area5_Sky_Gradient_RIP" />
+  <Image id="IMAGE_SKY_AREA5_SKY_GRADIENT_RIP_HD" path="images/replanted/scenery/sky/Area5_Sky_Gradient_RIP_hd" />
+  <Image id="IMAGE_SKY_AREA5_SKY_GRADIENT_HD" path="images/replanted/scenery/sky/Area5_Sky_Gradient_hd" />
   <Image id="IMAGE_SKY_AREA6_CLOUDS" path="images/replanted/scenery/sky/Area6_Clouds" />
+  <Image id="IMAGE_SKY_AREA6_CLOUDS_HD" path="images/replanted/scenery/sky/Area6_Clouds_hd" />
   <Image id="IMAGE_SKY_AREA6_SKY" path="images/replanted/scenery/sky/Area6_Sky" />
   <Image id="IMAGE_SKY_AREA6_SKY_RIP" path="images/replanted/scenery/sky/Area6_Sky_RIP" />
+  <Image id="IMAGE_SKY_AREA6_SKY_RIP_HD" path="images/replanted/scenery/sky/Area6_Sky_RIP_hd" />
+  <Image id="IMAGE_SKY_AREA6_SKY_HD" path="images/replanted/scenery/sky/Area6_Sky_hd" />
   <Image id="IMAGE_SKY_CLOUDS_RIP_1" path="images/replanted/scenery/sky/Clouds_Rip_1" />
+  <Image id="IMAGE_SKY_CLOUDS_RIP_1_HD" path="images/replanted/scenery/sky/Clouds_Rip_1_hd" />
   <Image id="IMAGE_SKY_CLOUDS_RIP_2" path="images/replanted/scenery/sky/Clouds_Rip_2" />
+  <Image id="IMAGE_SKY_CLOUDS_RIP_2_HD" path="images/replanted/scenery/sky/Clouds_Rip_2_hd" />
   <Image id="IMAGE_SKY_CLOUDS_RIP_3" path="images/replanted/scenery/sky/Clouds_Rip_3" />
+  <Image id="IMAGE_SKY_CLOUDS_RIP_3_HD" path="images/replanted/scenery/sky/Clouds_Rip_3_hd" />
   <Image id="IMAGE_SKY_CLOUDS_RIP_4" path="images/replanted/scenery/sky/Clouds_Rip_4" />
+  <Image id="IMAGE_SKY_CLOUDS_RIP_4_HD" path="images/replanted/scenery/sky/Clouds_Rip_4_hd" />
   <Image id="IMAGE_SKY_DAYTIME_CLOUDS_0" path="images/replanted/scenery/sky/Daytime_Clouds_0" />
+  <Image id="IMAGE_SKY_DAYTIME_CLOUDS_0_HD" path="images/replanted/scenery/sky/Daytime_Clouds_0_hd" />
   <Image id="IMAGE_SKY_DAYTIME_CLOUDS_1" path="images/replanted/scenery/sky/Daytime_Clouds_1" />
+  <Image id="IMAGE_SKY_DAYTIME_CLOUDS_1_HD" path="images/replanted/scenery/sky/Daytime_Clouds_1_hd" />
   <Image id="IMAGE_SKY_DAYTIME_CLOUDS_2" path="images/replanted/scenery/sky/Daytime_Clouds_2" />
+  <Image id="IMAGE_SKY_DAYTIME_CLOUDS_2_HD" path="images/replanted/scenery/sky/Daytime_Clouds_2_hd" />
   <Image id="IMAGE_SKY_DAYTIME_CLOUDS_3" path="images/replanted/scenery/sky/Daytime_Clouds_3" />
+  <Image id="IMAGE_SKY_DAYTIME_CLOUDS_3_HD" path="images/replanted/scenery/sky/Daytime_Clouds_3_hd" />
   <Image id="IMAGE_SKY_DAYTIME_CLOUDS_4" path="images/replanted/scenery/sky/Daytime_Clouds_4" />
+  <Image id="IMAGE_SKY_DAYTIME_CLOUDS_4_HD" path="images/replanted/scenery/sky/Daytime_Clouds_4_hd" />
   <Image id="IMAGE_SKY_DAYTIME_CLOUDS_5" path="images/replanted/scenery/sky/Daytime_Clouds_5" />
+  <Image id="IMAGE_SKY_DAYTIME_CLOUDS_5_HD" path="images/replanted/scenery/sky/Daytime_Clouds_5_hd" />
   <Image id="IMAGE_SKY_NIGHTTIME_CLOUDS_0" path="images/replanted/scenery/sky/Nighttime_Clouds_0" />
+  <Image id="IMAGE_SKY_NIGHTTIME_CLOUDS_0_HD" path="images/replanted/scenery/sky/Nighttime_Clouds_0_hd" />
   <Image id="IMAGE_SKY_NIGHTTIME_CLOUDS_1" path="images/replanted/scenery/sky/Nighttime_Clouds_1" />
+  <Image id="IMAGE_SKY_NIGHTTIME_CLOUDS_1_HD" path="images/replanted/scenery/sky/Nighttime_Clouds_1_hd" />
   <Image id="IMAGE_SKY_NIGHTTIME_CLOUDS_2" path="images/replanted/scenery/sky/Nighttime_Clouds_2" />
+  <Image id="IMAGE_SKY_NIGHTTIME_CLOUDS_2_HD" path="images/replanted/scenery/sky/Nighttime_Clouds_2_hd" />
   <Image id="IMAGE_SKY_NIGHTTIME_CLOUDS_3" path="images/replanted/scenery/sky/Nighttime_Clouds_3" />
+  <Image id="IMAGE_SKY_NIGHTTIME_CLOUDS_3_HD" path="images/replanted/scenery/sky/Nighttime_Clouds_3_hd" />
   <Image id="IMAGE_SKY_NIGHTTIME_CLOUDS_4" path="images/replanted/scenery/sky/Nighttime_Clouds_4" />
+  <Image id="IMAGE_SKY_NIGHTTIME_CLOUDS_4_HD" path="images/replanted/scenery/sky/Nighttime_Clouds_4_hd" />
   <Image id="IMAGE_SKY_NIGHTTIME_CLOUDS_5" path="images/replanted/scenery/sky/Nighttime_Clouds_5" />
+  <Image id="IMAGE_SKY_NIGHTTIME_CLOUDS_5_HD" path="images/replanted/scenery/sky/Nighttime_Clouds_5_hd" />
   <Image id="IMAGE_SKY_SKY_CUT1" path="images/replanted/scenery/sky/sky_cut1" />
+  <Image id="IMAGE_SKY_SKY_CUT1_HD" path="images/replanted/scenery/sky/sky_cut1_hd" />
   <Image id="IMAGE_SKY_SKY_CUT1UNSODDED" path="images/replanted/scenery/sky/sky_cut1unsodded" />
+  <Image id="IMAGE_SKY_SKY_CUT1UNSODDED_HD" path="images/replanted/scenery/sky/sky_cut1unsodded_hd" />
   <Image id="IMAGE_SKY_SKY_CUT2" path="images/replanted/scenery/sky/sky_cut2" />
+  <Image id="IMAGE_SKY_SKY_CUT2_HD" path="images/replanted/scenery/sky/sky_cut2_hd" />
   <Image id="IMAGE_SKY_SKY_CUT3" path="images/replanted/scenery/sky/sky_cut3" />
+  <Image id="IMAGE_SKY_SKY_CUT3_HD" path="images/replanted/scenery/sky/sky_cut3_hd" />
   <Image id="IMAGE_SKY_SKY_CUT4" path="images/replanted/scenery/sky/sky_cut4" />
+  <Image id="IMAGE_SKY_SKY_CUT4_HD" path="images/replanted/scenery/sky/sky_cut4_hd" />
   <Image id="IMAGE_SKY_SKY_CUT5" path="images/replanted/scenery/sky/sky_cut5" />
+  <Image id="IMAGE_SKY_SKY_CUT5_HD" path="images/replanted/scenery/sky/sky_cut5_hd" />
   <Image id="IMAGE_SKY_SKY_CUT6" path="images/replanted/scenery/sky/sky_cut6" />
+  <Image id="IMAGE_SKY_SKY_CUT6_HD" path="images/replanted/scenery/sky/sky_cut6_hd" />
+  <Image id="IMAGE_BUSH_BUSH_ATLAS_DAY_HD" path="images/replanted/scenery/bushes/bush_atlas_day_hd" />
+  <Image id="IMAGE_BUSH_BUSH_ATLAS_NIGHT_HD" path="images/replanted/scenery/bushes/bush_atlas_night_hd" />
+  <Image id="IMAGE_BUSH_BUSH_SHADOW_0_HD" path="images/replanted/scenery/bushes/bush_shadow_0_hd" />
+  <Image id="IMAGE_BUSH_BUSH_SHADOW_1_HD" path="images/replanted/scenery/bushes/bush_shadow_1_hd" />
+  <Image id="IMAGE_BUSH_BUSH_SHADOW_2_HD" path="images/replanted/scenery/bushes/bush_shadow_2_hd" />
+  <Image id="IMAGE_BUSH_BUSH_SHADOW_3_HD" path="images/replanted/scenery/bushes/bush_shadow_3_hd" />
   <Image id="IMAGE_QUICKPLAY_BUTTON_CLOUDY" path="images/quickplay/button_cloudy" />
   <Image id="IMAGE_QUICKPLAY_BUTTON_CLOUDY_HIGHLIGHT" path="images/quickplay/button_cloudy_highlight" />
   <Image id="IMAGE_QUICKPLAY_BUTTON_DAY" path="images/quickplay/button_day" />
@@ -200,6 +242,74 @@
   <Image id="IMAGE_QUICKPLAY_RIP_TROPHY" path="images/quickplay/rip_trophy" />
   <Image id="IMAGE_QUICKPLAY_RIP_VIGNETTE" path="images/quickplay/rip_vignette" />
   <Image id="IMAGE_QUICKPLAY_SCROLL_INDICATOR" path="images/quickplay/scroll_indicator" />
+  <Image id="IMAGE_RQP_BACK" path="images/replanted/levelselect/back" />
+  <Image id="IMAGE_RQP_BACK_OVER" path="images/replanted/levelselect/back_over" />
+  <Image id="IMAGE_RQP_BACKGROUND" path="images/replanted/levelselect/background" />
+  <Image id="IMAGE_RQP_BUTTON" path="images/replanted/levelselect/button" />
+  <Image id="IMAGE_RQP_CHAR_BALLOON" path="images/replanted/levelselect/char_balloon" />
+  <Image id="IMAGE_RQP_CHAR_BUNGEE" path="images/replanted/levelselect/char_bungee" />
+  <Image id="IMAGE_RQP_CHAR_CATAPULT" path="images/replanted/levelselect/char_catapult" />
+  <Image id="IMAGE_RQP_CHAR_DANCER" path="images/replanted/levelselect/char_dancer" />
+  <Image id="IMAGE_RQP_CHAR_DIGGER" path="images/replanted/levelselect/char_digger" />
+  <Image id="IMAGE_RQP_CHAR_DOLPHINRIDER" path="images/replanted/levelselect/char_dolphinrider" />
+  <Image id="IMAGE_RQP_CHAR_DOOR" path="images/replanted/levelselect/char_door" />
+  <Image id="IMAGE_RQP_CHAR_DUCKYTUBE" path="images/replanted/levelselect/char_duckytube" />
+  <Image id="IMAGE_RQP_CHAR_FLAG" path="images/replanted/levelselect/char_flag" />
+  <Image id="IMAGE_RQP_CHAR_FOOTBALL" path="images/replanted/levelselect/char_football" />
+  <Image id="IMAGE_RQP_CHAR_GARGANTUAR" path="images/replanted/levelselect/char_gargantuar" />
+  <Image id="IMAGE_RQP_CHAR_JACKINTHEBOX" path="images/replanted/levelselect/char_jackinthebox" />
+  <Image id="IMAGE_RQP_CHAR_LADDER" path="images/replanted/levelselect/char_ladder" />
+  <Image id="IMAGE_RQP_CHAR_NEWSPAPER" path="images/replanted/levelselect/char_newspaper" />
+  <Image id="IMAGE_RQP_CHAR_NORMAL" path="images/replanted/levelselect/char_normal" />
+  <Image id="IMAGE_RQP_CHAR_PAIL" path="images/replanted/levelselect/char_pail" />
+  <Image id="IMAGE_RQP_CHAR_POGO" path="images/replanted/levelselect/char_pogo" />
+  <Image id="IMAGE_RQP_CHAR_POLEVAULTER" path="images/replanted/levelselect/char_polevaulter" />
+  <Image id="IMAGE_RQP_CHAR_SNORKEL" path="images/replanted/levelselect/char_snorkel" />
+  <Image id="IMAGE_RQP_CHAR_TRAFFICCONE" path="images/replanted/levelselect/char_trafficcone" />
+  <Image id="IMAGE_RQP_CHAR_ZAMBONI" path="images/replanted/levelselect/char_zamboni" />
+  <Image id="IMAGE_RQP_CLOUD_0" path="images/replanted/levelselect/cloud_0" />
+  <Image id="IMAGE_RQP_CLOUD_1" path="images/replanted/levelselect/cloud_1" />
+  <Image id="IMAGE_RQP_CLOUD_2" path="images/replanted/levelselect/cloud_2" />
+  <Image id="IMAGE_RQP_CLOUD_3" path="images/replanted/levelselect/cloud_3" />
+  <Image id="IMAGE_RQP_CLOUD_4" path="images/replanted/levelselect/cloud_4" />
+  <Image id="IMAGE_RQP_CLOUD_5" path="images/replanted/levelselect/cloud_5" />
+  <Image id="IMAGE_RQP_FRAME" path="images/replanted/levelselect/frame" />
+  <Image id="IMAGE_RQP_FRAME_RIP" path="images/replanted/levelselect/frame_rip" />
+  <Image id="IMAGE_RQP_FRAME_SPECIAL" path="images/replanted/levelselect/frame_special" />
+  <Image id="IMAGE_RQP_GLOW_CLOUDY" path="images/replanted/levelselect/glow_cloudy" />
+  <Image id="IMAGE_RQP_GLOW_DAY" path="images/replanted/levelselect/glow_day" />
+  <Image id="IMAGE_RQP_GLOW_FOG" path="images/replanted/levelselect/glow_fog" />
+  <Image id="IMAGE_RQP_GLOW_NIGHT" path="images/replanted/levelselect/glow_night" />
+  <Image id="IMAGE_RQP_GLOW_POOL" path="images/replanted/levelselect/glow_pool" />
+  <Image id="IMAGE_RQP_GLOW_ROOF" path="images/replanted/levelselect/glow_roof" />
+  <Image id="IMAGE_RQP_LEVER_DOWN" path="images/replanted/levelselect/lever_down" />
+  <Image id="IMAGE_RQP_LEVER_UP" path="images/replanted/levelselect/lever_up" />
+  <Image id="IMAGE_RQP_LOCK" path="images/replanted/levelselect/lock" />
+  <Image id="IMAGE_RQP_SKY" path="images/replanted/levelselect/sky" />
+  <Image id="IMAGE_RQP_SKY_RIP" path="images/replanted/levelselect/sky_rip" />
+  <Image id="IMAGE_RQP_SPECIAL_BOWLING" path="images/replanted/levelselect/special_bowling" />
+  <Image id="IMAGE_RQP_SPECIAL_CONVEYOR" path="images/replanted/levelselect/special_conveyor" />
+  <Image id="IMAGE_RQP_SPECIAL_END" path="images/replanted/levelselect/special_end" />
+  <Image id="IMAGE_RQP_SPECIAL_VASE" path="images/replanted/levelselect/special_vase" />
+  <Image id="IMAGE_RQP_SPECIAL_WHACK" path="images/replanted/levelselect/special_whack" />
+  <Image id="IMAGE_RQP_STONE_CLOUDY" path="images/replanted/levelselect/stone_cloudy" />
+  <Image id="IMAGE_RQP_STONE_CLOUDY_SELECTED" path="images/replanted/levelselect/stone_cloudy_selected" />
+  <Image id="IMAGE_RQP_STONE_DAY" path="images/replanted/levelselect/stone_day" />
+  <Image id="IMAGE_RQP_STONE_DAY_SELECTED" path="images/replanted/levelselect/stone_day_selected" />
+  <Image id="IMAGE_RQP_STONE_FOG" path="images/replanted/levelselect/stone_fog" />
+  <Image id="IMAGE_RQP_STONE_FOG_SELECTED" path="images/replanted/levelselect/stone_fog_selected" />
+  <Image id="IMAGE_RQP_STONE_NIGHT" path="images/replanted/levelselect/stone_night" />
+  <Image id="IMAGE_RQP_STONE_NIGHT_SELECTED" path="images/replanted/levelselect/stone_night_selected" />
+  <Image id="IMAGE_RQP_STONE_POOL" path="images/replanted/levelselect/stone_pool" />
+  <Image id="IMAGE_RQP_STONE_POOL_SELECTED" path="images/replanted/levelselect/stone_pool_selected" />
+  <Image id="IMAGE_RQP_STONE_ROOF" path="images/replanted/levelselect/stone_roof" />
+  <Image id="IMAGE_RQP_STONE_ROOF_SELECTED" path="images/replanted/levelselect/stone_roof_selected" />
+  <Image id="IMAGE_RQP_THUMB_DAY" path="images/replanted/levelselect/thumb_day" />
+  <Image id="IMAGE_RQP_THUMB_FOG" path="images/replanted/levelselect/thumb_fog" />
+  <Image id="IMAGE_RQP_THUMB_NIGHT" path="images/replanted/levelselect/thumb_night" />
+  <Image id="IMAGE_RQP_THUMB_POOL" path="images/replanted/levelselect/thumb_pool" />
+  <Image id="IMAGE_RQP_THUMB_ROOF" path="images/replanted/levelselect/thumb_roof" />
+  <Image id="IMAGE_RQP_TOMB_RIP" path="images/replanted/levelselect/tomb_rip" />
   <Image id="IMAGE_EFFECTS_BUTTON" path="images/replanted/effects/button" />
   <Image id="IMAGE_EFFECTS_BUTTON_DOWN" path="images/replanted/effects/button_down" />
   <Image id="IMAGE_EFFECTS_BUTTON_OVER" path="images/replanted/effects/button_over" />
@@ -2591,6 +2701,406 @@
   <Image id="IMAGE_HDX_ZOMBIEFUTUREGLASSES" path="images/replanted/hd/particles/zombiefutureglasses" />
   <Image id="IMAGE_HDX_ZOMBIEPOGO" path="images/replanted/hd/particles/zombiepogo" />
   <Image id="IMAGE_HDX_ZOMBOSS_PARTICLES" path="images/replanted/hd/particles/zomboss_particles" />
+  <Image id="IMAGE_HDO_BRAIN" path="images/replanted/hd/objects/brain" />
+  <Image id="IMAGE_HDO_COIN_GOLD_DOLLAR" path="images/replanted/hd/objects/coin_gold_dollar" />
+  <Image id="IMAGE_HDO_COIN_SHADING" path="images/replanted/hd/objects/coin_shading" />
+  <Image id="IMAGE_HDO_COIN_SILVER_DOLLAR" path="images/replanted/hd/objects/coin_silver_dollar" />
+  <Image id="IMAGE_HDO_DIAMOND" path="images/replanted/hd/objects/diamond" />
+  <Image id="IMAGE_HDO_DIAMOND_SHINE1" path="images/replanted/hd/objects/diamond_shine1" />
+  <Image id="IMAGE_HDO_DIAMOND_SHINE5" path="images/replanted/hd/objects/diamond_shine5" />
+  <Image id="IMAGE_HDO_HAMMER_1" path="images/replanted/hd/objects/hammer_1" />
+  <Image id="IMAGE_HDO_HAMMER_2" path="images/replanted/hd/objects/hammer_2" />
+  <Image id="IMAGE_HDO_POT_GLOW" path="images/replanted/hd/objects/pot_glow" />
+  <Image id="IMAGE_HDO_RAKE1" path="images/replanted/hd/objects/rake1" />
+  <Image id="IMAGE_HDO_RAKE2" path="images/replanted/hd/objects/rake2" />
+  <Image id="IMAGE_HDO_SUN1" path="images/replanted/hd/objects/sun1" />
+  <Image id="IMAGE_HDO_SUN2" path="images/replanted/hd/objects/sun2" />
+  <Image id="IMAGE_HDO_SUN3" path="images/replanted/hd/objects/sun3" />
+  <Image id="IMAGE_HDO_ZENGARDEN-WATERINGCAN4" path="images/replanted/hd/objects/zengarden-wateringcan4" />
+  <Image id="IMAGE_HDO_ZENGARDEN_BUGSPRAY_BOTTLE" path="images/replanted/hd/objects/zengarden_bugspray_bottle" />
+  <Image id="IMAGE_HDO_ZENGARDEN_BUGSPRAY_SPRAY1" path="images/replanted/hd/objects/zengarden_bugspray_spray1" />
+  <Image id="IMAGE_HDO_ZENGARDEN_BUGSPRAY_SPRAY2" path="images/replanted/hd/objects/zengarden_bugspray_spray2" />
+  <Image id="IMAGE_HDO_ZENGARDEN_BUGSPRAY_SPRAY3" path="images/replanted/hd/objects/zengarden_bugspray_spray3" />
+  <Image id="IMAGE_HDO_ZENGARDEN_BUGSPRAY_SPRAY4" path="images/replanted/hd/objects/zengarden_bugspray_spray4" />
+  <Image id="IMAGE_HDO_ZENGARDEN_BUGSPRAY_TRIGGER" path="images/replanted/hd/objects/zengarden_bugspray_trigger" />
+  <Image id="IMAGE_HDO_ZENGARDEN_FERTILIZE_BAG1" path="images/replanted/hd/objects/zengarden_fertilize_bag1" />
+  <Image id="IMAGE_HDO_ZENGARDEN_FERTILIZER_BAG2" path="images/replanted/hd/objects/zengarden_fertilizer_bag2" />
+  <Image id="IMAGE_HDO_ZENGARDEN_FERTILIZER_BAG3" path="images/replanted/hd/objects/zengarden_fertilizer_bag3" />
+  <Image id="IMAGE_HDO_ZENGARDEN_FERTILIZER_BAG4" path="images/replanted/hd/objects/zengarden_fertilizer_bag4" />
+  <Image id="IMAGE_HDO_ZENGARDEN_FERTILIZER_SEED1" path="images/replanted/hd/objects/zengarden_fertilizer_seed1" />
+  <Image id="IMAGE_HDO_ZENGARDEN_FERTILIZER_SEED2" path="images/replanted/hd/objects/zengarden_fertilizer_seed2" />
+  <Image id="IMAGE_HDO_ZENGARDEN_PHONOGRAPH_BASE" path="images/replanted/hd/objects/zengarden_phonograph_base" />
+  <Image id="IMAGE_HDO_ZENGARDEN_PHONOGRAPH_NEEDLE" path="images/replanted/hd/objects/zengarden_phonograph_needle" />
+  <Image id="IMAGE_HDO_ZENGARDEN_PHONOGRAPH_RECORD" path="images/replanted/hd/objects/zengarden_phonograph_record" />
+  <Image id="IMAGE_HDO_ZENGARDEN_PHONOGRAPH_SHAFT1" path="images/replanted/hd/objects/zengarden_phonograph_shaft1" />
+  <Image id="IMAGE_HDO_ZENGARDEN_PHONOGRAPH_SHAFT2" path="images/replanted/hd/objects/zengarden_phonograph_shaft2" />
+  <Image id="IMAGE_HDO_ZENGARDEN_WATERINGCAN1" path="images/replanted/hd/objects/zengarden_wateringcan1" />
+  <Image id="IMAGE_HDO_ZENGARDEN_WATERINGCAN1_GOLD" path="images/replanted/hd/objects/zengarden_wateringcan1_gold" />
+  <Image id="IMAGE_HDO_ZENGARDEN_WATERINGCAN2" path="images/replanted/hd/objects/zengarden_wateringcan2" />
+  <Image id="IMAGE_HDO_ZENGARDEN_WATERINGCAN2_GOLD" path="images/replanted/hd/objects/zengarden_wateringcan2_gold" />
+  <Image id="IMAGE_HDO_ZENGARDEN_WATERINGCAN3" path="images/replanted/hd/objects/zengarden_wateringcan3" />
+  <Image id="IMAGE_HDO_ZENGARDEN_WATERINGCAN3_GOLD" path="images/replanted/hd/objects/zengarden_wateringcan3_gold" />
+  <Image id="IMAGE_HDO_ZENGARDEN_WATERINGCAN4_GOLD" path="images/replanted/hd/objects/zengarden_wateringcan4_gold" />
+  <Image id="IMAGE_HDO_ZENGARDEN_WATERINGCAN_WATER1" path="images/replanted/hd/objects/zengarden_wateringcan_water1" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_BEYOND_GRAVE" path="images/replanted/hd/images/achievement_beyond_grave" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_BORN_SURVIVOR" path="images/replanted/hd/images/achievement_born_survivor" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_CHINA_SHOP" path="images/replanted/hd/images/achievement_china_shop" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_CLOUD_COVER" path="images/replanted/hd/images/achievement_cloud_cover" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_DISCO" path="images/replanted/hd/images/achievement_disco" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_DONT_PEA_IN_POOL" path="images/replanted/hd/images/achievement_dont_pea_in_pool" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_ENLIGHTENED" path="images/replanted/hd/images/achievement_enlightened" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_EXPLODONATOR" path="images/replanted/hd/images/achievement_explodonator" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_GOOD_MORNING" path="images/replanted/hd/images/achievement_good_morning" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_GROUNDED" path="images/replanted/hd/images/achievement_grounded" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_HOMELAWNSECURITY" path="images/replanted/hd/images/achievement_homelawnsecurity" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_I_VASEBREAKER" path="images/replanted/hd/images/achievement_i_vasebreaker" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_I_WIN" path="images/replanted/hd/images/achievement_i_win" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_IMMORTAL" path="images/replanted/hd/images/achievement_immortal" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_JUDGEMENT_NIGHT" path="images/replanted/hd/images/achievement_judgement_night" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_MORTICULTURALIST" path="images/replanted/hd/images/achievement_morticulturalist" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_NO_FUNGUS_AMONG_US" path="images/replanted/hd/images/achievement_no_fungus_among_us" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_PENNY_PINCHER" path="images/replanted/hd/images/achievement_penny_pincher" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_RIP_FINAL_REST" path="images/replanted/hd/images/achievement_rip_final_rest" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_RIP_LIFE_WELL_LIVED" path="images/replanted/hd/images/achievement_rip_life_well_lived" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_ROLL_SOME_HEADS" path="images/replanted/hd/images/achievement_roll_some_heads" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_SECOND_OPINION" path="images/replanted/hd/images/achievement_second_opinion" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_SHOOTING_STAR" path="images/replanted/hd/images/achievement_shooting_star" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_SOL" path="images/replanted/hd/images/achievement_sol" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_SPROING" path="images/replanted/hd/images/achievement_sproing" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_SPUDOW" path="images/replanted/hd/images/achievement_spudow" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_SUNNY_DAYS" path="images/replanted/hd/images/achievement_sunny_days" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_TREE" path="images/replanted/hd/images/achievement_tree" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_WALL_NUT_ATTACK" path="images/replanted/hd/images/achievement_wall_nut_attack" />
+  <Image id="IMAGE_HDI_ACHIEVEMENT_ZOMBOLOGIST" path="images/replanted/hd/images/achievement_zombologist" />
+  <Image id="IMAGE_HDI_ALMANAC_GROUNDDAY" path="images/replanted/hd/images/almanac_groundday" />
+  <Image id="IMAGE_HDI_ALMANAC_GROUNDICE" path="images/replanted/hd/images/almanac_groundice" />
+  <Image id="IMAGE_HDI_ALMANAC_GROUNDNIGHT" path="images/replanted/hd/images/almanac_groundnight" />
+  <Image id="IMAGE_HDI_ALMANAC_GROUNDNIGHTPOOL" path="images/replanted/hd/images/almanac_groundnightpool" />
+  <Image id="IMAGE_HDI_ALMANAC_GROUNDPOOL" path="images/replanted/hd/images/almanac_groundpool" />
+  <Image id="IMAGE_HDI_ALMANAC_GROUNDROOF" path="images/replanted/hd/images/almanac_groundroof" />
+  <Image id="IMAGE_HDI_ALMANAC_IMITATER" path="images/replanted/hd/images/almanac_imitater" />
+  <Image id="IMAGE_HDI_ALMANAC_ZOMBIECARD" path="images/replanted/hd/images/almanac_zombiecard" />
+  <Image id="IMAGE_HDI_ALMANAC_ZOMBIEWINDOW" path="images/replanted/hd/images/almanac_zombiewindow" />
+  <Image id="IMAGE_HDI_ALMANAC_ZOMBIEWINDOW2" path="images/replanted/hd/images/almanac_zombiewindow2" />
+  <Image id="IMAGE_HDI_AQUARIUM1" path="images/replanted/hd/images/aquarium1" />
+  <Image id="IMAGE_HDI_B1_1" path="images/replanted/hd/images/b1_1" />
+  <Image id="IMAGE_HDI_B3_3" path="images/replanted/hd/images/b3_3" />
+  <Image id="IMAGE_HDI_B3_4" path="images/replanted/hd/images/b3_4" />
+  <Image id="IMAGE_HDI_B3_5" path="images/replanted/hd/images/b3_5" />
+  <Image id="IMAGE_HDI_B3_6" path="images/replanted/hd/images/b3_6" />
+  <Image id="IMAGE_HDI_B3_7" path="images/replanted/hd/images/b3_7" />
+  <Image id="IMAGE_HDI_B4_1" path="images/replanted/hd/images/b4_1" />
+  <Image id="IMAGE_HDI_B4_3" path="images/replanted/hd/images/b4_3" />
+  <Image id="IMAGE_HDI_B4_4" path="images/replanted/hd/images/b4_4" />
+  <Image id="IMAGE_HDI_BACKGROUND1" path="images/replanted/hd/images/background1" />
+  <Image id="IMAGE_HDI_BACKGROUND1_COVER" path="images/replanted/hd/images/background1_cover" />
+  <Image id="IMAGE_HDI_BACKGROUND1_GAMEOVER_INTERIOR_OVERLAY" path="images/replanted/hd/images/background1_gameover_interior_overlay" />
+  <Image id="IMAGE_HDI_BACKGROUND1_GAMEOVER_MASK" path="images/replanted/hd/images/background1_gameover_mask" />
+  <Image id="IMAGE_HDI_BACKGROUND1UNSODDED" path="images/replanted/hd/images/background1unsodded" />
+  <Image id="IMAGE_HDI_BACKGROUND2" path="images/replanted/hd/images/background2" />
+  <Image id="IMAGE_HDI_BACKGROUND2_COVER" path="images/replanted/hd/images/background2_cover" />
+  <Image id="IMAGE_HDI_BACKGROUND2_GAMEOVER_MASK" path="images/replanted/hd/images/background2_gameover_mask" />
+  <Image id="IMAGE_HDI_BACKGROUND3" path="images/replanted/hd/images/background3" />
+  <Image id="IMAGE_HDI_BACKGROUND3_COVER" path="images/replanted/hd/images/background3_cover" />
+  <Image id="IMAGE_HDI_BACKGROUND3_GAMEOVER_INTERIOR_OVERLAY" path="images/replanted/hd/images/background3_gameover_interior_overlay" />
+  <Image id="IMAGE_HDI_BACKGROUND3_GAMEOVER_MASK" path="images/replanted/hd/images/background3_gameover_mask" />
+  <Image id="IMAGE_HDI_BACKGROUND4" path="images/replanted/hd/images/background4" />
+  <Image id="IMAGE_HDI_BACKGROUND4_COVER" path="images/replanted/hd/images/background4_cover" />
+  <Image id="IMAGE_HDI_BACKGROUND4_GAMEOVER_INTERIOR_OVERLAY" path="images/replanted/hd/images/background4_gameover_interior_overlay" />
+  <Image id="IMAGE_HDI_BACKGROUND5" path="images/replanted/hd/images/background5" />
+  <Image id="IMAGE_HDI_BACKGROUND5_GAMEOVER_MASK" path="images/replanted/hd/images/background5_gameover_mask" />
+  <Image id="IMAGE_HDI_BACKGROUND6_GAMEOVER_MASK" path="images/replanted/hd/images/background6_gameover_mask" />
+  <Image id="IMAGE_HDI_BACKGROUND6BOSS" path="images/replanted/hd/images/background6boss" />
+  <Image id="IMAGE_HDI_BACKGROUND_GREENHOUSE" path="images/replanted/hd/images/background_greenhouse" />
+  <Image id="IMAGE_HDI_BACKGROUND_GREENHOUSE_OVERLAY" path="images/replanted/hd/images/background_greenhouse_overlay" />
+  <Image id="IMAGE_HDI_BACKGROUND_MUSHROOMGARDEN" path="images/replanted/hd/images/background_mushroomgarden" />
+  <Image id="IMAGE_HDI_BEGHOULED_TWIST_OVERLAY" path="images/replanted/hd/images/beghouled_twist_overlay" />
+  <Image id="IMAGE_HDI_BIT1" path="images/replanted/hd/images/bit1" />
+  <Image id="IMAGE_HDI_BIT2" path="images/replanted/hd/images/bit2" />
+  <Image id="IMAGE_HDI_BIT3" path="images/replanted/hd/images/bit3" />
+  <Image id="IMAGE_HDI_BRAIN" path="images/replanted/hd/images/brain" />
+  <Image id="IMAGE_HDI_BRAINGLOWBIG" path="images/replanted/hd/images/brainglowbig" />
+  <Image id="IMAGE_HDI_BRAINGLOWSMALL" path="images/replanted/hd/images/brainglowsmall" />
+  <Image id="IMAGE_HDI_BUG_SPRAY" path="images/replanted/hd/images/bug_spray" />
+  <Image id="IMAGE_HDI_BUNGEECORD" path="images/replanted/hd/images/bungeecord" />
+  <Image id="IMAGE_HDI_BUNGEETARGET" path="images/replanted/hd/images/bungeetarget" />
+  <Image id="IMAGE_HDI_BUTTON_DOWN_LEFT" path="images/replanted/hd/images/button_down_left" />
+  <Image id="IMAGE_HDI_BUTTON_DOWN_MIDDLE" path="images/replanted/hd/images/button_down_middle" />
+  <Image id="IMAGE_HDI_BUTTON_DOWN_RIGHT" path="images/replanted/hd/images/button_down_right" />
+  <Image id="IMAGE_HDI_BUTTON_GLOW_LEFT" path="images/replanted/hd/images/button_glow_left" />
+  <Image id="IMAGE_HDI_BUTTON_GLOW_MIDDLE" path="images/replanted/hd/images/button_glow_middle" />
+  <Image id="IMAGE_HDI_BUTTON_GLOW_RIGHT" path="images/replanted/hd/images/button_glow_right" />
+  <Image id="IMAGE_HDI_BUTTON_LEFT" path="images/replanted/hd/images/button_left" />
+  <Image id="IMAGE_HDI_BUTTON_MIDDLE" path="images/replanted/hd/images/button_middle" />
+  <Image id="IMAGE_HDI_BUTTON_RIGHT" path="images/replanted/hd/images/button_right" />
+  <Image id="IMAGE_HDI_CALTROP_BODY2" path="images/replanted/hd/images/caltrop_body2" />
+  <Image id="IMAGE_HDI_CARKEYS" path="images/replanted/hd/images/carkeys" />
+  <Image id="IMAGE_HDI_CHALLENGE_BLANK" path="images/replanted/hd/images/challenge_blank" />
+  <Image id="IMAGE_HDI_CHALLENGE_WINDOW" path="images/replanted/hd/images/challenge_window" />
+  <Image id="IMAGE_HDI_CHALLENGE_WINDOW_HIGHLIGHT" path="images/replanted/hd/images/challenge_window_highlight" />
+  <Image id="IMAGE_HDI_CHOCOLATE" path="images/replanted/hd/images/chocolate" />
+  <Image id="IMAGE_HDI_CHUNK1" path="images/replanted/hd/images/chunk1" />
+  <Image id="IMAGE_HDI_CHUNK2" path="images/replanted/hd/images/chunk2" />
+  <Image id="IMAGE_HDI_CHUNK3" path="images/replanted/hd/images/chunk3" />
+  <Image id="IMAGE_HDI_CHUNK4" path="images/replanted/hd/images/chunk4" />
+  <Image id="IMAGE_HDI_CHUNK5" path="images/replanted/hd/images/chunk5" />
+  <Image id="IMAGE_HDI_CHUNK6" path="images/replanted/hd/images/chunk6" />
+  <Image id="IMAGE_HDI_CHUNK7" path="images/replanted/hd/images/chunk7" />
+  <Image id="IMAGE_HDI_CLOUDYSF_00" path="images/replanted/hd/images/cloudysf_00" />
+  <Image id="IMAGE_HDI_CLOUDYSF_01" path="images/replanted/hd/images/cloudysf_01" />
+  <Image id="IMAGE_HDI_CLOUDYSF_02" path="images/replanted/hd/images/cloudysf_02" />
+  <Image id="IMAGE_HDI_CLOUDYSF_04" path="images/replanted/hd/images/cloudysf_04" />
+  <Image id="IMAGE_HDI_CLOUDYSF_06" path="images/replanted/hd/images/cloudysf_06" />
+  <Image id="IMAGE_HDI_CLOUDYSF_26" path="images/replanted/hd/images/cloudysf_26" />
+  <Image id="IMAGE_HDI_CLOUDYSF_27" path="images/replanted/hd/images/cloudysf_27" />
+  <Image id="IMAGE_HDI_CLOUDYSF_29" path="images/replanted/hd/images/cloudysf_29" />
+  <Image id="IMAGE_HDI_CLOUDYSF_30" path="images/replanted/hd/images/cloudysf_30" />
+  <Image id="IMAGE_HDI_CLOUDYSF_31" path="images/replanted/hd/images/cloudysf_31" />
+  <Image id="IMAGE_HDI_CLOUDYSF_32" path="images/replanted/hd/images/cloudysf_32" />
+  <Image id="IMAGE_HDI_CLOUDYSF_33" path="images/replanted/hd/images/cloudysf_33" />
+  <Image id="IMAGE_HDI_COBCANNON_TARGET" path="images/replanted/hd/images/cobcannon_target" />
+  <Image id="IMAGE_HDI_COINGLOW" path="images/replanted/hd/images/coinglow" />
+  <Image id="IMAGE_HDI_CONVEYORBELT" path="images/replanted/hd/images/conveyorbelt" />
+  <Image id="IMAGE_HDI_CONVEYORBELT_BACKDROP" path="images/replanted/hd/images/conveyorbelt_backdrop" />
+  <Image id="IMAGE_HDI_CONVEYORBELT_BACKDROP_COOP" path="images/replanted/hd/images/conveyorbelt_backdrop_coop" />
+  <Image id="IMAGE_HDI_CONVEYORBELT_COOP" path="images/replanted/hd/images/conveyorbelt_coop" />
+  <Image id="IMAGE_HDI_CRATER" path="images/replanted/hd/images/crater" />
+  <Image id="IMAGE_HDI_CRATER_FADING" path="images/replanted/hd/images/crater_fading" />
+  <Image id="IMAGE_HDI_CRATER_ROOF_CENTER" path="images/replanted/hd/images/crater_roof_center" />
+  <Image id="IMAGE_HDI_CRATER_WATER_DAY" path="images/replanted/hd/images/crater_water_day" />
+  <Image id="IMAGE_HDI_CRATER_WATER_NIGHT" path="images/replanted/hd/images/crater_water_night" />
+  <Image id="IMAGE_HDI_CREDITS_ZOMBIENOTE" path="images/replanted/hd/images/credits_zombienote" />
+  <Image id="IMAGE_HDI_CUSTOM_COBCANNON" path="images/replanted/hd/images/custom_cobcannon" />
+  <Image id="IMAGE_HDI_DIALOG_HEADER" path="images/replanted/hd/images/dialog_header" />
+  <Image id="IMAGE_HDI_FERTILIZER" path="images/replanted/hd/images/fertilizer" />
+  <Image id="IMAGE_HDI_FIRE1_1" path="images/replanted/hd/images/fire1_1" />
+  <Image id="IMAGE_HDI_FIRE4" path="images/replanted/hd/images/fire4" />
+  <Image id="IMAGE_HDI_FIRE4B" path="images/replanted/hd/images/fire4b" />
+  <Image id="IMAGE_HDI_FIRE5" path="images/replanted/hd/images/fire5" />
+  <Image id="IMAGE_HDI_FIRE5B" path="images/replanted/hd/images/fire5b" />
+  <Image id="IMAGE_HDI_FIRE6" path="images/replanted/hd/images/fire6" />
+  <Image id="IMAGE_HDI_FIRE7" path="images/replanted/hd/images/fire7" />
+  <Image id="IMAGE_HDI_FLAGMETER" path="images/replanted/hd/images/flagmeter" />
+  <Image id="IMAGE_HDI_FLAGMETERLEVELPROGRESS" path="images/replanted/hd/images/flagmeterlevelprogress" />
+  <Image id="IMAGE_HDI_FLAGMETERPARTS" path="images/replanted/hd/images/flagmeterparts" />
+  <Image id="IMAGE_HDI_GAMEPAD0" path="images/replanted/hd/images/gamepad0" />
+  <Image id="IMAGE_HDI_GAMEPAD1" path="images/replanted/hd/images/gamepad1" />
+  <Image id="IMAGE_HDI_GRAVE_STONE" path="images/replanted/hd/images/grave_stone" />
+  <Image id="IMAGE_HDI_HAMMER_ICON" path="images/replanted/hd/images/hammer_icon" />
+  <Image id="IMAGE_HDI_HELP_MENU_IMAGE_VS_BRAINS" path="images/replanted/hd/images/help_menu_image_vs_brains" />
+  <Image id="IMAGE_HDI_HELP_MENU_IMAGE_VS_TARGETS" path="images/replanted/hd/images/help_menu_image_vs_targets" />
+  <Image id="IMAGE_HDI_HELP_MENU_PAPER01" path="images/replanted/hd/images/help_menu_paper01" />
+  <Image id="IMAGE_HDI_HELP_MENU_PAPER02" path="images/replanted/hd/images/help_menu_paper02" />
+  <Image id="IMAGE_HDI_HOUSE_BUSH01" path="images/replanted/hd/images/house_bush01" />
+  <Image id="IMAGE_HDI_HOUSE_HILL" path="images/replanted/hd/images/house_hill" />
+  <Image id="IMAGE_HDI_ICE" path="images/replanted/hd/images/ice" />
+  <Image id="IMAGE_HDI_ICE_CAP" path="images/replanted/hd/images/ice_cap" />
+  <Image id="IMAGE_HDI_ICETRAP" path="images/replanted/hd/images/icetrap" />
+  <Image id="IMAGE_HDI_ICETRAP2" path="images/replanted/hd/images/icetrap2" />
+  <Image id="IMAGE_HDI_ICON_POOLCLEANER" path="images/replanted/hd/images/icon_poolcleaner" />
+  <Image id="IMAGE_HDI_ICON_RAKE" path="images/replanted/hd/images/icon_rake" />
+  <Image id="IMAGE_HDI_ICON_ROOFCLEANER" path="images/replanted/hd/images/icon_roofcleaner" />
+  <Image id="IMAGE_HDI_IMAGE_QUICKPLAY_HANGING" path="images/replanted/hd/images/image_quickplay_hanging" />
+  <Image id="IMAGE_HDI_LOCK" path="images/replanted/hd/images/lock" />
+  <Image id="IMAGE_HDI_MAIL_BACKGROUND_NOTE1" path="images/replanted/hd/images/mail_background_note1" />
+  <Image id="IMAGE_HDI_MAIL_BACKGROUND_NOTE2" path="images/replanted/hd/images/mail_background_note2" />
+  <Image id="IMAGE_HDI_MINIGAME_TROPHY" path="images/replanted/hd/images/minigame_trophy" />
+  <Image id="IMAGE_HDI_MONEYSIGN" path="images/replanted/hd/images/moneysign" />
+  <Image id="IMAGE_HDI_MP_TOMBSTONE" path="images/replanted/hd/images/mp_tombstone" />
+  <Image id="IMAGE_HDI_OPTIONS_SLIDERKNOB2" path="images/replanted/hd/images/options_sliderknob2" />
+  <Image id="IMAGE_HDI_PHONOGRAPH" path="images/replanted/hd/images/phonograph" />
+  <Image id="IMAGE_HDI_PLANT_SIDE" path="images/replanted/hd/images/plant_side" />
+  <Image id="IMAGE_HDI_PLANT_WIN_TROPHY" path="images/replanted/hd/images/plant_win_trophy" />
+  <Image id="IMAGE_HDI_PLANT_WIN_TROPHY_HI_RES" path="images/replanted/hd/images/plant_win_trophy_hi_res" />
+  <Image id="IMAGE_HDI_PLANTSHADOW" path="images/replanted/hd/images/plantshadow" />
+  <Image id="IMAGE_HDI_PLANTSHADOW2" path="images/replanted/hd/images/plantshadow2" />
+  <Image id="IMAGE_HDI_PLANTSPEECHBUBBLE" path="images/replanted/hd/images/plantspeechbubble" />
+  <Image id="IMAGE_HDI_PORTAL_CIRCLE_CENTER" path="images/replanted/hd/images/portal_circle_center" />
+  <Image id="IMAGE_HDI_PORTAL_CIRCLE_GLOW" path="images/replanted/hd/images/portal_circle_glow" />
+  <Image id="IMAGE_HDI_PORTAL_CIRCLE_OUTER" path="images/replanted/hd/images/portal_circle_outer" />
+  <Image id="IMAGE_HDI_PORTAL_SQUARE_CENTER" path="images/replanted/hd/images/portal_square_center" />
+  <Image id="IMAGE_HDI_POT_WATER_TOP_GLOW" path="images/replanted/hd/images/pot_water_top_glow" />
+  <Image id="IMAGE_HDI_PRESENT" path="images/replanted/hd/images/present" />
+  <Image id="IMAGE_HDI_PRESENTOPEN" path="images/replanted/hd/images/presentopen" />
+  <Image id="IMAGE_HDI_PROJECTILE_STAR" path="images/replanted/hd/images/projectile_star" />
+  <Image id="IMAGE_HDI_PROJECTILECACTUS" path="images/replanted/hd/images/projectilecactus" />
+  <Image id="IMAGE_HDI_PROJECTILEPEA" path="images/replanted/hd/images/projectilepea" />
+  <Image id="IMAGE_HDI_PROJECTILESNOWPEA" path="images/replanted/hd/images/projectilesnowpea" />
+  <Image id="IMAGE_HDI_RIP_TROPHY" path="images/replanted/hd/images/rip_trophy" />
+  <Image id="IMAGE_HDI_SCARY_POT" path="images/replanted/hd/images/scary_pot" />
+  <Image id="IMAGE_HDI_SEEDBANK" path="images/replanted/hd/images/seedbank" />
+  <Image id="IMAGE_HDI_SEEDCHOOSER_BACKGROUND" path="images/replanted/hd/images/seedchooser_background" />
+  <Image id="IMAGE_HDI_SEEDCHOOSER_BUTTON" path="images/replanted/hd/images/seedchooser_button" />
+  <Image id="IMAGE_HDI_SEEDCHOOSER_BUTTON_DISABLED" path="images/replanted/hd/images/seedchooser_button_disabled" />
+  <Image id="IMAGE_HDI_SEEDCHOOSER_IMITATERADDON" path="images/replanted/hd/images/seedchooser_imitateraddon" />
+  <Image id="IMAGE_HDI_SEEDPACKET_LARGER" path="images/replanted/hd/images/seedpacket_larger" />
+  <Image id="IMAGE_HDI_SEEDPACKET_ZOMBIE" path="images/replanted/hd/images/seedpacket_zombie" />
+  <Image id="IMAGE_HDI_SEEDS" path="images/replanted/hd/images/seeds" />
+  <Image id="IMAGE_HDI_SELECTORSCREEN_CLOUD5" path="images/replanted/hd/images/selectorscreen_cloud5" />
+  <Image id="IMAGE_HDI_SHOVEL" path="images/replanted/hd/images/shovel" />
+  <Image id="IMAGE_HDI_SHOVEL_HI_RES" path="images/replanted/hd/images/shovel_hi_res" />
+  <Image id="IMAGE_HDI_SHOVEL_HIRES" path="images/replanted/hd/images/shovel_hires" />
+  <Image id="IMAGE_HDI_SHOVELBANK" path="images/replanted/hd/images/shovelbank" />
+  <Image id="IMAGE_HDI_SHOVELMETER_EMPTY" path="images/replanted/hd/images/shovelmeter_empty" />
+  <Image id="IMAGE_HDI_SLOTMACHINE_OVERLAY" path="images/replanted/hd/images/slotmachine_overlay" />
+  <Image id="IMAGE_HDI_SOD1ROW" path="images/replanted/hd/images/sod1row" />
+  <Image id="IMAGE_HDI_SOD3ROW" path="images/replanted/hd/images/sod3row" />
+  <Image id="IMAGE_HDI_SODROLL" path="images/replanted/hd/images/sodroll" />
+  <Image id="IMAGE_HDI_SODROLLCAP" path="images/replanted/hd/images/sodrollcap" />
+  <Image id="IMAGE_HDI_SPLASH_RING" path="images/replanted/hd/images/splash_ring" />
+  <Image id="IMAGE_HDI_SPOTLIGHT2" path="images/replanted/hd/images/spotlight2" />
+  <Image id="IMAGE_HDI_STONE" path="images/replanted/hd/images/stone" />
+  <Image id="IMAGE_HDI_STONE1" path="images/replanted/hd/images/stone1" />
+  <Image id="IMAGE_HDI_STONE2" path="images/replanted/hd/images/stone2" />
+  <Image id="IMAGE_HDI_STONE3" path="images/replanted/hd/images/stone3" />
+  <Image id="IMAGE_HDI_STONE4" path="images/replanted/hd/images/stone4" />
+  <Image id="IMAGE_HDI_STONE5" path="images/replanted/hd/images/stone5" />
+  <Image id="IMAGE_HDI_STONE_DIRT" path="images/replanted/hd/images/stone_dirt" />
+  <Image id="IMAGE_HDI_STORE_AQUARIUMGARDENICON" path="images/replanted/hd/images/store_aquariumgardenicon" />
+  <Image id="IMAGE_HDI_STORE_CAR" path="images/replanted/hd/images/store_car" />
+  <Image id="IMAGE_HDI_STORE_CARCLOSED" path="images/replanted/hd/images/store_carclosed" />
+  <Image id="IMAGE_HDI_STORE_FIRSTAIDWALLNUTICON" path="images/replanted/hd/images/store_firstaidwallnuticon" />
+  <Image id="IMAGE_HDI_STORE_HATCHBACKOPEN" path="images/replanted/hd/images/store_hatchbackopen" />
+  <Image id="IMAGE_HDI_STORE_MAINMENUBUTTON" path="images/replanted/hd/images/store_mainmenubutton" />
+  <Image id="IMAGE_HDI_STORE_MAINMENUBUTTONDOWN" path="images/replanted/hd/images/store_mainmenubuttondown" />
+  <Image id="IMAGE_HDI_STORE_MAINMENUBUTTONHIGHLIGHT" path="images/replanted/hd/images/store_mainmenubuttonhighlight" />
+  <Image id="IMAGE_HDI_STORE_MUSHROOMGARDENICON" path="images/replanted/hd/images/store_mushroomgardenicon" />
+  <Image id="IMAGE_HDI_STORE_PACKETUPGRADE" path="images/replanted/hd/images/store_packetupgrade" />
+  <Image id="IMAGE_HDI_STORE_PRICETAG" path="images/replanted/hd/images/store_pricetag" />
+  <Image id="IMAGE_HDI_STORE_TREEOFWISDOMICON" path="images/replanted/hd/images/store_treeofwisdomicon" />
+  <Image id="IMAGE_HDI_SUNBANK" path="images/replanted/hd/images/sunbank" />
+  <Image id="IMAGE_HDI_TACO" path="images/replanted/hd/images/taco" />
+  <Image id="IMAGE_HDI_TARGET" path="images/replanted/hd/images/target" />
+  <Image id="IMAGE_HDI_TITLESCREEN_BALL" path="images/replanted/hd/images/titlescreen_ball" />
+  <Image id="IMAGE_HDI_TOMBSTONE_MOUNDS" path="images/replanted/hd/images/tombstone_mounds" />
+  <Image id="IMAGE_HDI_TOMBSTONES" path="images/replanted/hd/images/tombstones" />
+  <Image id="IMAGE_HDI_TREEFOOD" path="images/replanted/hd/images/treefood" />
+  <Image id="IMAGE_HDI_TREES" path="images/replanted/hd/images/trees" />
+  <Image id="IMAGE_HDI_TROPHY" path="images/replanted/hd/images/trophy" />
+  <Image id="IMAGE_HDI_TROPHY_BASESMALL" path="images/replanted/hd/images/trophy_basesmall" />
+  <Image id="IMAGE_HDI_TROPHY_HI_RES" path="images/replanted/hd/images/trophy_hi_res" />
+  <Image id="IMAGE_HDI_VS_BUTTON" path="images/replanted/hd/images/vs_button" />
+  <Image id="IMAGE_HDI_VS_BUTTON_SELECTED" path="images/replanted/hd/images/vs_button_selected" />
+  <Image id="IMAGE_HDI_VS_INFO_BOX_ZOMBIES" path="images/replanted/hd/images/vs_info_box_zombies" />
+  <Image id="IMAGE_HDI_VS_SETUP_BACK" path="images/replanted/hd/images/vs_setup_back" />
+  <Image id="IMAGE_HDI_VS_STONE_DIRT" path="images/replanted/hd/images/vs_stone_dirt" />
+  <Image id="IMAGE_HDI_VS_TARGETS_X" path="images/replanted/hd/images/vs_targets_x" />
+  <Image id="IMAGE_HDI_WATERDROP" path="images/replanted/hd/images/waterdrop" />
+  <Image id="IMAGE_HDI_WATERINGCAN" path="images/replanted/hd/images/wateringcan" />
+  <Image id="IMAGE_HDI_WATERINGCANGOLD" path="images/replanted/hd/images/wateringcangold" />
+  <Image id="IMAGE_HDI_Z" path="images/replanted/hd/images/z" />
+  <Image id="IMAGE_HDI_ZEN_GARDENGLOVE" path="images/replanted/hd/images/zen_gardenglove" />
+  <Image id="IMAGE_HDI_ZEN_GOLDTOOLRETICLE" path="images/replanted/hd/images/zen_goldtoolreticle" />
+  <Image id="IMAGE_HDI_ZEN_NEXTGARDEN" path="images/replanted/hd/images/zen_nextgarden" />
+  <Image id="IMAGE_HDI_ZEN_WHEELBARROW" path="images/replanted/hd/images/zen_wheelbarrow" />
+  <Image id="IMAGE_HDI_ZENGARDEN_FERTILIZER_SEED3" path="images/replanted/hd/images/zengarden_fertilizer_seed3" />
+  <Image id="IMAGE_HDI_ZOMBIE_BOBSLED1" path="images/replanted/hd/images/zombie_bobsled1" />
+  <Image id="IMAGE_HDI_ZOMBIE_BOBSLED2" path="images/replanted/hd/images/zombie_bobsled2" />
+  <Image id="IMAGE_HDI_ZOMBIE_BOBSLED3" path="images/replanted/hd/images/zombie_bobsled3" />
+  <Image id="IMAGE_HDI_ZOMBIE_BOBSLED4" path="images/replanted/hd/images/zombie_bobsled4" />
+  <Image id="IMAGE_HDI_ZOMBIE_BOBSLED_INSIDE" path="images/replanted/hd/images/zombie_bobsled_inside" />
+  <Image id="IMAGE_HDI_ZOMBIE_SIDE" path="images/replanted/hd/images/zombie_side" />
+  <Image id="IMAGE_HDI_ZOMBIE_WIN_TROPHY" path="images/replanted/hd/images/zombie_win_trophy" />
+  <Image id="IMAGE_HDI_ZOMBIE_WIN_TROPHY_HI_RES" path="images/replanted/hd/images/zombie_win_trophy_hi_res" />
+  <Image id="IMAGE_HDI_ZOMBIEFINALNOTE" path="images/replanted/hd/images/zombiefinalnote" />
+  <Image id="IMAGE_HDI_ZOMBIENOTE" path="images/replanted/hd/images/zombienote" />
+  <Image id="IMAGE_HDI_ZOMBIENOTE1" path="images/replanted/hd/images/zombienote1" />
+  <Image id="IMAGE_HDI_ZOMBIENOTE2" path="images/replanted/hd/images/zombienote2" />
+  <Image id="IMAGE_HDI_ZOMBIENOTE3" path="images/replanted/hd/images/zombienote3" />
+  <Image id="IMAGE_HDI_ZOMBIENOTE4" path="images/replanted/hd/images/zombienote4" />
+  <Image id="IMAGE_HDI_ZOMBIENOTEHELP" path="images/replanted/hd/images/zombienotehelp" />
+  <Image id="IMAGE_HDI_ZOMBIENOTESMALL" path="images/replanted/hd/images/zombienotesmall" />
+  <Image id="IMAGE_HDI_ZOMBIESEEDBANK" path="images/replanted/hd/images/zombieseedbank" />
+  <Image id="IMAGE_RSEED_BLOVER" path="images/replanted/hd/packets/blover" />
+  <Image id="IMAGE_RSEED_CABBAGE-PULT" path="images/replanted/hd/packets/cabbage-pult" />
+  <Image id="IMAGE_RSEED_CACTUS" path="images/replanted/hd/packets/cactus" />
+  <Image id="IMAGE_RSEED_CATTAIL" path="images/replanted/hd/packets/cattail" />
+  <Image id="IMAGE_RSEED_CHERRYBOMB" path="images/replanted/hd/packets/cherrybomb" />
+  <Image id="IMAGE_RSEED_CHOMPER" path="images/replanted/hd/packets/chomper" />
+  <Image id="IMAGE_RSEED_COBCANNON" path="images/replanted/hd/packets/cobcannon" />
+  <Image id="IMAGE_RSEED_COFFEEBEAN" path="images/replanted/hd/packets/coffeebean" />
+  <Image id="IMAGE_RSEED_DOOM-SHROOM" path="images/replanted/hd/packets/doom-shroom" />
+  <Image id="IMAGE_RSEED_EMPTY" path="images/replanted/hd/packets/empty" />
+  <Image id="IMAGE_RSEED_EXPLODE-O-NUT" path="images/replanted/hd/packets/explode-o-nut" />
+  <Image id="IMAGE_RSEED_FLOWERPOT" path="images/replanted/hd/packets/flowerpot" />
+  <Image id="IMAGE_RSEED_FLOWERPOT_CHINA" path="images/replanted/hd/packets/flowerpot_china" />
+  <Image id="IMAGE_RSEED_FUME-SHROOM" path="images/replanted/hd/packets/fume-shroom" />
+  <Image id="IMAGE_RSEED_GARLIC" path="images/replanted/hd/packets/garlic" />
+  <Image id="IMAGE_RSEED_GATLINGPEA" path="images/replanted/hd/packets/gatlingpea" />
+  <Image id="IMAGE_RSEED_GIANTWALLNUT" path="images/replanted/hd/packets/giantwallnut" />
+  <Image id="IMAGE_RSEED_GLOOM-SHROOM" path="images/replanted/hd/packets/gloom-shroom" />
+  <Image id="IMAGE_RSEED_GOLDMAGNET" path="images/replanted/hd/packets/goldmagnet" />
+  <Image id="IMAGE_RSEED_GRAVEBUSTER" path="images/replanted/hd/packets/gravebuster" />
+  <Image id="IMAGE_RSEED_HYPNO-SHROOM" path="images/replanted/hd/packets/hypno-shroom" />
+  <Image id="IMAGE_RSEED_ICE-SHROOM" path="images/replanted/hd/packets/ice-shroom" />
+  <Image id="IMAGE_RSEED_IMITATER" path="images/replanted/hd/packets/imitater" />
+  <Image id="IMAGE_RSEED_JALAPENO" path="images/replanted/hd/packets/jalapeno" />
+  <Image id="IMAGE_RSEED_KERNEL-PULT" path="images/replanted/hd/packets/kernel-pult" />
+  <Image id="IMAGE_RSEED_LEFTPEATER" path="images/replanted/hd/packets/leftpeater" />
+  <Image id="IMAGE_RSEED_LILYPAD" path="images/replanted/hd/packets/lilypad" />
+  <Image id="IMAGE_RSEED_MAGNET-SHROOM" path="images/replanted/hd/packets/magnet-shroom" />
+  <Image id="IMAGE_RSEED_MARIGOLD" path="images/replanted/hd/packets/marigold" />
+  <Image id="IMAGE_RSEED_MELON-PULT" path="images/replanted/hd/packets/melon-pult" />
+  <Image id="IMAGE_RSEED_PEASHOOTER" path="images/replanted/hd/packets/peashooter" />
+  <Image id="IMAGE_RSEED_PLANTERN" path="images/replanted/hd/packets/plantern" />
+  <Image id="IMAGE_RSEED_POTATOMINE" path="images/replanted/hd/packets/potatomine" />
+  <Image id="IMAGE_RSEED_PRICE" path="images/replanted/hd/packets/price" />
+  <Image id="IMAGE_RSEED_PUFF-SHROOM" path="images/replanted/hd/packets/puff-shroom" />
+  <Image id="IMAGE_RSEED_PUMPKIN" path="images/replanted/hd/packets/pumpkin" />
+  <Image id="IMAGE_RSEED_REPEATER" path="images/replanted/hd/packets/repeater" />
+  <Image id="IMAGE_RSEED_SCAREDY-SHROOM" path="images/replanted/hd/packets/scaredy-shroom" />
+  <Image id="IMAGE_RSEED_SEA-SHROOM" path="images/replanted/hd/packets/sea-shroom" />
+  <Image id="IMAGE_RSEED_SNOWPEA" path="images/replanted/hd/packets/snowpea" />
+  <Image id="IMAGE_RSEED_SPIKEROCK" path="images/replanted/hd/packets/spikerock" />
+  <Image id="IMAGE_RSEED_SPIKEWEED" path="images/replanted/hd/packets/spikeweed" />
+  <Image id="IMAGE_RSEED_SPLITPEA" path="images/replanted/hd/packets/splitpea" />
+  <Image id="IMAGE_RSEED_SQUASH" path="images/replanted/hd/packets/squash" />
+  <Image id="IMAGE_RSEED_STARFRUIT" path="images/replanted/hd/packets/starfruit" />
+  <Image id="IMAGE_RSEED_SUN-SHROOM" path="images/replanted/hd/packets/sun-shroom" />
+  <Image id="IMAGE_RSEED_SUNFLOWER" path="images/replanted/hd/packets/sunflower" />
+  <Image id="IMAGE_RSEED_TALL-NUT" path="images/replanted/hd/packets/tall-nut" />
+  <Image id="IMAGE_RSEED_TANGLEKELP" path="images/replanted/hd/packets/tanglekelp" />
+  <Image id="IMAGE_RSEED_THREEPEATER" path="images/replanted/hd/packets/threepeater" />
+  <Image id="IMAGE_RSEED_TORCHWOOD" path="images/replanted/hd/packets/torchwood" />
+  <Image id="IMAGE_RSEED_TWINSUNFLOWER" path="images/replanted/hd/packets/twinsunflower" />
+  <Image id="IMAGE_RSEED_UMBRELLALEAF" path="images/replanted/hd/packets/umbrellaleaf" />
+  <Image id="IMAGE_RSEED_WALL-NUT" path="images/replanted/hd/packets/wall-nut" />
+  <Image id="IMAGE_RSEED_WINTERMELON" path="images/replanted/hd/packets/wintermelon" />
+  <Image id="IMAGE_RSEED_ZOMBIE_0" path="images/replanted/hd/packets/zombie_0" />
+  <Image id="IMAGE_RSEED_ZOMBIE_1" path="images/replanted/hd/packets/zombie_1" />
+  <Image id="IMAGE_RSEED_ZOMBIE_10" path="images/replanted/hd/packets/zombie_10" />
+  <Image id="IMAGE_RSEED_ZOMBIE_11" path="images/replanted/hd/packets/zombie_11" />
+  <Image id="IMAGE_RSEED_ZOMBIE_12" path="images/replanted/hd/packets/zombie_12" />
+  <Image id="IMAGE_RSEED_ZOMBIE_13" path="images/replanted/hd/packets/zombie_13" />
+  <Image id="IMAGE_RSEED_ZOMBIE_14" path="images/replanted/hd/packets/zombie_14" />
+  <Image id="IMAGE_RSEED_ZOMBIE_15" path="images/replanted/hd/packets/zombie_15" />
+  <Image id="IMAGE_RSEED_ZOMBIE_16" path="images/replanted/hd/packets/zombie_16" />
+  <Image id="IMAGE_RSEED_ZOMBIE_17" path="images/replanted/hd/packets/zombie_17" />
+  <Image id="IMAGE_RSEED_ZOMBIE_18" path="images/replanted/hd/packets/zombie_18" />
+  <Image id="IMAGE_RSEED_ZOMBIE_19" path="images/replanted/hd/packets/zombie_19" />
+  <Image id="IMAGE_RSEED_ZOMBIE_2" path="images/replanted/hd/packets/zombie_2" />
+  <Image id="IMAGE_RSEED_ZOMBIE_20" path="images/replanted/hd/packets/zombie_20" />
+  <Image id="IMAGE_RSEED_ZOMBIE_21" path="images/replanted/hd/packets/zombie_21" />
+  <Image id="IMAGE_RSEED_ZOMBIE_22" path="images/replanted/hd/packets/zombie_22" />
+  <Image id="IMAGE_RSEED_ZOMBIE_23" path="images/replanted/hd/packets/zombie_23" />
+  <Image id="IMAGE_RSEED_ZOMBIE_24" path="images/replanted/hd/packets/zombie_24" />
+  <Image id="IMAGE_RSEED_ZOMBIE_25" path="images/replanted/hd/packets/zombie_25" />
+  <Image id="IMAGE_RSEED_ZOMBIE_26" path="images/replanted/hd/packets/zombie_26" />
+  <Image id="IMAGE_RSEED_ZOMBIE_27" path="images/replanted/hd/packets/zombie_27" />
+  <Image id="IMAGE_RSEED_ZOMBIE_28" path="images/replanted/hd/packets/zombie_28" />
+  <Image id="IMAGE_RSEED_ZOMBIE_29" path="images/replanted/hd/packets/zombie_29" />
+  <Image id="IMAGE_RSEED_ZOMBIE_3" path="images/replanted/hd/packets/zombie_3" />
+  <Image id="IMAGE_RSEED_ZOMBIE_30" path="images/replanted/hd/packets/zombie_30" />
+  <Image id="IMAGE_RSEED_ZOMBIE_31" path="images/replanted/hd/packets/zombie_31" />
+  <Image id="IMAGE_RSEED_ZOMBIE_32" path="images/replanted/hd/packets/zombie_32" />
+  <Image id="IMAGE_RSEED_ZOMBIE_33" path="images/replanted/hd/packets/zombie_33" />
+  <Image id="IMAGE_RSEED_ZOMBIE_34" path="images/replanted/hd/packets/zombie_34" />
+  <Image id="IMAGE_RSEED_ZOMBIE_4" path="images/replanted/hd/packets/zombie_4" />
+  <Image id="IMAGE_RSEED_ZOMBIE_5" path="images/replanted/hd/packets/zombie_5" />
+  <Image id="IMAGE_RSEED_ZOMBIE_6" path="images/replanted/hd/packets/zombie_6" />
+  <Image id="IMAGE_RSEED_ZOMBIE_7" path="images/replanted/hd/packets/zombie_7" />
+  <Image id="IMAGE_RSEED_ZOMBIE_8" path="images/replanted/hd/packets/zombie_8" />
+  <Image id="IMAGE_RSEED_ZOMBIE_9" path="images/replanted/hd/packets/zombie_9" />
   <Image id="IMAGE_CONSOLE_ACHIEVEMENT_BETTER_OFF_DEAD" path="images/achievement_better_off_dead" />
   <Image id="IMAGE_CONSOLE_ACHIEVEMENT_BEYOND_GRAVE" path="images/achievement_beyond_grave" />
   <Image id="IMAGE_CONSOLE_ACHIEVEMENT_BORN_SURVIVOR" path="images/achievement_born_survivor" />
@@ -2956,6 +3466,8 @@
   <File id="FILE_ATX_TOUCH_MENU_ICON" path="images/touch/menu_icon.png" />
   <File id="FILE_ATX_CLOUDY_LAYOUT" path="images/replanted/scenery/cloudy/cloudy.txt" />
   <File id="FILE_ATX_SKY_LAYOUT" path="images/replanted/scenery/sky/sky.txt" />
+  <File id="FILE_ATX_BUSH_LAYOUT" path="images/replanted/scenery/bushes/bushes.txt" />
+  <File id="FILE_ATX_BUSH_MESH" path="images/replanted/scenery/bushes/bushes.bin" />
   <File id="FILE_ATX_SEASONAL_CABBAGE" path="images/replanted/skins/december/cabbage.txt" />
   <File id="FILE_ATX_SEASONAL_ACCESSORIES" path="images/replanted/skins/december/accessories.txt" />
   <File id="FILE_ATX_PARTY_ACCESSORIES" path="images/replanted/skins/party/accessories.txt" />
@@ -2973,6 +3485,14 @@
   <File id="FILE_ATX_FONT_HELPBAR" path="data/HouseofTerror20Outline.txt" />
   <File id="FILE_ATX_FONT_ZOMBATAR" path="data/DwarvenTodcraft15.txt" />
   <File id="FILE_ATX_FONT_ZOMBATAR_PAGE" path="data/DwarvenTodcraft15.png" />
+  <File id="FILE_ATX_FONT_REPLANTED_DWARVEN" path="data/ReplantedDwarven.txt" />
+  <File id="FILE_ATX_FONT_REPLANTED_DWARVEN_PAGE" path="data/ReplantedDwarven.png" />
+  <File id="FILE_ATX_FONT_REPLANTED_DWARVEN_EDGE" path="data/ReplantedDwarvenEdge.txt" />
+  <File id="FILE_ATX_FONT_REPLANTED_DWARVEN_EDGE_PAGE" path="data/ReplantedDwarvenEdge.png" />
+  <File id="FILE_ATX_FONT_REPLANTED_BRIANNE" path="data/ReplantedBrianne.txt" />
+  <File id="FILE_ATX_FONT_REPLANTED_BRIANNE_PAGE" path="data/ReplantedBrianne.png" />
+  <File id="FILE_ATX_FONT_REPLANTED_BRIANNE_EDGE" path="data/ReplantedBrianneEdge.txt" />
+  <File id="FILE_ATX_FONT_REPLANTED_BRIANNE_EDGE_PAGE" path="data/ReplantedBrianneEdge.png" />
   <File id="FILE_ATX_ATLAS_PLANT" path="reanim/plant-atlas.xml" />
   <File id="FILE_ATX_ATLAS_ZOMBIE" path="reanim/zombie-atlas.xml" />
   <File id="FILE_ATX_ATLAS_ZOMBIE_BOSS" path="reanim/zombie-boss-atlas.xml" />
