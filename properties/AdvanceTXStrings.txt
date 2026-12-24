@@ -1312,6 +1312,45 @@ Unirse al servidor
 [UPDATE_CLOSE]
 Cerrar
 
+[LOGIN_TITLE]
+Inicio de sesión requerido
+
+[LOGIN_BODY]
+Para jugar necesitas iniciar sesión con una cuenta de Discord que esté unida al servidor.
+
+[LOGIN_CHECKING]
+Comprobando tu sesión de Discord...
+
+[LOGIN_WAITING]
+Se abrió tu navegador. Inicia sesión con una cuenta del servidor y vuelve al juego.
+
+[LOGIN_VERIFYING]
+Verificando tu cuenta en el servidor...
+
+[LOGIN_NOT_MEMBER]
+La cuenta con la que iniciaste sesión no está en el servidor. Únete al servidor y vuelve a intentarlo.
+
+[LOGIN_ERROR]
+No se pudo verificar el inicio de sesión. Revisa tu conexión e inténtalo de nuevo.
+
+[LOGIN_NOT_CONFIGURED]
+La aplicación de Discord del juego no es válida.
+
+[LOGIN_TAMPERED]
+La comprobación de integridad falló. Cierra y vuelve a abrir el juego.
+
+[LOGIN_BUTTON]
+Iniciar sesión con Discord
+
+[LOGIN_SERVER_BUTTON]
+Unirse al servidor
+
+[LOGIN_SERVER_HINT]
+¿Aún no estás en el servidor?
+
+[LOGIN_FOOTER]
+Verificación de Discord · PvZ AdvanceTX
+
 // AdvanceTX's own cheats, at the end of the menu.
 
 [MOD_129_LABEL]
@@ -2155,7 +2194,46 @@ La col catapulta con su apariencia secreta de Replanted.
 Juego en HD
 
 [DLG_EFFECT_HD_INFO]
-Plantas, zombis, podadoras, objetos e interfaz (sobres, medidor, bancos y botones) con los dibujos de Replanted. La interfaz de móvil conserva sus sobres. Aviso: usa mucha memoria y puede bajar los FPS o alargar las cargas, sobre todo en moviles y equipos modestos. Desactivado por defecto.
+EXPERIMENTAL. Plantas, zombis, objetos, fondos e interfaz con los dibujos de Replanted. Se descarga aparte. Puede bajar los FPS o alargar las cargas en equipos modestos.
+
+[DLG_HD_DOOR_LABEL]
+Paquete HD
+
+[DLG_HD_DOOR_INFO]
+Descargar o borrar los dibujos del modo HD.
+
+[HD_TITLE]
+Modo HD (experimental)
+
+[HD_WARNING]
+El modo HD es experimental: puede fallar, bajar los FPS o alargar las cargas, sobre todo en móviles. Si quieres descargarlo, serán %d MB más.
+
+[HD_PROGRESS]
+Descargando... %d de %d MB
+
+[HD_DONE]
+¡Descargado! El modo HD ya está activado. Lo que ya estaba en pantalla cambia al empezar otro nivel.
+
+[HD_FAILED]
+No se pudo descargar el modo HD. Comprueba la conexión y el espacio libre.
+
+[HD_INSTALLED]
+El paquete HD está instalado y ocupa %d MB.
+
+[HD_DOWNLOAD]
+Descargar
+
+[HD_RETRY]
+Reintentar
+
+[HD_DELETE]
+Borrar
+
+[HD_CANCEL]
+Cancelar
+
+[HD_CLOSE]
+Cerrar
 
 [DLG_EFFECT_HEADCRAB_LABEL]
 Headcrab
