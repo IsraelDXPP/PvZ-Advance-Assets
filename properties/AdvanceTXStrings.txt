@@ -179,25 +179,37 @@ Sincronización vertical (VSync)
 Muestra cada imagen al ritmo de tu pantalla, sin cortes. Si la apagas, los FPS no tienen límite.
 
 [OPT_ADVANCETX_HD_SEED_CARDS_LABEL]
-Sobres de iPad (PC y iPad)
+Sobres de iPad
 
 [OPT_ADVANCETX_HD_SEED_CARDS_INFO]
 Con la interfaz de PC o la de iPad. Apagado, se usan los sobres normales (los de Replanted con Juego en HD).
 
 [OPT_ADVANCETX_MOBILE_SEEDBANK_LABEL]
-Barra de semillas
+Interfaz
 
 [OPT_ADVANCETX_MOBILE_SEEDBANK_INFO]
-La de PC y consola, la de móvil (columna a la izquierda), la de iPad o la de Replanted (sus sobres, barra y botones, con o sin Juego en HD). Cooperativo, Versus y la tragaperras usan siempre la de consola.
+La de consola, la de móvil (columna a la izquierda), la de iPad, la de Replanted (sus sobres, barra y botones, con o sin Juego en HD) o la de PC (sin iconos de mando, sin marco en los sobres y sin Tienda dentro del nivel). Cooperativo, Versus y la tragaperras usan siempre la de consola.
 
 [DLG_SEEDBANK_PC]
-PC/Consola
+PC
 
 [DLG_SEEDBANK_MOBILE]
 Móvil
 
 [DLG_SEEDBANK_IPAD]
 iPad
+
+[OPT_ADVANCETX_PLANT_CURSOR_LABEL]
+Cursor para plantar
+
+[OPT_ADVANCETX_PLANT_CURSOR_INFO]
+El selector de casillas de consola; el de PC (la planta sigue al puntero y se ve transparente en la casilla donde cabe) o el de móvil (la planta sigue al dedo y se iluminan la fila y la columna de la casilla). Solo con ratón o dedo y un jugador; con mando siempre es el de consola.
+
+[DLG_CURSOR_CONSOLE]
+Consola
+
+[DLG_CURSOR_PC]
+PC
 
 [OPT_ADVANCETX_GREEN_IMITATER_CARDS_LABEL]
 Cartas imitadas verdes
@@ -1312,6 +1324,45 @@ Unirse al servidor
 [UPDATE_CLOSE]
 Cerrar
 
+[LOGIN_TITLE]
+Inicio de sesión requerido
+
+[LOGIN_BODY]
+Para jugar necesitas iniciar sesión con una cuenta de Discord que esté unida al servidor.
+
+[LOGIN_CHECKING]
+Comprobando tu sesión de Discord...
+
+[LOGIN_WAITING]
+Se abrió tu navegador. Inicia sesión con una cuenta del servidor y vuelve al juego.
+
+[LOGIN_VERIFYING]
+Verificando tu cuenta en el servidor...
+
+[LOGIN_NOT_MEMBER]
+La cuenta con la que iniciaste sesión no está en el servidor. Únete al servidor y vuelve a intentarlo.
+
+[LOGIN_ERROR]
+No se pudo verificar el inicio de sesión. Revisa tu conexión e inténtalo de nuevo.
+
+[LOGIN_NOT_CONFIGURED]
+La aplicación de Discord del juego no es válida.
+
+[LOGIN_TAMPERED]
+La comprobación de integridad falló. Cierra y vuelve a abrir el juego.
+
+[LOGIN_BUTTON]
+Iniciar sesión con Discord
+
+[LOGIN_SERVER_BUTTON]
+Unirse al servidor
+
+[LOGIN_SERVER_HINT]
+¿Aún no estás en el servidor?
+
+[LOGIN_FOOTER]
+Verificación de Discord - PvZ AdvanceTX
+
 // AdvanceTX's own cheats, at the end of the menu.
 
 [MOD_129_LABEL]
@@ -2127,6 +2178,12 @@ Zombi retro
 [DLG_EFFECT_RETRO_ZOMBIE_INFO]
 El zombi normal y el del flotador en pixel art.
 
+[DLG_EFFECT_DS_LABEL]
+PvZ DS
+
+[DLG_EFFECT_DS_INFO]
+Plantas, zombis y objetos como en Nintendo DS, con sus sonidos y su música. No se combina con los retro, el headcrab ni el modo fiesta.
+
 [DLG_EFFECT_DECEMBER_LABEL]
 Navidad siempre
 
@@ -2155,7 +2212,46 @@ La col catapulta con su apariencia secreta de Replanted.
 Juego en HD
 
 [DLG_EFFECT_HD_INFO]
-Plantas, zombis, podadoras, objetos e interfaz (sobres, medidor, bancos y botones) con los dibujos de Replanted. La interfaz de móvil conserva sus sobres. Aviso: usa mucha memoria y puede bajar los FPS o alargar las cargas, sobre todo en moviles y equipos modestos. Desactivado por defecto.
+EXPERIMENTAL. Plantas, zombis, objetos, fondos e interfaz con los dibujos de Replanted. Se descarga aparte. Puede bajar los FPS o alargar las cargas en equipos modestos.
+
+[DLG_HD_DOOR_LABEL]
+Paquete HD
+
+[DLG_HD_DOOR_INFO]
+Descargar o borrar los dibujos del modo HD.
+
+[HD_TITLE]
+Modo HD (experimental)
+
+[HD_WARNING]
+El modo HD es experimental: puede fallar, bajar los FPS o alargar las cargas, sobre todo en móviles. Si quieres descargarlo, serán %d MB más.
+
+[HD_PROGRESS]
+Descargando... %d de %d MB
+
+[HD_DONE]
+¡Descargado! El modo HD ya está activado. Lo que ya estaba en pantalla cambia al empezar otro nivel.
+
+[HD_FAILED]
+No se pudo descargar el modo HD. Comprueba la conexión y el espacio libre.
+
+[HD_INSTALLED]
+El paquete HD está instalado y ocupa %d MB.
+
+[HD_DOWNLOAD]
+Descargar
+
+[HD_RETRY]
+Reintentar
+
+[HD_DELETE]
+Borrar
+
+[HD_CANCEL]
+Cancelar
+
+[HD_CLOSE]
+Cerrar
 
 [DLG_EFFECT_HEADCRAB_LABEL]
 Headcrab
@@ -2192,3 +2288,54 @@ Caída de cabeza
 
 [DLG_HEAD_PHYSICS_INFO]
 Las cabezas de los zombis caen, giran y ruedan como en Replanted, según el terreno. Desactivado por defecto.
+
+[DLG_HUD_X_LABEL]
+Semilleros: posición X
+
+[DLG_HUD_X_INFO]
+Mueve el banco de semillas a la izquierda o a la derecha sin salirse de la pantalla.
+
+[DLG_HUD_Y_LABEL]
+Semilleros: posición Y
+
+[DLG_HUD_Y_INFO]
+Mueve el banco de semillas arriba o abajo sin salirse de la pantalla.
+
+[DLG_HUD_SIZE_LABEL]
+Semilleros: tamaño
+
+[DLG_HUD_SIZE_INFO]
+Agranda o reduce el banco de semillas y sus herramientas. No cambia en dos jugadores ni en la interfaz móvil.
+
+[DLG_CAT_BANK_LABEL]
+Semilleros >
+
+[DLG_CAT_BANK_INFO]
+Posición y tamaño del banco de semillas.
+
+[DLG_CAT_BANK_TITLE]
+Semilleros
+
+[DLG_CHOOSER_X_LABEL]
+Selector de semillas: posición X
+
+[DLG_CHOOSER_X_INFO]
+Mueve el selector de semillas y su banco a los lados. No cambia el banco del jardín.
+
+[DLG_CHOOSER_Y_LABEL]
+Selector de semillas: posición Y
+
+[DLG_CHOOSER_Y_INFO]
+Mueve el selector de semillas y su banco arriba o abajo. No cambia el banco del jardín.
+
+[DLG_TELEMETRY_LABEL]
+Contarme como jugador (anónimo)
+
+[DLG_TELEMETRY_INFO]
+Suma esta copia al contador de jugadores: un número al azar, el sistema y la versión. Nada de Discord ni datos tuyos.
+
+[DLG_HUD_RESET_LABEL]
+Restablecer semilleros
+
+[DLG_HUD_RESET_INFO]
+Devuelve el banco de semillas a su sitio y tamaño originales.
